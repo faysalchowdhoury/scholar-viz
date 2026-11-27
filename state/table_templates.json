@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "step": 1,
- "updated_at": "2026-11-27T21:08:11+00:00",
- "total": 4,
+ "step": 2,
+ "updated_at": "2026-11-27T21:09:42+00:00",
+ "total": 6,
  "templates": [
   {
    "id": "table-benchmark-table-best-bold-second-underlined-32275e",
@@ -19,10 +19,28 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 1,
-   "sources": [],
+   "support": 4,
+   "sources": [
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123989",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "doi": "10.32604/cmc.2026.088522",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 2,
    "origin": "seed"
   },
   {
@@ -85,6 +103,97 @@
    "first_seen_step": 0,
    "last_seen_step": 0,
    "origin": "seed"
+  },
+  {
+   "id": "table-significance-annotated-table-b6caf3",
+   "kind": "table",
+   "family": "statistics",
+   "chart_type": "significance-annotated table",
+   "renderer": "benchmark",
+   "encodings": [
+    "significance-marker",
+    "temporal"
+   ],
+   "topology": "single-panel",
+   "template_language": "latex-booktabs",
+   "template": "% requires: \\usepackage{booktabs,siunitx}\n\\begin{tabular}{l c c c}\n\\toprule\nMethod & Metric 1 $\\uparrow$ & Metric 2 $\\uparrow$ & Latency (ms) $\\downarrow$ \\\\\n\\midrule\n<row 1> & -- & -- & -- \\\\\n<row 2> & -- & -- & -- \\\\\n<row 3> & -- & -- & -- \\\\\n\\bottomrule\n\\end{tabular}",
+   "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
+   "aesthetic": 100.0,
+   "novelty": 0.608,
+   "support": 4,
+   "sources": [
+    {
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1115",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.124236",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Korean Circulation Journal",
+     "doi": "10.4070/kcj.2025.0522",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "doi": "10.32604/cmc.2026.089536",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
+   "first_seen_step": 2,
+   "last_seen_step": 2,
+   "origin": "mined"
+  },
+  {
+   "id": "table-hyper-parameter-table-0dfeb8",
+   "kind": "table",
+   "family": "configuration",
+   "chart_type": "hyper-parameter table",
+   "renderer": "configuration",
+   "encodings": [],
+   "topology": "single-panel",
+   "template_language": "latex-booktabs",
+   "template": "% requires: \\usepackage{booktabs,siunitx}\n\\begin{tabular}{l c c c}\n\\toprule\nMethod & Metric 1 $\\uparrow$ & Metric 2 $\\uparrow$ & Latency (ms) $\\downarrow$ \\\\\n\\midrule\n<row 1> & -- & -- & -- \\\\\n<row 2> & -- & -- & -- \\\\\n<row 3> & -- & -- & -- \\\\\n\\bottomrule\n\\end{tabular}",
+   "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
+   "aesthetic": 100.0,
+   "novelty": 0.662,
+   "support": 4,
+   "sources": [
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.569",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Engineering",
+     "doi": "10.5829/ije.2027.40.01a.06",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of artificial intelligence and metaheuristics.",
+     "doi": "10.54216/jaim.120103",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "doi": "10.32604/cmc.2026.089536",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
+   "first_seen_step": 2,
+   "last_seen_step": 2,
+   "origin": "mined"
   }
  ]
 }

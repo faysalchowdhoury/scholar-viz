@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 1,
- "updated_at": "2026-11-27T21:08:11+00:00",
+ "step": 2,
+ "updated_at": "2026-11-27T21:09:42+00:00",
  "total": 5,
  "patterns": [
   {
@@ -17,10 +17,28 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 1,
-   "sources": [],
+   "support": 4,
+   "sources": [
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of artificial intelligence and metaheuristics.",
+     "doi": "10.54216/jaim.120103",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 2,
    "origin": "seed"
   },
   {
@@ -76,10 +94,22 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 1,
-   "sources": [],
+   "support": 3,
+   "sources": [
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 2,
    "origin": "seed"
   },
   {
@@ -95,10 +125,17 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 1,
-   "sources": [],
+   "support": 2,
+   "sources": [
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.514",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 2,
    "origin": "seed"
   }
  ]
