@@ -46,8 +46,8 @@ jobs:
 
       - name: Commit and push updated state
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "faysalchowdhoury"
+          git config user.email "113149559+faysalchowdhoury@users.noreply.github.com"
           git add state
           if git diff --cached --quiet; then
             echo "No state changes."
