@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "step": 1,
+ "updated_at": "2026-11-27T21:08:11+00:00",
+ "total": 4,
+ "templates": [
+  {
+   "id": "table-benchmark-table-best-bold-second-underlined-32275e",
+   "kind": "table",
+   "family": "benchmark",
+   "chart_type": "benchmark table (best bold / second underlined)",
+   "renderer": "benchmark",
+   "encodings": [
+    "ranking"
+   ],
+   "topology": "single-panel",
+   "template_language": "latex-booktabs",
+   "template": "% requires: \\usepackage{booktabs,siunitx}\n\\begin{tabular}{l c c c}\n\\toprule\nMethod & Metric 1 $\\uparrow$ & Metric 2 $\\uparrow$ & Latency (ms) $\\downarrow$ \\\\\n\\midrule\n<row 1> & -- & -- & -- \\\\\n<row 2> & -- & -- & -- \\\\\n<row 3> & -- & -- & -- \\\\\n\\bottomrule\n\\end{tabular}",
+   "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
+   "aesthetic": 100.0,
+   "novelty": 0.925,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "table-ablation-table-with-component-check-marks-3de096",
+   "kind": "table",
+   "family": "ablation",
+   "chart_type": "ablation table with component check-marks",
+   "renderer": "ablation",
+   "encodings": [],
+   "topology": "single-panel",
+   "template_language": "latex-booktabs",
+   "template": "% requires: \\usepackage{booktabs,siunitx}\n\\begin{tabular}{l c c c c}\n\\toprule\nVariant & Component & Metric 1 $\\uparrow$ & Metric 2 $\\uparrow$ & Latency (ms) $\\downarrow$ \\\\\n\\midrule\n<row 1> & $\\checkmark$ & -- & -- & -- \\\\\n<row 2> & $\\checkmark$ & -- & -- & -- \\\\\n<row 3> & $\\checkmark$ & -- & -- & -- \\\\\n\\bottomrule\n\\end{tabular}",
+   "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
+   "aesthetic": 100.0,
+   "novelty": 0.63,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "table-efficiency-table-with-sparkbars-f7d53f",
+   "kind": "table",
+   "family": "efficiency",
+   "chart_type": "efficiency table with sparkbars",
+   "renderer": "benchmark",
+   "encodings": [
+    "size"
+   ],
+   "topology": "single-panel",
+   "template_language": "latex-booktabs",
+   "template": "% requires: \\usepackage{booktabs,siunitx}\n\\begin{tabular}{l c c c}\n\\toprule\nMethod & Metric 1 $\\uparrow$ & Metric 2 $\\uparrow$ & Latency (ms) $\\downarrow$ \\\\\n\\midrule\n<row 1> & -- & -- & -- \\\\\n<row 2> & -- & -- & -- \\\\\n<row 3> & -- & -- & -- \\\\\n\\bottomrule\n\\end{tabular}",
+   "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
+   "aesthetic": 100.0,
+   "novelty": 0.595,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "table-mean-std-results-table-3de19b",
+   "kind": "table",
+   "family": "statistics",
+   "chart_type": "mean ± std results table",
+   "renderer": "benchmark",
+   "encodings": [
+    "uncertainty-band"
+   ],
+   "topology": "single-panel",
+   "template_language": "latex-booktabs",
+   "template": "% requires: \\usepackage{booktabs,siunitx}\n\\begin{tabular}{l c c c}\n\\toprule\nMethod & Metric 1 $\\uparrow$ & Metric 2 $\\uparrow$ & Latency (ms) $\\downarrow$ \\\\\n\\midrule\n<row 1> & -- & -- & -- \\\\\n<row 2> & -- & -- & -- \\\\\n<row 3> & -- & -- & -- \\\\\n\\bottomrule\n\\end{tabular}",
+   "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
+   "aesthetic": 100.0,
+   "novelty": 0.73,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  }
+ ]
+}

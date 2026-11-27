@@ -1,0 +1,21 @@
+{"kind": "plot", "family": "distribution", "chart_type": "raincloud plot", "renderer": "raincloud", "encodings": ["distribution", "annotation"], "topology": "single-panel"}
+{"kind": "plot", "family": "distribution", "chart_type": "ridgeline plot", "renderer": "ridgeline", "encodings": ["distribution"], "topology": "single-panel"}
+{"kind": "plot", "family": "trade-off", "chart_type": "Pareto frontier", "renderer": "pareto_frontier", "encodings": ["uncertainty-band", "annotation"], "topology": "single-panel"}
+{"kind": "plot", "family": "ablation", "chart_type": "ablation waterfall", "renderer": "ablation_waterfall", "encodings": ["color", "annotation"], "topology": "single-panel"}
+{"kind": "plot", "family": "comparison", "chart_type": "lollipop chart", "renderer": "lollipop", "encodings": ["ranking"], "topology": "single-panel"}
+{"kind": "plot", "family": "matrix", "chart_type": "clustered correlation heatmap", "renderer": "annotated_heatmap", "encodings": ["clustering", "significance-marker", "color"], "topology": "single-panel"}
+{"kind": "plot", "family": "matrix", "chart_type": "annotated confusion matrix", "renderer": "annotated_heatmap", "encodings": ["color", "annotation"], "topology": "single-panel"}
+{"kind": "plot", "family": "trajectory", "chart_type": "small multiples", "renderer": "trajectory_panel", "encodings": ["temporal", "annotation"], "topology": "multi-panel grid"}
+{"kind": "plot", "family": "dynamics", "chart_type": "phase portrait", "renderer": "phase_portrait", "encodings": ["temporal"], "topology": "single-panel"}
+{"kind": "plot", "family": "flow", "chart_type": "Sankey diagram", "renderer": "sankey", "encodings": ["size", "color"], "topology": "single-panel"}
+{"kind": "plot", "family": "flow", "chart_type": "chord diagram", "renderer": "chord", "encodings": ["size", "color"], "topology": "single-panel"}
+{"kind": "plot", "family": "effect", "chart_type": "forest plot", "renderer": "forest_plot", "encodings": ["uncertainty-band"], "topology": "single-panel"}
+{"kind": "diagram", "family": "pipeline", "chart_type": "end-to-end pipeline", "renderer": "pipeline", "encodings": [], "topology": "single-panel"}
+{"kind": "diagram", "family": "architecture", "chart_type": "dual-stream fusion network", "renderer": "dual_stream", "encodings": [], "topology": "single-panel"}
+{"kind": "diagram", "family": "control", "chart_type": "closed-loop block diagram", "renderer": "feedback_loop", "encodings": [], "topology": "single-panel"}
+{"kind": "diagram", "family": "timing", "chart_type": "latency budget timeline", "renderer": "latency_timeline", "encodings": ["temporal"], "topology": "single-panel"}
+{"kind": "diagram", "family": "security", "chart_type": "detection pipeline", "renderer": "pipeline", "encodings": [], "topology": "single-panel"}
+{"kind": "table", "family": "benchmark", "chart_type": "benchmark table (best bold / second underlined)", "renderer": "benchmark", "encodings": ["ranking"], "topology": "single-panel"}
+{"kind": "table", "family": "ablation", "chart_type": "ablation table with component check-marks", "renderer": "ablation", "encodings": [], "topology": "single-panel"}
+{"kind": "table", "family": "efficiency", "chart_type": "efficiency table with sparkbars", "renderer": "benchmark", "encodings": ["size"], "topology": "single-panel"}
+{"kind": "table", "family": "statistics", "chart_type": "mean ± std results table", "renderer": "benchmark", "encodings": ["uncertainty-band"], "topology": "single-panel"}

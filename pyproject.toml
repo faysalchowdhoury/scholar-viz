@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scholar-viz"
+version = "0.1.0"
+description = "Publication-grade figures, TikZ diagrams and booktabs tables with a self-training cookbook mined from the global literature."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [{ name = "faysalchowdhoury" }]
+keywords = ["matplotlib", "latex", "tikz", "booktabs", "scientific-visualization", "openalex"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = ["numpy>=1.26", "matplotlib>=3.8", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+scholar-viz = "scholar_viz.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/faysalchowdhoury/scholar-viz"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["state"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]

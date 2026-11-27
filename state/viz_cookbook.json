@@ -1,0 +1,271 @@
+{
+ "schema": 1,
+ "step": 1,
+ "updated_at": "2026-11-27T21:08:11+00:00",
+ "total_recipes": 21,
+ "plot_recipes": 12,
+ "diagram_patterns": 5,
+ "table_templates": 4,
+ "journals_sampled": 0,
+ "papers_seen": 0,
+ "mean_aesthetic_score": 100.0,
+ "journals": [],
+ "sources": {},
+ "flows": {},
+ "cooccurrence": {},
+ "last_run": {
+  "batches": [],
+  "journals": []
+ },
+ "recipes": [
+  {
+   "id": "plot-raincloud-plot-5adf8d",
+   "kind": "plot",
+   "family": "distribution",
+   "chart_type": "raincloud plot",
+   "renderer": "raincloud",
+   "encodings": [
+    "annotation",
+    "distribution"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"raincloud plot - scholar-viz recipe (distribution).\nEncodings: distribution, annotation; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"raincloud_input.json\"  # {\"groups\": {\"<condition>\": [<values>], ...}, \"ylabel\": \"<quantity (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.raincloud(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"raincloud-plot.pdf\")\n    fig.savefig(\"raincloud-plot.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 1.0,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-ridgeline-plot-19e3a6",
+   "kind": "plot",
+   "family": "distribution",
+   "chart_type": "ridgeline plot",
+   "renderer": "ridgeline",
+   "encodings": [
+    "distribution"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"ridgeline plot - scholar-viz recipe (distribution).\nEncodings: distribution; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"ridgeline_input.json\"  # {\"groups\": {\"<condition>\": [<values>], ...}, \"xlabel\": \"<quantity (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.ridgeline(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"ridgeline-plot.pdf\")\n    fig.savefig(\"ridgeline-plot.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.358,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-pareto-frontier-dfd236",
+   "kind": "plot",
+   "family": "trade-off",
+   "chart_type": "Pareto frontier",
+   "renderer": "pareto_frontier",
+   "encodings": [
+    "annotation",
+    "uncertainty-band"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"Pareto frontier - scholar-viz recipe (trade-off).\nEncodings: uncertainty-band, annotation; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"pareto_frontier_input.json\"  # {\"points\": [[x, y], ...], \"maximize\": [false, false], \"xlabel\": \"<cost (unit)>\", \"ylabel\": \"<error (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.pareto_frontier(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"pareto-frontier.pdf\")\n    fig.savefig(\"pareto-frontier.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.864,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-ablation-waterfall-3ee742",
+   "kind": "plot",
+   "family": "ablation",
+   "chart_type": "ablation waterfall",
+   "renderer": "ablation_waterfall",
+   "encodings": [
+    "annotation",
+    "color"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"ablation waterfall - scholar-viz recipe (ablation).\nEncodings: color, annotation; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"ablation_waterfall_input.json\"  # {\"baseline\": <value>, \"deltas\": {\"+<component>\": <delta>, ...}, \"ylabel\": \"<metric (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.ablation_waterfall(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"ablation-waterfall.pdf\")\n    fig.savefig(\"ablation-waterfall.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.852,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-lollipop-chart-7201ca",
+   "kind": "plot",
+   "family": "comparison",
+   "chart_type": "lollipop chart",
+   "renderer": "lollipop",
+   "encodings": [
+    "ranking"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"lollipop chart - scholar-viz recipe (comparison).\nEncodings: ranking; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"lollipop_input.json\"  # {\"values\": {\"<item>\": <value>, ...}, \"xlabel\": \"<metric (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.lollipop(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"lollipop-chart.pdf\")\n    fig.savefig(\"lollipop-chart.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.885,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-clustered-correlation-heatmap-4b09ac",
+   "kind": "plot",
+   "family": "matrix",
+   "chart_type": "clustered correlation heatmap",
+   "renderer": "annotated_heatmap",
+   "encodings": [
+    "clustering",
+    "color",
+    "significance-marker"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"clustered correlation heatmap - scholar-viz recipe (matrix).\nEncodings: clustering, significance-marker, color; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"annotated_heatmap_input.json\"  # {\"matrix\": [[...]], \"row_labels\": [...], \"pvalues\": [[...]], \"cbar_label\": \"<quantity>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.annotated_heatmap(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"clustered-correlation-heatmap.pdf\")\n    fig.savefig(\"clustered-correlation-heatmap.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.875,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-annotated-confusion-matrix-9f5854",
+   "kind": "plot",
+   "family": "matrix",
+   "chart_type": "annotated confusion matrix",
+   "renderer": "annotated_heatmap",
+   "encodings": [
+    "annotation",
+    "color"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"annotated confusion matrix - scholar-viz recipe (matrix).\nEncodings: color, annotation; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"annotated_heatmap_input.json\"  # {\"matrix\": [[...]], \"row_labels\": [...], \"pvalues\": [[...]], \"cbar_label\": \"<quantity>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.annotated_heatmap(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"annotated-confusion-matrix.pdf\")\n    fig.savefig(\"annotated-confusion-matrix.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.784,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-small-multiples-8868ab",
+   "kind": "plot",
+   "family": "trajectory",
+   "chart_type": "small multiples",
+   "renderer": "trajectory_panel",
+   "encodings": [
+    "annotation",
+    "temporal"
+   ],
+   "topology": "multi-panel grid",
+   "template_language": "python",
+   "template": "\"\"\"small multiples - scholar-viz recipe (trajectory).\nEncodings: temporal, annotation; topology: multi-panel grid.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"trajectory_panel_input.json\"  # {\"series\": {\"<name>\": [[x...], [y...]], ...}, \"xlabel\": \"<x (unit)>\", \"ylabel\": \"<y (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    panels = json.load(fh)  # list of per-panel argument objects\nwith js.journal_context(\"nature\") as style:\n    fig, axes = plt.subplots(1, len(panels), figsize=style.figsize(columns=2, aspect=0.32))\n    for ax, kwargs in zip(axes, panels):\n        pr.trajectory_panel(ax=ax, **kwargs)\n    js.add_panel_labels(axes, style)\n    fig.savefig(\"small-multiples.pdf\")\n    fig.savefig(\"small-multiples.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.891,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-phase-portrait-a06d3b",
+   "kind": "plot",
+   "family": "dynamics",
+   "chart_type": "phase portrait",
+   "renderer": "phase_portrait",
+   "encodings": [
+    "temporal"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"phase portrait - scholar-viz recipe (dynamics).\nEncodings: temporal; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"phase_portrait_input.json\"  # {\"trajectories\": {\"<name>\": [[x...], [dx...]]}, \"xlabel\": \"<state (unit)>\", \"ylabel\": \"<rate (unit/s)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.phase_portrait(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"phase-portrait.pdf\")\n    fig.savefig(\"phase-portrait.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.885,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-sankey-diagram-73dbbe",
+   "kind": "plot",
+   "family": "flow",
+   "chart_type": "Sankey diagram",
+   "renderer": "sankey",
+   "encodings": [
+    "color",
+    "size"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"Sankey diagram - scholar-viz recipe (flow).\nEncodings: size, color; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"sankey_input.json\"  # {\"flows\": [[\"<source>\", \"<target>\", <amount>], ...]}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.sankey(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"sankey-diagram.pdf\")\n    fig.savefig(\"sankey-diagram.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.852,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-chord-diagram-6203a2",
+   "kind": "plot",
+   "family": "flow",
+   "chart_type": "chord diagram",
+   "renderer": "chord",
+   "encodings": [
+    "color",
+    "size"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"chord diagram - scholar-viz recipe (flow).\nEncodings: size, color; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"chord_input.json\"  # {\"matrix\": [[...]], \"labels\": [...]}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.chord(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"chord-diagram.pdf\")\n    fig.savefig(\"chord-diagram.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.333,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  },
+  {
+   "id": "plot-forest-plot-7b580e",
+   "kind": "plot",
+   "family": "effect",
+   "chart_type": "forest plot",
+   "renderer": "forest_plot",
+   "encodings": [
+    "uncertainty-band"
+   ],
+   "topology": "single-panel",
+   "template_language": "python",
+   "template": "\"\"\"forest plot - scholar-viz recipe (effect).\nEncodings: uncertainty-band; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"forest_plot_input.json\"  # {\"estimates\": {\"<study>\": [<est>, <lo>, <hi>], ...}, \"xlabel\": \"<effect (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.forest_plot(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"forest-plot.pdf\")\n    fig.savefig(\"forest-plot.png\", dpi=style.clamp_dpi(600))\n",
+   "aesthetic": 100.0,
+   "novelty": 0.547,
+   "support": 1,
+   "sources": [],
+   "first_seen_step": 0,
+   "last_seen_step": 0,
+   "origin": "seed"
+  }
+ ]
+}
