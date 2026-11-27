@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 2,
- "updated_at": "2026-11-27T21:09:42+00:00",
+ "step": 3,
+ "updated_at": "2026-11-27T21:21:32+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,12 +19,19 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 4,
+   "support": 11,
    "sources": [
     {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i2.9",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "INSPIREE Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-239",
+     "source": "openalex",
+     "year": 2027
     },
     {
      "journal": "World Journal of Gastroenterology",
@@ -33,14 +40,20 @@
      "year": 2027
     },
     {
-     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
-     "doi": "10.32604/cmc.2026.088522",
+     "journal": "Burleigh Dodds series in agricultural science",
+     "doi": "10.19103/as.2027.0178.24",
      "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i2.9",
+     "source": "crossref",
      "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 2,
+   "last_seen_step": 3,
    "origin": "seed"
   },
   {
@@ -98,10 +111,35 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 1,
-   "sources": [],
+   "support": 5,
+   "sources": [
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.15",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.15",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.14",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.12",
+     "source": "crossref",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 3,
    "origin": "seed"
   },
   {
@@ -120,35 +158,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 4,
+   "support": 10,
    "sources": [
     {
      "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1115",
+     "doi": "10.52293/wes.1206.1118",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124236",
+     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
+     "doi": "10.23863/kalem.2026.357",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Korean Circulation Journal",
-     "doi": "10.4070/kcj.2025.0522",
+     "journal": "SBS Journal of Applied Business Research",
+     "doi": "10.70301/jour/sbs-jabr/2027/15/1/1",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
-     "doi": "10.32604/cmc.2026.089536",
-     "source": "openalex",
+     "journal": "Jordan Journal of dentistry",
+     "doi": "10.14525/jjd.93",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Management Strategies and Engineering Sciences",
+     "doi": "10.61838/msesj.477",
+     "source": "crossref",
      "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 2,
+   "last_seen_step": 3,
    "origin": "mined"
   },
   {
@@ -164,7 +208,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 4,
+   "support": 5,
    "sources": [
     {
      "journal": "Computer Journal",
@@ -192,7 +236,7 @@
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 2,
+   "last_seen_step": 3,
    "origin": "mined"
   }
  ]

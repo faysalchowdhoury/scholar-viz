@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "step": 2,
- "updated_at": "2026-11-27T21:09:42+00:00",
- "total": 5,
+ "step": 3,
+ "updated_at": "2026-11-27T21:21:32+00:00",
+ "total": 8,
  "patterns": [
   {
    "id": "diagram-end-to-end-pipeline-1118ac",
@@ -17,28 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 4,
+   "support": 13,
    "sources": [
     {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850028",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journals Fringe Multi-Engineering Proceedings",
+     "doi": "10.69996/fmep.2026047",
+     "source": "crossref",
      "year": 2026
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123466",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of artificial intelligence and metaheuristics.",
-     "doi": "10.54216/jaim.120103",
-     "source": "openalex",
-     "year": 2027
+     "journal": "International Journal on Engineering, Science and Technology",
+     "doi": "10.46328/ijonest.8956",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 2,
+   "last_seen_step": 3,
    "origin": "seed"
   },
   {
@@ -54,10 +67,17 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 1,
-   "sources": [],
+   "support": 2,
+   "sources": [
+    {
+     "journal": "Journal of Engineering, Project, and Production Management",
+     "doi": "10.32738/jeppm-2026-19",
+     "source": "crossref",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 3,
    "origin": "seed"
   },
   {
@@ -73,10 +93,17 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 1,
-   "sources": [],
+   "support": 3,
+   "sources": [
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850089",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 3,
    "origin": "seed"
   },
   {
@@ -94,22 +121,41 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 3,
+   "support": 18,
    "sources": [
     {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850089",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850033",
+     "source": "openalex",
+     "year": 2027
     },
     {
      "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123466",
+     "doi": "10.3748/wjg.125206",
      "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Construction Engineering and Management",
+     "doi": "10.1061/jcemd4.coeng-18686",
+     "source": "crossref",
      "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 2,
+   "last_seen_step": 3,
    "origin": "seed"
   },
   {
@@ -137,6 +183,120 @@
    "first_seen_step": 0,
    "last_seen_step": 2,
    "origin": "seed"
+  },
+  {
+   "id": "diagram-architecture-block-diagram-50e466",
+   "kind": "diagram",
+   "family": "architecture",
+   "chart_type": "architecture block diagram",
+   "renderer": "pipeline",
+   "encodings": [
+    "temporal"
+   ],
+   "topology": "single-panel",
+   "template_language": "latex-tikz",
+   "template": "\\begin{tikzpicture}[font=\\sffamily\\scriptsize, >={Stealth[length=1.6mm]}, line width=0.5pt,\n  stage/.style={draw, rounded corners=1.5pt, align=center, minimum height=9mm, text width=17mm, inner sep=1.5pt},\n  dim/.style={font=\\sffamily\\tiny, text=black!65},\n  flow/.style={->, line width=0.5pt}]\n\\node[stage, fill=svData] (s0) {Data ingestion\\\\{\\tiny raw sensor / image streams}};\n\\node[stage, fill=svProc, right=5.0mm of s0] (s1) {Pre-processing\\\\{\\tiny normalise, augment}};\n\\node[stage, fill=svModel, right=5.0mm of s1] (s2) {Backbone\\\\{\\tiny feature extractor}};\n\\node[stage, fill=svSafe, right=5.0mm of s2] (s3) {Safety / verification head\\\\{\\tiny OOD + calibration}};\n\\node[stage, fill=svDeploy, right=5.0mm of s3] (s4) {Deployment\\\\{\\tiny quantised edge runtime}};\n\\node[dim, below=1pt of s0] {B$\\times$C$\\times$H$\\times$W};\n\\draw[flow] (s0.east) -- (s1.west);\n\\node[dim, below=1pt of s1] {B$\\times$C$\\times$H$\\times$W};\n\\draw[flow] (s1.east) -- (s2.west);\n\\node[dim, below=1pt of s2] {B$\\times$d};\n\\draw[flow] (s2.east) -- (s3.west);\n\\node[dim, below=1pt of s3] {B$\\times$k};\n\\draw[flow] (s3.east) -- (s4.west);\n\\end{tikzpicture}",
+   "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
+   "aesthetic": 100.0,
+   "novelty": 0.459,
+   "support": 11,
+   "sources": [
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850066",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
+     "doi": "10.15847/cct.42683",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.608",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Historical Research, Law and Policy",
+     "doi": "10.61838/jhrlp.345",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Management Strategies and Engineering Sciences",
+     "doi": "10.61838/msesj.477",
+     "source": "crossref",
+     "year": 2027
+    }
+   ],
+   "first_seen_step": 3,
+   "last_seen_step": 3,
+   "origin": "mined"
+  },
+  {
+   "id": "diagram-encoder-decoder-schematic-eae8ab",
+   "kind": "diagram",
+   "family": "architecture",
+   "chart_type": "encoder-decoder schematic",
+   "renderer": "pipeline",
+   "encodings": [
+    "clustering",
+    "spatial",
+    "temporal"
+   ],
+   "topology": "single-panel",
+   "template_language": "latex-tikz",
+   "template": "\\begin{tikzpicture}[font=\\sffamily\\scriptsize, >={Stealth[length=1.6mm]}, line width=0.5pt,\n  stage/.style={draw, rounded corners=1.5pt, align=center, minimum height=9mm, text width=17mm, inner sep=1.5pt},\n  dim/.style={font=\\sffamily\\tiny, text=black!65},\n  flow/.style={->, line width=0.5pt}]\n\\node[stage, fill=svData] (s0) {Data ingestion\\\\{\\tiny raw sensor / image streams}};\n\\node[stage, fill=svProc, right=5.0mm of s0] (s1) {Pre-processing\\\\{\\tiny normalise, augment}};\n\\node[stage, fill=svModel, right=5.0mm of s1] (s2) {Backbone\\\\{\\tiny feature extractor}};\n\\node[stage, fill=svSafe, right=5.0mm of s2] (s3) {Safety / verification head\\\\{\\tiny OOD + calibration}};\n\\node[stage, fill=svDeploy, right=5.0mm of s3] (s4) {Deployment\\\\{\\tiny quantised edge runtime}};\n\\node[dim, below=1pt of s0] {B$\\times$C$\\times$H$\\times$W};\n\\draw[flow] (s0.east) -- (s1.west);\n\\node[dim, below=1pt of s1] {B$\\times$C$\\times$H$\\times$W};\n\\draw[flow] (s1.east) -- (s2.west);\n\\node[dim, below=1pt of s2] {B$\\times$d};\n\\draw[flow] (s2.east) -- (s3.west);\n\\node[dim, below=1pt of s3] {B$\\times$k};\n\\draw[flow] (s3.east) -- (s4.west);\n\\end{tikzpicture}",
+   "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
+   "aesthetic": 100.0,
+   "novelty": 0.778,
+   "support": 3,
+   "sources": [
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "TEKNOSAINS Jurnal Sains Teknologi dan Informatika",
+     "doi": "10.37373/tekno.v14i1.2531",
+     "source": "openalex",
+     "year": 2027
+    }
+   ],
+   "first_seen_step": 3,
+   "last_seen_step": 3,
+   "origin": "mined"
+  },
+  {
+   "id": "diagram-multi-head-network-698074",
+   "kind": "diagram",
+   "family": "architecture",
+   "chart_type": "multi-head network",
+   "renderer": "dual_stream",
+   "encodings": [],
+   "topology": "single-panel",
+   "template_language": "latex-tikz",
+   "template": "\\begin{tikzpicture}[font=\\sffamily\\scriptsize, >={Stealth[length=1.6mm]}, line width=0.5pt,\n  stage/.style={draw, rounded corners=1.5pt, align=center, minimum height=9mm, text width=17mm, inner sep=1.5pt},\n  dim/.style={font=\\sffamily\\tiny, text=black!65},\n  flow/.style={->, line width=0.5pt}]\n\\node[stage, fill=svData] (a0) at (0,7.5mm) {Modality A\\\\{\\tiny input}};\n\\node[dim, above=1pt of a0] {B$\\times$T$\\times$d\\_a};\n\\node[stage, fill=svModel, right=5mm of a0] (a1) {Encoder A};\n\\node[dim, above=1pt of a1] {B$\\times$d};\n\\draw[flow] (a0) -- (a1);\n\\node[stage, fill=svData] (b0) at (0,-7.5mm) {Modality B\\\\{\\tiny input}};\n\\node[dim, below=1pt of b0] {B$\\times$T$\\times$d\\_b};\n\\node[stage, fill=svModel, right=5mm of b0] (b1) {Encoder B};\n\\node[dim, below=1pt of b1] {B$\\times$d};\n\\draw[flow] (b0) -- (b1);\n\\node[stage, fill=svFuse, minimum height=24mm] (fuse) at ($(a1.east)!0.5!(b1.east)+(14mm,0)$) {Fusion\\\\{\\tiny cross-attention}};\n\\draw[flow] (a1.east) -- (fuse.west |- a1.east);\n\\draw[flow] (b1.east) -- (fuse.west |- b1.east);\n\\node[stage, fill=svSafe] (h0) at ($(fuse.east)+(14mm,5.5mm)$) {Task head 1};\n\\draw[flow] (fuse.east) -- (h0.west);\n\\node[stage, fill=svDeploy] (h1) at ($(fuse.east)+(14mm,-5.5mm)$) {Task head 2};\n\\draw[flow] (fuse.east) -- (h1.west);\n\\node[dim, below=1pt of fuse] {B$\\times$2d};\n\\end{tikzpicture}",
+   "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
+   "aesthetic": 100.0,
+   "novelty": 0.582,
+   "support": 1,
+   "sources": [
+    {
+     "journal": "Journal of Engineering, Project, and Production Management",
+     "doi": "10.32738/jeppm-2026-19",
+     "source": "crossref",
+     "year": 2027
+    }
+   ],
+   "first_seen_step": 3,
+   "last_seen_step": 3,
+   "origin": "mined"
   }
  ]
 }
