@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 4,
- "updated_at": "2026-11-28T08:26:39+00:00",
+ "step": 5,
+ "updated_at": "2026-11-28T20:35:05+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,41 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 15,
+   "support": 40,
    "sources": [
     {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850041",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Methods in Ecology and Evolution",
-     "doi": "10.1111/2041-210x.70428",
-     "source": "crossref",
+     "journal": "arXiv cs.AR",
+     "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "Photogrammetric Engineering &amp; Remote Sensing",
-     "doi": "10.14358/pers.25-00177r2",
-     "source": "crossref",
+     "journal": "arXiv physics.comp-ph",
+     "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "International Conference on Information Visualisation",
-     "doi": "10.1109/IV53921.2021.00037",
-     "source": "semanticscholar",
-     "year": 2021
+     "journal": "arXiv cs.NE",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.IR",
+     "doi": "10.1145/3799682.3840938",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 4,
+   "last_seen_step": 5,
    "origin": "seed"
   },
   {
@@ -69,17 +65,22 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 2,
+   "support": 3,
    "sources": [
     {
      "journal": "Agriculture",
      "doi": "10.3390/agriculture16232606",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 4,
+   "last_seen_step": 5,
    "origin": "seed"
   },
   {
@@ -97,10 +98,27 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 1,
-   "sources": [],
+   "support": 5,
+   "sources": [
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.IR",
+     "doi": "10.1145/3799682.3840938",
+     "source": "arxiv",
+     "year": 2026
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 5,
    "origin": "seed"
   },
   {
@@ -171,26 +189,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 11,
+   "support": 14,
    "sources": [
-    {
-     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
-     "doi": "10.23863/kalem.2026.357",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "SBS Journal of Applied Business Research",
-     "doi": "10.70301/jour/sbs-jabr/2027/15/1/1",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Jordan Journal of dentistry",
-     "doi": "10.14525/jjd.93",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Management Strategies and Engineering Sciences",
      "doi": "10.61838/msesj.477",
@@ -202,10 +202,27 @@
      "doi": "10.54216/ijaiet.060102",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Revista Fluminense de Odontologia",
+     "doi": "10.22409/7dh4mn36",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Hyrcanian Journal of Clinical Medicine",
+     "doi": "10.66224/hjcmed.1.1.5",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv physics.comp-ph",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 4,
+   "last_seen_step": 5,
    "origin": "mined"
   },
   {
@@ -221,14 +238,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 8,
+   "support": 9,
    "sources": [
-    {
-     "journal": "Journal of artificial intelligence and metaheuristics.",
-     "doi": "10.54216/jaim.120103",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
      "doi": "10.32604/cmc.2026.089536",
@@ -252,10 +263,15 @@
      "doi": "10.1109/VISUAL.2019.8933632",
      "source": "semanticscholar",
      "year": 2019
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 4,
+   "last_seen_step": 5,
    "origin": "mined"
   }
  ]
