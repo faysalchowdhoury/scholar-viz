@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 3,
- "updated_at": "2026-11-27T21:21:32+00:00",
+ "step": 4,
+ "updated_at": "2026-11-28T08:26:39+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,41 +19,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 11,
+   "support": 15,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "INSPIREE Indonesian Sport Innovation Review",
-     "doi": "10.53905/inspiree.81-239",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123989",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Burleigh Dodds series in agricultural science",
-     "doi": "10.19103/as.2027.0178.24",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i2.9",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850041",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Methods in Ecology and Evolution",
+     "doi": "10.1111/2041-210x.70428",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Photogrammetric Engineering &amp; Remote Sensing",
+     "doi": "10.14358/pers.25-00177r2",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "International Conference on Information Visualisation",
+     "doi": "10.1109/IV53921.2021.00037",
+     "source": "semanticscholar",
+     "year": 2021
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 3,
+   "last_seen_step": 4,
    "origin": "seed"
   },
   {
@@ -69,10 +69,17 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 1,
-   "sources": [],
+   "support": 2,
+   "sources": [
+    {
+     "journal": "Agriculture",
+     "doi": "10.3390/agriculture16232606",
+     "source": "crossref",
+     "year": 2026
+    }
+   ],
    "first_seen_step": 0,
-   "last_seen_step": 0,
+   "last_seen_step": 4,
    "origin": "seed"
   },
   {
@@ -111,7 +118,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 5,
+   "support": 6,
    "sources": [
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
@@ -136,10 +143,16 @@
      "doi": "10.67449/jodesma.v1i3.12",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Remote Sensing",
+     "doi": "10.3390/rs18223993",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 3,
+   "last_seen_step": 4,
    "origin": "seed"
   },
   {
@@ -158,14 +171,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 10,
+   "support": 11,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1118",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
      "doi": "10.23863/kalem.2026.357",
@@ -189,10 +196,16 @@
      "doi": "10.61838/msesj.477",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "International Journal of Artificial Intelligence and Education Technology",
+     "doi": "10.54216/ijaiet.060102",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 3,
+   "last_seen_step": 4,
    "origin": "mined"
   },
   {
@@ -208,20 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 5,
+   "support": 8,
    "sources": [
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.569",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Journal of Engineering",
-     "doi": "10.5829/ije.2027.40.01a.06",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of artificial intelligence and metaheuristics.",
      "doi": "10.54216/jaim.120103",
@@ -233,10 +234,28 @@
      "doi": "10.32604/cmc.2026.089536",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Energy Engineering",
+     "doi": "10.32604/ee.2026.074923",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Intelligent User Interfaces",
+     "doi": "10.1145/3377325.3377538",
+     "source": "semanticscholar",
+     "year": 2019
+    },
+    {
+     "journal": "Visual ..",
+     "doi": "10.1109/VISUAL.2019.8933632",
+     "source": "semanticscholar",
+     "year": 2019
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 3,
+   "last_seen_step": 4,
    "origin": "mined"
   }
  ]
