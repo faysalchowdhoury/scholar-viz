@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 5,
- "updated_at": "2026-11-28T20:35:05+00:00",
+ "step": 6,
+ "updated_at": "2026-11-29T07:57:33+00:00",
  "total": 8,
  "patterns": [
   {
@@ -17,36 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 26,
+   "support": 42,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842286",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842221",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.IR",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842271",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CL",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842292",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842252",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 5,
+   "last_seen_step": 6,
    "origin": "seed"
   },
   {
@@ -98,14 +103,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 6,
+   "support": 8,
    "sources": [
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850089",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Innovation Economics & Management",
      "doi": "10.3917/e.jie.pr2.0219",
@@ -122,10 +121,21 @@
      "journal": "arXiv math.OC",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.NI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-81290-7",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 5,
+   "last_seen_step": 6,
    "origin": "seed"
   },
   {
@@ -143,37 +153,38 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 31,
+   "support": 39,
    "sources": [
     {
-     "journal": "arXiv cs.LG",
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AR",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.NE",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842356",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.IR",
-     "doi": "10.1145/3799682.3840938",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842221",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 5,
+   "last_seen_step": 6,
    "origin": "seed"
   },
   {
@@ -189,33 +200,36 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 5,
+   "support": 9,
    "sources": [
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.514",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Information and Communication Technology",
-     "doi": "10.32890/jict2026.25.4.1",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.NE",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.DB",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 5,
+   "last_seen_step": 6,
    "origin": "seed"
   },
   {
@@ -233,36 +247,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 25,
+   "support": 68,
    "sources": [
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
+     "year": 2022
+    },
+    {
+     "journal": "EPTCS 223, 2016, pp. 83-97",
+     "doi": "10.4204/EPTCS.223.6",
+     "source": "arxiv",
+     "year": 2016
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2012
+    },
+    {
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842292",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cond-mat.mtrl-sci",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.NE",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv math.OC",
-     "source": "arxiv",
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-81865-4",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 5,
+   "last_seen_step": 6,
    "origin": "mined"
   },
   {
@@ -282,38 +299,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 10,
+   "support": 23,
    "sources": [
     {
-     "journal": "TEKNOSAINS Jurnal Sains Teknologi dan Informatika",
-     "doi": "10.37373/tekno.v14i1.2531",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.076832",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842271",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cond-mat.mtrl-sci",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842292",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AR",
-     "source": "arxiv",
+     "journal": "SIGGRAPH Asia Conference Papers",
+     "doi": "10.1145/3829340.3842306",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 5,
+   "last_seen_step": 6,
    "origin": "mined"
   },
   {
