@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 6 (2026-11-29T07:57:33+00:00)._
+_Auto-generated at step 7 (2026-11-29T20:54:50+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 6 | 55 | 41 | 8 | 6 | 236 | 556 | 100.0 |
+| 7 | 55 | 41 | 8 | 6 | 241 | 637 | 100.0 |
 
 ## Newest recipes
 
@@ -26,69 +26,54 @@ _Auto-generated at step 6 (2026-11-29T07:57:33+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | IEEE Computational Intelligence Magazine ([doi](https://doi.org/10.1109/MCI.2017.2742869)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Biology of Sport ([doi](https://doi.org/10.5114/biolsport.2027.165058)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.LG |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.AI |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-19)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Journal of Pedagogical Sociology and Psychology ([doi](https://doi.org/10.33902/jpsp.202646584)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.CV |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | SIGGRAPH Asia Conference Papers ([doi](https://doi.org/10.1145/3829340.3842292)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv econ.EM |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Energy Engineering ([doi](https://doi.org/10.32604/ee.2026.074923)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.DC |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | International Journal of Engineering ([doi](https://doi.org/10.5829/ije.2027.40.01a.06)) |
 | plot | histogram | distribution | single-panel | 100.0 | 0.619 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
-| table | significance-annotated table | significance-marker, temporal | single-panel | 100.0 | 0.608 | Management Strategies and Engineering Sciences ([doi](https://doi.org/10.61838/msesj.477)) |
+| table | significance-annotated table | significance-marker, temporal | single-panel | 100.0 | 0.608 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1115)) |
 | plot | reliability diagram | significance-marker, size, uncertainty-band | single-panel | 100.0 | 0.543 | World Journal of Gastroenterology ([doi](https://doi.org/10.3748/wjg.122971)) |
 | plot | box plot with jitter | distribution | single-panel | 100.0 | 0.497 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
 | plot | half-violin plot | ranking, significance-marker | single-panel | 100.0 | 0.484 | arXiv cs.DL |
-| plot | feature-importance lollipop | significance-marker | single-panel | 100.0 | 0.477 | arXiv cs.AI |
-| plot | interval plot | uncertainty-band | single-panel | 100.0 | 0.333 | Korean Circulation Journal ([doi](https://doi.org/10.4070/kcj.2025.0551)) |
+| plot | feature-importance lollipop | significance-marker | single-panel | 100.0 | 0.477 | Computers, materials & continua/Computers, materials & continua (Print) ([doi](https://doi.org/10.32604/cmc.2026.088522)) |
+| plot | interval plot | uncertainty-band | single-panel | 100.0 | 0.333 | Korean Circulation Journal ([doi](https://doi.org/10.4070/kcj.2025.0422)) |
 
 ## Last run
 
-- `semanticscholar` query “confusion matrix”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “confusion matrix”: 40 papers
-- `arxiv` query “architecture diagram”: 35 papers
-- `openalex` query “phase portrait”: 40 papers
+- `arxiv` query “raincloud plot”: 1 papers
+- `openalex` query “forest plot”: 40 papers
+- `crossref` query “uncertainty visualization”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.DB
-- arXiv cs.LG
-- arXiv eess.IV
-- arXiv cs.AI
-- arXiv cs.CV
-- arXiv quant-ph
-- arXiv stat.ME
-- arXiv cs.CY
-- arXiv eess.AS
-- arXiv astro-ph.IM
-- arXiv cs.CR
-- Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics, 2025
-- arXiv econ.EM
-- arXiv q-bio.TO
-- arXiv eess.SP
-- arXiv cs.CL
-- arXiv physics.chem-ph
-- arXiv cs.SE
-- arXiv q-bio.QM
-- arXiv cs.NI
 - arXiv cs.HC
-- Applied Soft Computing, 181, p.113496 (2025)
-- arXiv cs.DC
-- arXiv q-bio.GN
-- Jurnal RESTI, Volume 10 No 2, 2026, 341 - 354
-- EPTCS 223, 2016, pp. 83-97
-- BIROn (Birkbeck, University of London)
-- Revista de modelamiento matemático de sistemas biológicos
-- GeoJournal of Tourism and Geosites
-- Journal of Social and Political Sciences
-- Qlantic journal of social sciences.
-- Polis
-- Archipel (Université du Québec à Montréal)
-- Asian Journal of Mathematical Sciences
-- Journal of Graphic Engineering and Design
-- CSUSB ScholarWorks (California State University, San Bernardino)
-- Digital Commons - East Tennessee State University (East Tennessee State University)
-- Trivent Publishing eBooks
-- SIGGRAPH Asia Conference Papers
-- CAUCHY Jurnal Matematika Murni dan Aplikasi
+- Records of Natural Products
+- Water and Environmental Sustainability
+- Zenodo (CERN European Organization for Nuclear Research)
+- Rendiconti online della Società Geologica Italiana
+- Burleigh Dodds series in agricultural science
+- Computer Journal
+- World Journal of Gastroenterology
+- Rock mechanics letters.
+- Statistica Sinica
+- Energy Engineering
+- Korean Circulation Journal
+- International Journal of Engineering
+- Journal of Historical Research Law and Policy
+- The Innovation Life
+- Journal of artificial intelligence and metaheuristics.
+- Journal of Korean Medical Science
+- Computers, materials & continua/Computers, materials & continua (Print)
+- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
+- Journal of Urban Planning and Development
+- The Mathematics Enthusiast
+- Journal of Pipeline Systems Engineering and Practice
+- Chemistry Education Research and Practice
+- Far East Journal of Theoretical Statistics
+- Journal of Aerospace Engineering
+- Accounting, Finance and Computational Intelligence
