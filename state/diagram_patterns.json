@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 8,
- "updated_at": "2026-11-30T08:59:52+00:00",
+ "step": 9,
+ "updated_at": "2026-12-01T03:10:50+00:00",
  "total": 8,
  "patterns": [
   {
@@ -17,41 +17,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 51,
+   "support": 62,
    "sources": [
     {
-     "journal": "Journal of Pipeline Systems Engineering and Practice",
-     "doi": "10.1061/jpsea2.pseng-2287",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.DC",
+     "source": "arxiv",
+     "year": 2025
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850072",
-     "source": "openalex",
-     "year": 2027
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850039",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850028",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journals Fringe Multi-Engineering Proceedings",
-     "doi": "10.69996/fmep.2026047",
-     "source": "crossref",
+     "journal": "PoS(ICRC2025)383 (2025)",
+     "doi": "10.22323/1.501.0383",
+     "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
+     "doi": "10.1109/BigData66926.2025.11401828",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "doi": "10.1186/s12938-025-01462-w",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "seed"
   },
   {
@@ -153,36 +151,37 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 54,
+   "support": 58,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2024
-    },
     {
      "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2020
+    },
+    {
+     "journal": "Journal of Manufacturing and Materials Processing",
+     "doi": "10.3390/jmmp10110459",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "seed"
   },
   {
@@ -198,13 +197,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 11,
+   "support": 12,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CR",
      "source": "arxiv",
@@ -226,10 +220,16 @@
      "doi": "10.1061/ajrua6.rueng-2080",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Information and Communication Technology",
+     "doi": "10.32890/jict2026.25.4.1",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 7,
+   "last_seen_step": 9,
    "origin": "seed"
   },
   {
@@ -247,39 +247,37 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 80,
+   "support": 87,
    "sources": [
     {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.608",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Historical Research, Law and Policy",
-     "doi": "10.61838/jhrlp.345",
+     "journal": "Journal of Manufacturing and Materials Processing",
+     "doi": "10.3390/jmmp10110459",
      "source": "crossref",
-     "year": 2027
+     "year": 2026
     },
     {
-     "journal": "Management Strategies and Engineering Sciences",
-     "doi": "10.61838/msesj.477",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.PF",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CR",
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
-     "year": 2024
+     "year": 2025
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "mined"
   },
   {
@@ -299,20 +297,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 26,
+   "support": 28,
    "sources": [
-    {
-     "journal": "SIGGRAPH Asia Conference Papers",
-     "doi": "10.1145/3829340.3842292",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "SIGGRAPH Asia Conference Papers",
-     "doi": "10.1145/3829340.3842306",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-1958",
@@ -329,10 +315,20 @@
      "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "mined"
   },
   {

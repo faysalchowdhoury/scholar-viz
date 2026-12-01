@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 8,
- "updated_at": "2026-11-30T08:59:52+00:00",
+ "step": 9,
+ "updated_at": "2026-12-01T03:10:50+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,40 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 63,
+   "support": 73,
    "sources": [
     {
-     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
-     "doi": "10.32604/cmc.2026.088522",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2050",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Burleigh Dodds series in agricultural science",
-     "doi": "10.19103/as.2027.0178.24",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.PF",
+     "journal": "arXiv cond-mat.quant-gas",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "doi": "10.1109/JETCAS.2026.3707339",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv stat.ME",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "seed"
   },
   {
@@ -68,7 +65,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 5,
+   "support": 6,
    "sources": [
     {
      "journal": "Agriculture",
@@ -94,7 +91,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 7,
+   "last_seen_step": 9,
    "origin": "seed"
   },
   {
@@ -162,14 +159,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 9,
+   "support": 11,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.15",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.15",
@@ -193,10 +184,16 @@
      "doi": "10.3390/rs18223993",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Sensors and Actuators B: Chemical, Volume 436, 1 August 2025, 137688",
+     "doi": "10.1016/j.snb.2025.137688",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "seed"
   },
   {
@@ -215,14 +212,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 25,
+   "support": 26,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1118",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
      "doi": "10.23863/kalem.2026.357",
@@ -246,10 +237,16 @@
      "doi": "10.61838/msesj.477",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Biodiversity and Environmental Sciences (JBES)",
+     "doi": "10.12692/jbes/29.5.21-32",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 8,
+   "last_seen_step": 9,
    "origin": "mined"
   },
   {
@@ -265,14 +262,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 16,
+   "support": 17,
    "sources": [
-    {
-     "journal": "International Journal of Engineering",
-     "doi": "10.5829/ije.2027.40.01a.06",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of artificial intelligence and metaheuristics.",
      "doi": "10.54216/jaim.120103",
@@ -296,10 +287,15 @@
      "doi": "10.1061/ajrua6.rueng-2036",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 7,
+   "last_seen_step": 9,
    "origin": "mined"
   }
  ]
