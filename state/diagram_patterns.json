@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "step": 9,
- "updated_at": "2026-12-01T03:10:50+00:00",
- "total": 8,
+ "step": 10,
+ "updated_at": "2026-12-02T03:34:24+00:00",
+ "total": 9,
  "patterns": [
   {
    "id": "diagram-end-to-end-pipeline-1118ac",
@@ -17,39 +17,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 62,
+   "support": 66,
    "sources": [
-    {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "PoS(ICRC2025)383 (2025)",
-     "doi": "10.22323/1.501.0383",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
-     "doi": "10.1109/BigData66926.2025.11401828",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv eess.IV",
      "doi": "10.1186/s12938-025-01462-w",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "International Conference on Learning Representations",
+     "source": "semanticscholar",
+     "year": 2024
+    },
+    {
+     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "doi": "10.32604/cmc.2026.090695",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Brodogradnja",
+     "doi": "10.21278/brod78105",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Communications in computer and information science",
+     "doi": "10.1007/978-3-032-39685-3_19",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 9,
+   "last_seen_step": 10,
    "origin": "seed"
   },
   {
@@ -101,24 +102,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 10,
+   "support": 13,
    "sources": [
-    {
-     "journal": "arXiv math.OC",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.NI",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-81290-7",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2024",
@@ -130,10 +115,28 @@
      "doi": "10.1145/3845814.3850089",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Energy Engineering",
+     "doi": "10.32604/ee.2026.076832",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+     "doi": "10.32604/cmc.2026.091169",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Brodogradnja",
+     "doi": "10.21278/brod78105",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 8,
+   "last_seen_step": 10,
    "origin": "seed"
   },
   {
@@ -151,37 +154,40 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 58,
+   "support": 68,
    "sources": [
     {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2020
-    },
-    {
-     "journal": "Journal of Manufacturing and Materials Processing",
-     "doi": "10.3390/jmmp10110459",
-     "source": "crossref",
+     "journal": "International journal of intelligent engineering and systems",
+     "doi": "10.22266/ijies2026.1231.50",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2024
+     "journal": "HAL",
+     "source": "openalex",
+     "year": 2026
     },
     {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "International Journal of Industrial Engineering and Management",
+     "doi": "10.24867/ijiem-424",
+     "source": "openalex",
+     "year": 2026
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+     "doi": "10.11591/ijpeds.v17.i4.pp2504-2525",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+     "doi": "10.12928/telkomnika.v24i6.27972",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 9,
+   "last_seen_step": 10,
    "origin": "seed"
   },
   {
@@ -197,13 +203,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 12,
+   "support": 13,
    "sources": [
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.AI",
      "source": "arxiv",
@@ -226,10 +227,16 @@
      "doi": "10.32890/jict2026.25.4.1",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "International journal of intelligent engineering and systems",
+     "doi": "10.22266/ijies2026.1231.50",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 9,
+   "last_seen_step": 10,
    "origin": "seed"
   },
   {
@@ -247,37 +254,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 87,
+   "support": 94,
    "sources": [
     {
-     "journal": "Journal of Manufacturing and Materials Processing",
-     "doi": "10.3390/jmmp10110459",
-     "source": "crossref",
+     "journal": "International Conference on Intelligent Transportation Systems",
+     "doi": "10.48550/arXiv.2105.10968",
+     "source": "semanticscholar",
+     "year": 2021
+    },
+    {
+     "journal": "Medical Image Anal.",
+     "doi": "10.1016/j.media.2019.03.007",
+     "source": "semanticscholar",
+     "year": 2019
+    },
+    {
+     "journal": "International Journal of Industrial Engineering and Management",
+     "doi": "10.24867/ijiem-424",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
+     "journal": "Bioinformatics",
+     "doi": "10.1093/bioinformatics/btag892",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-73053-1",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 9,
+   "last_seen_step": 10,
    "origin": "mined"
   },
   {
@@ -297,38 +308,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 28,
+   "support": 35,
    "sources": [
     {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-1958",
-     "source": "crossref",
-     "year": 2027
+     "journal": "IEEE Robotics and Automation Letters",
+     "doi": "10.1109/LRA.2024.3426376",
+     "source": "semanticscholar",
+     "year": 2024
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850039",
+     "journal": "Computer Vision and Pattern Recognition",
+     "doi": "10.1109/CVPR52688.2022.01151",
+     "source": "semanticscholar",
+     "year": 2022
+    },
+    {
+     "journal": "Energy Engineering",
+     "doi": "10.32604/ee.2026.076832",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
+     "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+     "doi": "10.11591/ijpeds.v17.i4.pp2581-2591",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Bioinformatics",
+     "doi": "10.1093/bioinformatics/btag892",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 9,
+   "last_seen_step": 10,
    "origin": "mined"
   },
   {
@@ -370,6 +384,36 @@
    ],
    "first_seen_step": 3,
    "last_seen_step": 8,
+   "origin": "mined"
+  },
+  {
+   "id": "diagram-latency-budget-timeline-b95a1e",
+   "kind": "diagram",
+   "family": "timing",
+   "chart_type": "latency budget timeline",
+   "renderer": "latency_timeline",
+   "encodings": [
+    "distribution",
+    "shape",
+    "significance-marker"
+   ],
+   "topology": "paired panels",
+   "template_language": "latex-tikz",
+   "template": "% data-driven: generate with the python snippet below\nevents = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
+   "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
+   "aesthetic": 100.0,
+   "novelty": 0.123,
+   "support": 1,
+   "sources": [
+    {
+     "journal": "International Journal on Information Technologies and Security",
+     "doi": "10.59035/qklu3734",
+     "source": "openalex",
+     "year": 2026
+    }
+   ],
+   "first_seen_step": 10,
+   "last_seen_step": 10,
    "origin": "mined"
   }
  ]
