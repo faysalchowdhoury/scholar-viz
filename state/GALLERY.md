@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 10 (2026-12-02T03:34:24+00:00)._
+_Auto-generated at step 11 (2026-12-03T08:15:59+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 10 | 58 | 43 | 9 | 6 | 348 | 963 | 100.0 |
+| 11 | 58 | 43 | 9 | 6 | 392 | 1078 | 100.0 |
 
 ## Newest recipes
 
@@ -29,66 +29,65 @@ _Auto-generated at step 10 (2026-12-02T03:34:24+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | VISIGRAPP ([doi](https://doi.org/10.5220/0006549901760183)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | IEEE Robotics and Automation Letters ([doi](https://doi.org/10.1109/LRA.2024.3426376)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Bioinformatics ([doi](https://doi.org/10.1093/bioinformatics/btag892)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-19)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.SD |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | International Conference on Intelligent Transportation Systems ([doi](https://doi.org/10.48550/arXiv.2105.10968)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.CV |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | Communications in computer and information science ([doi](https://doi.org/10.1007/978-3-032-39685-3_19)) |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Computers, materials & continua/Computers, materials & continua (Print) ([doi](https://doi.org/10.32604/cmc.2026.089536)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | Communications in computer and information science ([doi](https://doi.org/10.1007/978-3-032-39685-3_22)) |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2051)) |
 | plot | histogram | distribution | single-panel | 100.0 | 0.619 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
-| table | significance-annotated table | significance-marker, temporal | single-panel | 100.0 | 0.608 | Computers, materials & continua/Computers, materials & continua (Print) ([doi](https://doi.org/10.32604/cmc.2026.091169)) |
+| table | significance-annotated table | significance-marker, temporal | single-panel | 100.0 | 0.608 | Systemic Analytics ([doi](https://doi.org/10.31181/sa442026100)) |
 | plot | reliability diagram | significance-marker, size, uncertainty-band | single-panel | 100.0 | 0.543 | arXiv stat.ME |
 | plot | box plot with jitter | distribution | single-panel | 100.0 | 0.497 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
 
 ## Last run
 
-- `semanticscholar` query “heatmap”: 40 papers
-- `arxiv` query “Pareto front”: 0 papers — error: GET failed for https://export.arxiv.org/api/query: HTTP Error 403: Forbidden
-- `openalex` query “Pareto front”: 40 papers
-- `openalex` query “Sankey diagram”: 40 papers
+- `arxiv` query “architecture diagram”: 35 papers
+- `openalex` query “phase portrait”: 40 papers
+- `crossref` query “small multiples”: 40 papers
 
 ### Journals sampled in the last run
 
-- iMeta
-- Nucleic Acids Res.
-- IEEE transactions on multimedia
-- SN Computer Science
-- IEEE International Conference on Robotics and Automation
-- arXiv.org
-- Computer Vision and Pattern Recognition
-- Polymer Composites
-- IEEE Transactions on Image Processing
-- Energies
-- Electronics
-- Agronomy
-- International Conference on Human Factors in Computing Systems
-- Neural Networks
-- International Conference on Learning Representations
-- Neural Information Processing Systems
-- Clinical Kidney Journal
-- International Joint Conference on Artificial Intelligence
-- IEEE Robotics and Automation Letters
-- Geoscience Letters
-- Multimedia Systems
-- IEEE Access
-- Transportation Science
-- IEEE International Conference on Computer Vision
-- International Conference on Intelligent Transportation Systems
-- Medical Image Anal.
-- IEEE Transactions on Geoscience and Remote Sensing
-- IEEE journal of biomedical and health informatics
-- IEEE transactions on circuits and systems for video technology (Print)
-- Land
-- 2023 2nd International Conference on Applied Artificial Intelligence and Computing (ICAAIC)
-- TEKNOSAINS Jurnal Sains Teknologi dan Informatika
-- Statistica Sinica
-- Energy Engineering
-- Scientometrica
-- International Journal of Engineering
-- Computers, materials & continua/Computers, materials & continua (Print)
-- Brodogradnja
-- International Journal of Wireless and Ad Hoc Communication
-- Advanced Engineering&PrecisionManufacturing
+- arXiv cs.AI
+- arXiv cs.CR
+- arXiv cs.SE
+- arXiv cs.HC
+- arXiv cs.LG
+- arXiv cs.CV
+- arXiv cs.CL
+- arXiv eess.IV
+- arXiv cs.DC
+- arXiv q-bio.GN
+- Jurnal RESTI, Volume 10 No 2, 2026, 341 - 354
+- arXiv cs.DB
+- EPTCS 223, 2016, pp. 83-97
+- BIROn (Birkbeck, University of London)
+- Zenodo (CERN European Organization for Nuclear Research)
+- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
+- Revista de modelamiento matemático de sistemas biológicos
+- GeoJournal of Tourism and Geosites
+- Journal of Social and Political Sciences
+- Qlantic journal of social sciences.
+- Studii si Cercetari Filologice: Seria Limbi Straine Aplicate
+- ORBi (University of Liège)
+- Polis
+- Earth Planets and Space
+- Archipel (Université du Québec à Montréal)
+- Physical Review Research
+- Physical Review A
+- Physical review. B./Physical review. B
+- Physical review. D/Physical review. D.
+- Journal of Fluid Mechanics
+- Physical Review Letters
+- Asian Journal of Mathematical Sciences
+- Journal of Graphic Engineering and Design
+- CSUSB ScholarWorks (California State University, San Bernardino)
+- Passion Journal of the European Philosophical Society for the Study of Emotions
+- Digital Commons - East Tennessee State University (East Tennessee State University)
+- Trivent Publishing eBooks
+- Clinical Cancer Bulletin
+- Journal of the Royal Asiatic Society
+- Memory Mind & Media
