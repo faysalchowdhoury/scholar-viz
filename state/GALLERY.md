@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 12 (2026-12-04T08:09:16+00:00)._
+_Auto-generated at step 13 (2026-12-04T21:12:21+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 12 | 58 | 43 | 9 | 6 | 417 | 1198 | 100.0 |
+| 13 | 58 | 43 | 9 | 6 | 428 | 1284 | 100.0 |
 
 ## Newest recipes
 
@@ -27,67 +27,68 @@ _Auto-generated at step 12 (2026-12-04T08:09:16+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.54)) |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Journal of Aerospace Engineering ([doi](https://doi.org/10.1061/jaeeez.aseng-6660)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | AAAI Conference on Artificial Intelligence ([doi](https://doi.org/10.48550/arXiv.2407.02482)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-19)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas ([doi](https://doi.org/10.37360/blacpma.27.26.2.11)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Journal of Materials in Civil Engineering ([doi](https://doi.org/10.1061/jmcee7.mteng-24019)) |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-026-73053-1)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988 ([doi](https://doi.org/10.1609/aaai.v38i15.29641)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | IRIS UniPA (University of Palermo) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | Statistica Sinica ([doi](https://doi.org/10.5705/ss.202024.0331)) |
 | table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.56)) |
 | plot | histogram | distribution | single-panel | 100.0 | 0.619 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
-| table | significance-annotated table | significance-marker, temporal | single-panel | 100.0 | 0.608 | Romanian Journal of Veterinary Sciences ([doi](https://doi.org/10.59463/rjvs.2025.4.19)) |
+| table | significance-annotated table | significance-marker, temporal | single-panel | 100.0 | 0.608 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1115)) |
 | plot | reliability diagram | significance-marker, size, uncertainty-band | single-panel | 100.0 | 0.543 | arXiv cs.LG ([doi](https://doi.org/10.1016/j.applthermaleng.2025.127447)) |
 | plot | box plot with jitter | distribution | single-panel | 100.0 | 0.497 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
 
 ## Last run
 
-- `openalex` query “forest plot”: 40 papers
-- `crossref` query “uncertainty visualization”: 40 papers
-- `semanticscholar` query “embedding visualization”: 40 papers
+- `crossref` query “multi-objective trade-off”: 40 papers
+- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “latency breakdown”: 6 papers
+- `arxiv` query “dual-stream network”: 40 papers
 
 ### Journals sampled in the last run
 
-- De Gruyter eBooks
+- Journal of Advances in Environmental Health Research
+- Gestion et management public
 - Records of Natural Products
-- Water and Environmental Sustainability
-- Zenodo (CERN European Organization for Nuclear Research)
-- Rendiconti online della Società Geologica Italiana
-- Burleigh Dodds series in agricultural science
-- Computer Journal
-- World Journal of Gastroenterology
-- Rock mechanics letters.
-- Jurnal Indonesia Manajemen Informatika dan Komunikasi
-- Statistica Sinica
-- Energy Engineering
-- Korean Circulation Journal
-- International Journal of Engineering
-- Journal of Historical Research Law and Policy
-- The Innovation Life
-- Journal of artificial intelligence and metaheuristics.
-- Journal of Korean Medical Science
-- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
-- Journal of Urban Planning and Development
-- The Mathematics Enthusiast
-- Journal of Pipeline Systems Engineering and Practice
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- i-manager's Journal on Computer Science
+- Hyrcanian Journal of Clinical Medicine
+- Journal of Transportation Engineering, Part A: Systems
+- Archives of The Medicine and Case Reports
+- Jurnal Indonesia : Manajemen Informatika dan Komunikasi
+- Revista Brasileira de Ciências Ambientais
+- Retina
+- Journal of Engineering, Project, and Production Management
+- Materials Chemistry Frontiers
+- INGENIOUS
+- Journal of Historical Research, Law and Policy
+- European Journal of Sustainable Development Research
+- Foods and Raw Materials
+- International Journal of Technology in Education and Science
 - Chemistry Education Research and Practice
-- Far East Journal of Theoretical Statistics
-- Journal of Aerospace Engineering
-- مجلة العلوم التجارية والبيئية
-- Visual ..
-- Journal of Applied Physics
-- arXiv.org
-- IEEE Transactions on Visualization and Computer Graphics
-- Journal of eScience Librarianship
-- Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out
-- The Web Conference
-- Nature Communications
-- Web Search and Data Mining
-- INFORMS journal on computing
-- Science
-- Industrial & Engineering Chemistry Research
-- IEEE Transactions on Evolutionary Computation
-- Comput. Math. Methods Medicine
+- Journal of Synchrotron Radiation
+- RSC Sustainability
+- Журнал структурной химии
+- Interdisciplinary Studies in Society, Law, and Politics
+- Journal of Analytical Atomic Spectrometry
+- Chinese Physics C
+- The Analyst
+- Journal of Construction Engineering and Management
+- Healthcare Engineering
+- Jordan Journal of dentistry
+- arXiv cs.PF
+- arXiv cs.LG
+- arXiv cs.SE
+- Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300
+- arXiv cs.CR
+- arXiv cs.DC
+- arXiv cs.CV
+- arXiv cs.AI
+- arXiv eess.IV
+- arXiv cs.RO
+- Pattern Recognition, Volume 172, Part B, April 2026
