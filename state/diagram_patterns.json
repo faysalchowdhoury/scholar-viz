@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 11,
- "updated_at": "2026-12-03T08:15:59+00:00",
+ "step": 12,
+ "updated_at": "2026-12-04T08:09:16+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,38 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 71,
+   "support": 80,
    "sources": [
     {
-     "journal": "arXiv cs.SE",
-     "doi": "10.1145/3843775.3844549",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
      "journal": "Journal of Pipeline Systems Engineering and Practice",
-     "doi": "10.1061/jpsea2.pseng-2308",
+     "doi": "10.1061/jpsea2.pseng-2287",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Visual ..",
+     "doi": "10.1109/VIS60296.2025.00044",
+     "source": "semanticscholar",
+     "year": 2025
+    },
+    {
+     "journal": "Journal of Applied Physics",
+     "doi": "10.1063/5.0288257",
+     "source": "semanticscholar",
+     "year": 2025
+    },
+    {
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2023.3326913",
+     "source": "semanticscholar",
+     "year": 2023
+    },
+    {
+     "journal": "Briefings Bioinform.",
+     "doi": "10.1093/bib/bbac619",
+     "source": "semanticscholar",
+     "year": 2023
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -100,14 +103,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 15,
+   "support": 16,
    "sources": [
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.076832",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
      "doi": "10.32604/cmc.2026.091169",
@@ -131,10 +128,16 @@
      "doi": "10.3390/biology15232224",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2024",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -152,37 +155,41 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 72,
+   "support": 78,
    "sources": [
     {
-     "journal": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
-     "doi": "10.12928/telkomnika.v24i6.27972",
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2104",
+     "source": "crossref",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
+     "journal": "Visual ..",
+     "doi": "10.1109/VIS60296.2025.00044",
+     "source": "semanticscholar",
      "year": 2025
+    },
+    {
+     "journal": "Nature Communications",
+     "doi": "10.1038/s41467-019-13055-y",
+     "source": "semanticscholar",
+     "year": 2019
+    },
+    {
+     "journal": "Industrial & Engineering Chemistry Research",
+     "doi": "10.1021/ACS.IECR.9B00975",
+     "source": "semanticscholar",
+     "year": 2019
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -198,26 +205,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 15,
+   "support": 18,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2080",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Information and Communication Technology",
-     "doi": "10.32890/jict2026.25.4.1",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "International journal of intelligent engineering and systems",
-     "doi": "10.22266/ijies2026.1231.50",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CR",
      "source": "arxiv",
@@ -227,10 +216,28 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.514",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2080",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "ACM Computing Surveys",
+     "doi": "10.1145/3483595",
+     "source": "semanticscholar",
+     "year": 2021
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -248,24 +255,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 127,
+   "support": 130,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "EPTCS 223, 2016, pp. 83-97",
-     "doi": "10.4204/EPTCS.223.6",
-     "source": "arxiv",
-     "year": 2016
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2012
-    },
     {
      "journal": "Journal of Materials in Civil Engineering",
      "doi": "10.1061/jmcee7.mteng-24019",
@@ -277,10 +268,28 @@
      "doi": "10.1039/d6qm00589f",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-1958",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2080",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "The Mathematics Enthusiast",
+     "doi": "10.54870/1551-3440.1695",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -300,37 +309,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 39,
+   "support": 44,
    "sources": [
     {
-     "journal": "Bioinformatics",
-     "doi": "10.1093/bioinformatics/btag892",
-     "source": "openalex",
-     "year": 2026
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-1958",
+     "source": "crossref",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "arXiv.org",
+     "doi": "10.48550/arXiv.2312.03789",
+     "source": "semanticscholar",
+     "year": 2023
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out",
+     "doi": "10.48550/arXiv.2103.15949",
+     "source": "semanticscholar",
+     "year": 2021
     },
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2020.3030343",
+     "source": "semanticscholar",
+     "year": 2020
+    },
+    {
+     "journal": "AAAI Conference on Artificial Intelligence",
+     "doi": "10.48550/arXiv.2407.02482",
+     "source": "semanticscholar",
      "year": 2024
-    },
-    {
-     "journal": "ORBi (University of Liège)",
-     "source": "openalex",
-     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -346,7 +359,7 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 6,
+   "support": 7,
    "sources": [
     {
      "journal": "Journal of Engineering, Project, and Production Management",
@@ -368,10 +381,16 @@
      "journal": "arXiv cs.CL",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2024.3383089",
+     "source": "semanticscholar",
+     "year": 2023
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 8,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -391,17 +410,23 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 1,
+   "support": 2,
    "sources": [
     {
      "journal": "International Journal on Information Technologies and Security",
      "doi": "10.59035/qklu3734",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2074",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 10,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   }
  ]

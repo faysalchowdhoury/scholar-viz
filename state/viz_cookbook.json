@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "step": 11,
- "updated_at": "2026-12-03T08:15:59+00:00",
+ "step": 12,
+ "updated_at": "2026-12-04T08:09:16+00:00",
  "total_recipes": 58,
  "plot_recipes": 43,
  "diagram_patterns": 9,
  "table_templates": 6,
- "journals_sampled": 392,
- "papers_seen": 1078,
+ "journals_sampled": 417,
+ "papers_seen": 1198,
  "mean_aesthetic_score": 100.0,
  "journals": [
   "arXiv math.CO",
@@ -401,49 +401,74 @@
   "ECORFAN Journal Republic of Nicaragua",
   "ECORFAN Journal Mexico",
   "Town-Planning Law",
-  "RUDN Journal of Engineering Researches"
+  "RUDN Journal of Engineering Researches",
+  "De Gruyter eBooks",
+  "مجلة العلوم التجارية والبيئية",
+  "Journal of Applied Physics",
+  "Journal of eScience Librarianship",
+  "Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out",
+  "The Web Conference",
+  "Nature Communications",
+  "Web Search and Data Mining",
+  "INFORMS journal on computing",
+  "Science",
+  "Industrial & Engineering Chemistry Research",
+  "IEEE Transactions on Evolutionary Computation",
+  "Comput. Math. Methods Medicine",
+  "Similarity Search and Applications",
+  "Digital Investigation. The International Journal of Digital Forensics and Incident Response",
+  "Molecular Informatics",
+  "AAAI Conference on Artificial Intelligence",
+  "J. Sensors",
+  "bioRxiv",
+  "Annual Meeting of the Association for Computational Linguistics",
+  "Briefings Bioinform.",
+  "ACM Computing Surveys",
+  "Nature Methods",
+  "Nature Biotechnology",
+  "IEEE Computer Graphics and Applications"
  ],
  "sources": {
   "arxiv": 318,
-  "openalex": 400,
-  "crossref": 280,
-  "semanticscholar": 80
+  "openalex": 440,
+  "crossref": 320,
+  "semanticscholar": 120
  },
  "flows": {
   "arxiv|plot": 307,
   "arxiv|diagram": 187,
   "arxiv|table": 75,
-  "openalex|plot": 167,
-  "openalex|table": 53,
-  "openalex|diagram": 104,
-  "crossref|plot": 43,
-  "crossref|table": 33,
-  "crossref|diagram": 40,
-  "semanticscholar|plot": 67,
-  "semanticscholar|table": 17,
-  "semanticscholar|diagram": 15
+  "openalex|plot": 196,
+  "openalex|table": 61,
+  "openalex|diagram": 109,
+  "crossref|plot": 52,
+  "crossref|table": 38,
+  "crossref|diagram": 51,
+  "semanticscholar|plot": 92,
+  "semanticscholar|table": 22,
+  "semanticscholar|diagram": 28
  },
  "cooccurrence": {
   "dynamics|flow": 1,
   "distribution|flow": 1,
   "flow|pipeline": 1,
   "flow|timing": 1,
-  "pipeline|timing": 12,
+  "pipeline|timing": 15,
   "benchmark|flow": 2,
-  "statistics|trajectory": 5,
-  "comparison|matrix": 14,
-  "comparison|security": 2,
-  "matrix|security": 5,
-  "comparison|configuration": 5,
-  "effect|trajectory": 6,
-  "benchmark|effect": 3,
-  "effect|statistics": 6,
-  "dynamics|effect": 2,
-  "configuration|pipeline": 4,
+  "statistics|trajectory": 6,
+  "comparison|matrix": 15,
+  "comparison|security": 3,
+  "matrix|security": 6,
+  "comparison|configuration": 8,
+  "effect|trajectory": 7,
+  "benchmark|effect": 4,
+  "effect|statistics": 7,
+  "dynamics|effect": 3,
+  "configuration|pipeline": 5,
   "benchmark|comparison": 7,
   "configuration|effect": 3,
   "configuration|statistics": 2,
-  "comparison|timing": 4,
+  "comparison|timing": 5,
   "timing|trade-off": 22,
   "architecture|pipeline": 24,
   "architecture|timing": 25,
@@ -454,12 +479,12 @@
   "architecture|benchmark": 35,
   "architecture|comparison": 8,
   "comparison|statistics": 3,
-  "architecture|matrix": 30,
+  "architecture|matrix": 31,
   "effect|timing": 1,
   "architecture|statistics": 3,
-  "architecture|flow": 4,
+  "architecture|flow": 5,
   "comparison|trade-off": 4,
-  "benchmark|pipeline": 10,
+  "benchmark|pipeline": 12,
   "embedding|security": 2,
   "architecture|trajectory": 11,
   "timing|trajectory": 4,
@@ -475,7 +500,7 @@
   "pipeline|trade-off": 13,
   "ablation|comparison": 2,
   "ablation|matrix": 5,
-  "ablation|flow": 1,
+  "ablation|flow": 2,
   "flow|matrix": 1,
   "ablation|benchmark": 4,
   "ablation|efficiency": 4,
@@ -485,33 +510,33 @@
   "benchmark|security": 2,
   "efficiency|matrix": 3,
   "efficiency|security": 3,
-  "efficiency|trade-off": 6,
+  "efficiency|trade-off": 7,
   "security|trade-off": 2,
   "distribution|matrix": 1,
   "architecture|efficiency": 7,
-  "configuration|timing": 1,
+  "configuration|timing": 2,
   "configuration|trade-off": 1,
-  "benchmark|timing": 7,
-  "benchmark|statistics": 3,
+  "benchmark|timing": 8,
+  "benchmark|statistics": 4,
   "statistics|trade-off": 5,
   "efficiency|timing": 2,
   "security|trajectory": 2,
-  "ablation|architecture": 5,
-  "benchmark|embedding": 1,
-  "embedding|matrix": 4,
+  "ablation|architecture": 6,
+  "benchmark|embedding": 3,
+  "embedding|matrix": 5,
   "embedding|trajectory": 1,
   "comparison|trajectory": 6,
   "ablation|control": 2,
   "ablation|timing": 3,
   "efficiency|trajectory": 2,
-  "architecture|security": 5,
+  "architecture|security": 6,
   "architecture|configuration": 2,
   "flow|security": 2,
   "dynamics|trajectory": 1,
   "efficiency|pipeline": 1,
   "comparison|dynamics": 1,
-  "ablation|pipeline": 1,
-  "control|effect": 1,
+  "ablation|pipeline": 2,
+  "control|effect": 2,
   "pipeline|trajectory": 5,
   "configuration|trajectory": 1,
   "trade-off|trajectory": 1,
@@ -531,92 +556,90 @@
   "control|statistics": 1,
   "efficiency|statistics": 1,
   "statistics|timing": 2,
-  "pipeline|statistics": 1,
+  "pipeline|statistics": 2,
   "control|pipeline": 1,
   "effect|trade-off": 1,
   "security|timing": 1,
   "dynamics|trade-off": 1,
-  "flow|trade-off": 1
+  "flow|trade-off": 1,
+  "embedding|pipeline": 3,
+  "embedding|timing": 3,
+  "architecture|embedding": 1,
+  "embedding|flow": 1,
+  "embedding|statistics": 1
  },
  "last_run": {
   "batches": [
    {
-    "source": "arxiv",
-    "query": "architecture diagram",
-    "papers": 35
-   },
-   {
     "source": "openalex",
-    "query": "phase portrait",
+    "query": "forest plot",
     "papers": 40
    },
    {
     "source": "crossref",
-    "query": "small multiples",
+    "query": "uncertainty visualization",
+    "papers": 40
+   },
+   {
+    "source": "semanticscholar",
+    "query": "embedding visualization",
     "papers": 40
    }
   ],
   "journals": [
-   "arXiv cs.AI",
-   "arXiv cs.CR",
-   "arXiv cs.SE",
-   "arXiv cs.HC",
-   "arXiv cs.LG",
-   "arXiv cs.CV",
-   "arXiv cs.CL",
-   "arXiv eess.IV",
-   "arXiv cs.DC",
-   "arXiv q-bio.GN",
-   "Jurnal RESTI, Volume 10 No 2, 2026, 341 - 354",
-   "arXiv cs.DB",
-   "EPTCS 223, 2016, pp. 83-97",
-   "BIROn (Birkbeck, University of London)",
+   "De Gruyter eBooks",
+   "Records of Natural Products",
+   "Water and Environmental Sustainability",
    "Zenodo (CERN European Organization for Nuclear Research)",
-   "Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)",
-   "Revista de modelamiento matemático de sistemas biológicos",
-   "GeoJournal of Tourism and Geosites",
-   "Journal of Social and Political Sciences",
-   "Qlantic journal of social sciences.",
-   "Studii si Cercetari Filologice: Seria Limbi Straine Aplicate",
-   "ORBi (University of Liège)",
-   "Polis",
-   "Earth Planets and Space",
-   "Archipel (Université du Québec à Montréal)",
-   "Physical Review Research",
-   "Physical Review A",
-   "Physical review. B./Physical review. B",
-   "Physical review. D/Physical review. D.",
-   "Journal of Fluid Mechanics",
-   "Physical Review Letters",
-   "Asian Journal of Mathematical Sciences",
-   "Journal of Graphic Engineering and Design",
-   "CSUSB ScholarWorks (California State University, San Bernardino)",
-   "Passion Journal of the European Philosophical Society for the Study of Emotions",
-   "Digital Commons - East Tennessee State University (East Tennessee State University)",
-   "Trivent Publishing eBooks",
-   "Clinical Cancer Bulletin",
-   "Journal of the Royal Asiatic Society",
-   "Memory Mind & Media",
-   "Quality & Quantity",
-   "Emerging Science Journal",
-   "Revista Electrónica Complutense de Investigación en Educación Musical - RECIEM",
-   "Biology",
-   "Utilitas",
-   "Journal of Materials in Civil Engineering",
+   "Rendiconti online della Società Geologica Italiana",
+   "Burleigh Dodds series in agricultural science",
+   "Computer Journal",
    "World Journal of Gastroenterology",
-   "Journal of Construction Engineering and Management",
+   "Rock mechanics letters.",
+   "Jurnal Indonesia Manajemen Informatika dan Komunikasi",
+   "Statistica Sinica",
+   "Energy Engineering",
+   "Korean Circulation Journal",
+   "International Journal of Engineering",
+   "Journal of Historical Research Law and Policy",
+   "The Innovation Life",
+   "Journal of artificial intelligence and metaheuristics.",
+   "Journal of Korean Medical Science",
+   "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+   "Journal of Urban Planning and Development",
+   "The Mathematics Enthusiast",
    "Journal of Pipeline Systems Engineering and Practice",
-   "INSPIREE: Indonesian Sport Innovation Review",
-   "Scientific Experiences in Applied Technology",
-   "Journal of Technology in Entrepreneurship and Strategic Management",
-   "Journal of Synchrotron Radiation",
-   "Aerospace Testing International",
-   "Mundo FESC",
-   "Journal of Advanced Biotechnology and Experimental Therapeutics",
-   "Journal of Applied Fluid Mechanics",
-   "RSC Pharmaceutics",
-   "Materials Chemistry Frontiers",
-   "Journal of Imaging Science and Technology"
+   "Chemistry Education Research and Practice",
+   "Far East Journal of Theoretical Statistics",
+   "Journal of Aerospace Engineering",
+   "مجلة العلوم التجارية والبيئية",
+   "Visual ..",
+   "Journal of Applied Physics",
+   "arXiv.org",
+   "IEEE Transactions on Visualization and Computer Graphics",
+   "Journal of eScience Librarianship",
+   "Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out",
+   "The Web Conference",
+   "Nature Communications",
+   "Web Search and Data Mining",
+   "INFORMS journal on computing",
+   "Science",
+   "Industrial & Engineering Chemistry Research",
+   "IEEE Transactions on Evolutionary Computation",
+   "Comput. Math. Methods Medicine",
+   "Similarity Search and Applications",
+   "Digital Investigation. The International Journal of Digital Forensics and Incident Response",
+   "Molecular Informatics",
+   "AAAI Conference on Artificial Intelligence",
+   "J. Sensors",
+   "bioRxiv",
+   "IEEE International Conference on Computer Vision",
+   "Annual Meeting of the Association for Computational Linguistics",
+   "Briefings Bioinform.",
+   "ACM Computing Surveys",
+   "Nature Methods",
+   "Nature Biotechnology",
+   "IEEE Computer Graphics and Applications"
   ]
  },
  "recipes": [
@@ -735,13 +758,8 @@
    "template": "\"\"\"ablation waterfall - scholar-viz recipe (ablation).\nEncodings: color, annotation; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"ablation_waterfall_input.json\"  # {\"baseline\": <value>, \"deltas\": {\"+<component>\": <delta>, ...}, \"ylabel\": \"<metric (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.ablation_waterfall(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"ablation-waterfall.pdf\")\n    fig.savefig(\"ablation-waterfall.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.852,
-   "support": 15,
+   "support": 17,
    "sources": [
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2008",
@@ -765,10 +783,16 @@
      "doi": "10.31181/sa442026100",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2024.3383089",
+     "source": "semanticscholar",
+     "year": 2023
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -835,7 +859,7 @@
    "template": "\"\"\"annotated confusion matrix - scholar-viz recipe (matrix).\nEncodings: color, annotation; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"annotated_heatmap_input.json\"  # {\"matrix\": [[...]], \"row_labels\": [...], \"pvalues\": [[...]], \"cbar_label\": \"<quantity>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.annotated_heatmap(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"annotated-confusion-matrix.pdf\")\n    fig.savefig(\"annotated-confusion-matrix.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.784,
-   "support": 38,
+   "support": 39,
    "sources": [
     {
      "journal": "arXiv cs.LG",
@@ -867,7 +891,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -1037,7 +1061,7 @@
    "template": "\"\"\"forest plot - scholar-viz recipe (effect).\nEncodings: uncertainty-band; topology: single-panel.\nIdiom observed in: seed.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"forest_plot_input.json\"  # {\"estimates\": {\"<study>\": [<est>, <lo>, <hi>], ...}, \"xlabel\": \"<effect (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.forest_plot(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"forest-plot.pdf\")\n    fig.savefig(\"forest-plot.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.547,
-   "support": 3,
+   "support": 4,
    "sources": [
     {
      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -1047,7 +1071,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 7,
+   "last_seen_step": 12,
    "origin": "seed"
   },
   {
@@ -1242,20 +1266,8 @@
    "template": "\"\"\"time-series small multiples - scholar-viz recipe (trajectory).\nEncodings: significance-marker, temporal; topology: single-panel.\nIdiom observed in: Water and Environmental Sustainability (doi:10.52293/wes.1206.1115).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"trajectory_panel_input.json\"  # {\"series\": {\"<name>\": [[x...], [y...]], ...}, \"xlabel\": \"<x (unit)>\", \"ylabel\": \"<y (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.trajectory_panel(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"time-series-small-multiples.pdf\")\n    fig.savefig(\"time-series-small-multiples.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.303,
-   "support": 19,
+   "support": 21,
    "sources": [
-    {
-     "journal": "Journal of artificial intelligence and metaheuristics.",
-     "doi": "10.54216/jaim.120104",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Manufacturing and Materials Processing",
-     "doi": "10.3390/jmmp10110459",
-     "source": "crossref",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.HC",
      "source": "arxiv",
@@ -1271,10 +1283,22 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1115",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of artificial intelligence and metaheuristics.",
+     "doi": "10.54216/jaim.120104",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1291,41 +1315,41 @@
    "template": "\"\"\"feature-importance lollipop - scholar-viz recipe (comparison).\nEncodings: significance-marker; topology: single-panel.\nIdiom observed in: Water and Environmental Sustainability (doi:10.52293/wes.1206.1117).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"lollipop_input.json\"  # {\"values\": {\"<item>\": <value>, ...}, \"xlabel\": \"<metric (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.lollipop(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"feature-importance-lollipop.pdf\")\n    fig.savefig(\"feature-importance-lollipop.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.477,
-   "support": 76,
+   "support": 89,
    "sources": [
     {
-     "journal": "Dicle Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi",
-     "doi": "10.53092/duiibfd.1713130",
+     "journal": "International Journal of Engineering",
+     "doi": "10.5829/ije.2027.40.01a.12",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Revista de modelamiento matemático de sistemas biológicos",
-     "doi": "10.58560/rmmsb.v06.e.026.03",
+     "journal": "International Journal of Engineering",
+     "doi": "10.5829/ije.2027.40.01a.06",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Memory Mind & Media",
-     "doi": "10.1017/mem.2026.10049",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Materials in Civil Engineering",
-     "doi": "10.1061/jmcee7.mteng-24019",
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2091",
      "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "Sustainable Business and Society in Emerging Economies",
-     "doi": "10.26710/sbsee.v8i4.4138",
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2072",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
+    },
+    {
+     "journal": "Chemistry Education Research and Practice",
+     "doi": "10.1039/d6rp00540c",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1342,41 +1366,41 @@
    "template": "\"\"\"interval plot - scholar-viz recipe (effect).\nEncodings: uncertainty-band; topology: single-panel.\nIdiom observed in: World Journal of Gastroenterology (doi:10.3748/wjg.123339).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"forest_plot_input.json\"  # {\"estimates\": {\"<study>\": [<est>, <lo>, <hi>], ...}, \"xlabel\": \"<effect (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.forest_plot(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"interval-plot.pdf\")\n    fig.savefig(\"interval-plot.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.333,
-   "support": 29,
+   "support": 37,
    "sources": [
     {
-     "journal": "Statistica Sinica",
-     "doi": "10.5705/ss.202024.0013",
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.124236",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "International journal of intelligent engineering and systems",
-     "doi": "10.22266/ijies2026.1231.33",
+     "journal": "Korean Circulation Journal",
+     "doi": "10.4070/kcj.2025.0422",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-78335-2",
+     "journal": "Korean Circulation Journal",
+     "doi": "10.4070/kcj.2025.0551",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.125539",
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2116",
      "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124316",
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2024",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1395,8 +1419,26 @@
    "template": "\"\"\"effect-size forest plot - scholar-viz recipe (effect).\nEncodings: ranking, significance-marker, uncertainty-band; topology: single-panel.\nIdiom observed in: World Journal of Gastroenterology (doi:10.3748/wjg.125931).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"forest_plot_input.json\"  # {\"estimates\": {\"<study>\": [<est>, <lo>, <hi>], ...}, \"xlabel\": \"<effect (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.forest_plot(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"effect-size-forest-plot.pdf\")\n    fig.savefig(\"effect-size-forest-plot.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.25,
-   "support": 15,
+   "support": 20,
    "sources": [
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.125931",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123989",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.124236",
+     "source": "openalex",
+     "year": 2027
+    },
     {
      "journal": "Korean Circulation Journal",
      "doi": "10.4070/kcj.2025.0422",
@@ -1408,28 +1450,10 @@
      "doi": "10.4070/kcj.2025.0551",
      "source": "openalex",
      "year": 2027
-    },
-    {
-     "journal": "Res. synth. methods 17 (2026) 567-588",
-     "doi": "10.1017/rsm.2025.10046",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-78335-2",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124316",
-     "source": "crossref",
-     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1448,13 +1472,8 @@
    "template": "\"\"\"reliability diagram - scholar-viz recipe (trajectory).\nEncodings: significance-marker, size, uncertainty-band; topology: single-panel.\nIdiom observed in: World Journal of Gastroenterology (doi:10.3748/wjg.122971).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"trajectory_panel_input.json\"  # {\"series\": {\"<name>\": [[x...], [y...]], ...}, \"xlabel\": \"<x (unit)>\", \"ylabel\": \"<y (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.trajectory_panel(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"reliability-diagram.pdf\")\n    fig.savefig(\"reliability-diagram.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.543,
-   "support": 24,
+   "support": 25,
    "sources": [
-    {
-     "journal": "arXiv stat.ME",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.LG",
      "doi": "10.1016/j.applthermaleng.2025.127447",
@@ -1476,10 +1495,16 @@
      "journal": "arXiv stat.ME",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.122971",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 9,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1494,20 +1519,8 @@
    "template": "\"\"\"multi-objective trade-off plot - scholar-viz recipe (trade-off).\nEncodings: position; topology: single-panel.\nIdiom observed in: Statistica Sinica (doi:10.5705/ss.202024.0331).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"pareto_frontier_input.json\"  # {\"points\": [[x, y], ...], \"maximize\": [false, false], \"xlabel\": \"<cost (unit)>\", \"ylabel\": \"<error (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.pareto_frontier(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"multi-objective-trade-off-plot.pdf\")\n    fig.savefig(\"multi-objective-trade-off-plot.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.686,
-   "support": 89,
+   "support": 91,
    "sources": [
-    {
-     "journal": "Communications in computer and information science",
-     "doi": "10.1007/978-3-032-39685-3_22",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-70480-y",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "IRIS UniPA (University of Palermo)",
      "source": "openalex",
@@ -1522,10 +1535,22 @@
      "journal": "arXiv cs.CR",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "Statistica Sinica",
+     "doi": "10.5705/ss.202024.0331",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2089",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1544,7 +1569,7 @@
    "template": "\"\"\"attractor phase portrait - scholar-viz recipe (dynamics).\nEncodings: ranking, significance-marker, uncertainty-band; topology: single-panel.\nIdiom observed in: Korean Circulation Journal (doi:10.4070/kcj.2025.0422).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"phase_portrait_input.json\"  # {\"trajectories\": {\"<name>\": [[x...], [dx...]]}, \"xlabel\": \"<state (unit)>\", \"ylabel\": \"<rate (unit/s)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.phase_portrait(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"attractor-phase-portrait.pdf\")\n    fig.savefig(\"attractor-phase-portrait.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.215,
-   "support": 6,
+   "support": 7,
    "sources": [
     {
      "journal": "Korean Circulation Journal",
@@ -1578,7 +1603,7 @@
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1593,7 +1618,7 @@
    "template": "\"\"\"saliency map - scholar-viz recipe (matrix).\nEncodings: position; topology: single-panel.\nIdiom observed in: Rock mechanics letters. (doi:10.70425/rml.202701.55).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"annotated_heatmap_input.json\"  # {\"matrix\": [[...]], \"row_labels\": [...], \"pvalues\": [[...]], \"cbar_label\": \"<quantity>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.annotated_heatmap(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"saliency-map.pdf\")\n    fig.savefig(\"saliency-map.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.767,
-   "support": 7,
+   "support": 8,
    "sources": [
     {
      "journal": "Rock mechanics letters.",
@@ -1610,10 +1635,16 @@
      "journal": "arXiv eess.IV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2020.3030343",
+     "source": "semanticscholar",
+     "year": 2020
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 6,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1630,18 +1661,8 @@
    "template": "\"\"\"co-occurrence chord - scholar-viz recipe (flow).\nEncodings: clustering; topology: single-panel.\nIdiom observed in: Journal of Pedagogical Sociology and Psychology (doi:10.33902/jpsp.202646584).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"chord_input.json\"  # {\"matrix\": [[...]], \"labels\": [...]}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.chord(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"co-occurrence-chord.pdf\")\n    fig.savefig(\"co-occurrence-chord.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.48,
-   "support": 9,
+   "support": 11,
    "sources": [
-    {
-     "journal": "arXiv cs.SD",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv q-bio.QM",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas",
      "doi": "10.37360/blacpma.27.26.2.11",
@@ -1659,10 +1680,22 @@
      "doi": "10.1038/s41598-026-73053-1",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "arXiv.org",
+     "doi": "10.48550/arXiv.1910.03833",
+     "source": "semanticscholar",
+     "year": 2019
+    },
+    {
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2024.3383089",
+     "source": "semanticscholar",
+     "year": 2023
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1709,7 +1742,7 @@
    "template": "\"\"\"feature-importance lollipop - scholar-viz recipe (comparison).\nEncodings: shape, temporal, uncertainty-band; topology: paired panels.\nIdiom observed in: Biology of Sport (doi:10.5114/biolsport.2027.165058).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"lollipop_input.json\"  # {\"values\": {\"<item>\": <value>, ...}, \"xlabel\": \"<metric (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.lollipop(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"feature-importance-lollipop.pdf\")\n    fig.savefig(\"feature-importance-lollipop.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.135,
-   "support": 6,
+   "support": 8,
    "sources": [
     {
      "journal": "Rock mechanics letters.",
@@ -1743,7 +1776,7 @@
     }
    ],
    "first_seen_step": 4,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1803,14 +1836,8 @@
    "template": "\"\"\"annotated scatter - scholar-viz recipe (embedding).\nEncodings: significance-marker; topology: single-panel.\nIdiom observed in: Journal of Information and Communication Technology (doi:10.32890/jict2026.25.4.1).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"pareto_frontier_input.json\"  # {\"points\": [[x, y], ...], \"maximize\": [false, false], \"xlabel\": \"<cost (unit)>\", \"ylabel\": \"<error (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.pareto_frontier(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"annotated-scatter.pdf\")\n    fig.savefig(\"annotated-scatter.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.589,
-   "support": 11,
+   "support": 12,
    "sources": [
-    {
-     "journal": "VISIGRAPP",
-     "doi": "10.5220/0006549901760183",
-     "source": "semanticscholar",
-     "year": 2018
-    },
     {
      "journal": "Journal of Information and Communication Technology",
      "doi": "10.32890/jict2026.25.4.1",
@@ -1833,10 +1860,16 @@
      "doi": "10.1093/nar/gkv468",
      "source": "semanticscholar",
      "year": 2015
+    },
+    {
+     "journal": "Comput. Math. Methods Medicine",
+     "doi": "10.1155/2018/8019232",
+     "source": "semanticscholar",
+     "year": 2018
     }
    ],
    "first_seen_step": 4,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1851,7 +1884,7 @@
    "template": "\"\"\"flow diagram - scholar-viz recipe (flow).\nEncodings: position; topology: single-panel.\nIdiom observed in: i-manager's Journal on Material Science (doi:10.26634/jms.14.1.11266).\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"sankey_input.json\"  # {\"flows\": [[\"<source>\", \"<target>\", <amount>], ...]}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.sankey(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"flow-diagram.pdf\")\n    fig.savefig(\"flow-diagram.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.384,
-   "support": 6,
+   "support": 7,
    "sources": [
     {
      "journal": "i-manager's Journal on Material Science",
@@ -1883,7 +1916,7 @@
     }
    ],
    "first_seen_step": 5,
-   "last_seen_step": 11,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -1903,14 +1936,8 @@
    "template": "\"\"\"annotated heatmap - scholar-viz recipe (matrix).\nEncodings: annotation, distribution, spatial, temporal; topology: single-panel.\nIdiom observed in: arXiv cs.CV.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"annotated_heatmap_input.json\"  # {\"matrix\": [[...]], \"row_labels\": [...], \"pvalues\": [[...]], \"cbar_label\": \"<quantity>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.annotated_heatmap(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"annotated-heatmap.pdf\")\n    fig.savefig(\"annotated-heatmap.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.474,
-   "support": 54,
+   "support": 55,
    "sources": [
-    {
-     "journal": "arXiv.org",
-     "doi": "10.48550/arXiv.2306.15700",
-     "source": "semanticscholar",
-     "year": 2023
-    },
     {
      "journal": "IEEE Transactions on Image Processing",
      "doi": "10.1109/TIP.2022.3148874",
@@ -1934,10 +1961,16 @@
      "doi": "10.1109/JBHI.2023.3337546",
      "source": "semanticscholar",
      "year": 2023
+    },
+    {
+     "journal": "Nature Methods",
+     "doi": "10.1038/s41592-018-0308-4",
+     "source": "semanticscholar",
+     "year": 2017
     }
    ],
    "first_seen_step": 5,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
@@ -2176,33 +2209,41 @@
    "template": "\"\"\"2-D embedding scatter - scholar-viz recipe (embedding).\nEncodings: position; topology: single-panel.\nIdiom observed in: arXiv cs.AI.\nPopulate INPUT only from your own experiment files or a verified public dataset.\n\"\"\"\nimport json\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\n\nfrom scholar_viz import journal_styles as js\nfrom scholar_viz import plot_recipes as pr\n\nINPUT = \"pareto_frontier_input.json\"  # {\"points\": [[x, y], ...], \"maximize\": [false, false], \"xlabel\": \"<cost (unit)>\", \"ylabel\": \"<error (unit)>\"}\nwith open(INPUT, encoding=\"utf-8\") as fh:\n    kwargs = json.load(fh)\nwith js.journal_context(\"nature\") as style:\n    fig, ax = plt.subplots(figsize=style.figsize(columns=1, aspect=0.7))\n    pr.pareto_frontier(ax=ax, **kwargs)\n    js.add_panel_labels([ax], style)\n    fig.savefig(\"2-d-embedding-scatter.pdf\")\n    fig.savefig(\"2-d-embedding-scatter.png\", dpi=style.clamp_dpi(600))\n",
    "aesthetic": 100.0,
    "novelty": 0.53,
-   "support": 4,
+   "support": 23,
    "sources": [
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.HC",
-     "doi": "10.1109/IV68685.2025.00014",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "IEEE transactions on multimedia",
-     "doi": "10.1109/TMM.2025.3543029",
+     "journal": "IEEE Transactions on Visualization and Computer Graphics",
+     "doi": "10.1109/TVCG.2024.3456370",
      "source": "semanticscholar",
-     "year": 2025
+     "year": 2024
+    },
+    {
+     "journal": "Annual Meeting of the Association for Computational Linguistics",
+     "doi": "10.48550/arXiv.2306.09328",
+     "source": "semanticscholar",
+     "year": 2023
+    },
+    {
+     "journal": "Briefings Bioinform.",
+     "doi": "10.1093/bib/bbac619",
+     "source": "semanticscholar",
+     "year": 2023
+    },
+    {
+     "journal": "Nature Methods",
+     "doi": "10.1038/s41592-018-0308-4",
+     "source": "semanticscholar",
+     "year": 2017
+    },
+    {
+     "journal": "Nature Biotechnology",
+     "doi": "10.1038/s41587-020-00801-7",
+     "source": "semanticscholar",
+     "year": 2021
     }
    ],
    "first_seen_step": 5,
-   "last_seen_step": 10,
+   "last_seen_step": 12,
    "origin": "mined"
   },
   {
