@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 14,
- "updated_at": "2026-12-05T08:26:56+00:00",
+ "step": 15,
+ "updated_at": "2026-12-05T20:54:45+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,37 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 121,
+   "support": 138,
    "sources": [
     {
-     "journal": "arXiv cond-mat.quant-gas",
+     "journal": "arXiv physics.comp-ph",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AR",
-     "doi": "10.1109/JETCAS.2026.3707339",
-     "source": "arxiv",
+     "journal": "Research Square",
+     "doi": "10.21203/rs.3.rs-11985511/v1",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "PLoS Genetics",
+     "doi": "10.1371/journal.pgen.1012394",
+     "source": "openalex",
+     "year": 2026
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Economies",
+     "doi": "10.3390/economies14120602",
+     "source": "openalex",
+     "year": 2026
     },
     {
-     "journal": "arXiv stat.ME",
-     "source": "arxiv",
-     "year": 2024
+     "journal": "Methods in Ecology and Evolution",
+     "doi": "10.1111/2041-210x.70428",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -65,13 +68,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 11,
+   "support": 12,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2008",
@@ -95,10 +93,16 @@
      "doi": "10.1016/j.eswa.2023.120280",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "Agriculture",
+     "doi": "10.3390/agriculture16232606",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -116,13 +120,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 20,
+   "support": 24,
    "sources": [
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CR",
      "source": "arxiv",
@@ -145,10 +144,15 @@
      "doi": "10.1016/j.eswa.2023.120280",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -166,20 +170,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 20,
+   "support": 22,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.12",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Sensors and Actuators B: Chemical, Volume 436, 1 August 2025, 137688",
-     "doi": "10.1016/j.snb.2025.137688",
-     "source": "arxiv",
-     "year": 2024
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.15",
@@ -197,10 +189,22 @@
      "doi": "10.67449/jodesma.v1i3.14",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Molecules",
+     "doi": "10.3390/molecules31234448",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Remote Sensing",
+     "doi": "10.3390/rs18223993",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -219,26 +223,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 39,
+   "support": 42,
    "sources": [
-    {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124236",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Korean Circulation Journal",
-     "doi": "10.4070/kcj.2025.0522",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Briefings Bioinform.",
-     "doi": "10.1093/bib/bbac619",
-     "source": "semanticscholar",
-     "year": 2023
-    },
     {
      "journal": "Jordan Journal of dentistry",
      "doi": "10.14525/jjd.93",
@@ -250,10 +236,27 @@
      "doi": "10.5281/zenodo.23679561",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv physics.comp-ph",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Gynecologic Oncology",
+     "doi": "10.3802/jgo.2027.38.e30",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Molecules",
+     "doi": "10.3390/molecules31234448",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "mined"
   },
   {
@@ -269,7 +272,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 26,
+   "support": 27,
    "sources": [
     {
      "journal": "International Journal of Engineering",
@@ -302,7 +305,7 @@
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "mined"
   }
  ]

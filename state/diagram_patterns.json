@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 14,
- "updated_at": "2026-12-05T08:26:56+00:00",
+ "step": 15,
+ "updated_at": "2026-12-05T20:54:45+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,40 +17,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 92,
+   "support": 98,
    "sources": [
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "PoS(ICRC2025)383 (2025)",
-     "doi": "10.22323/1.501.0383",
+     "journal": "arXiv astro-ph.CO",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
-     "doi": "10.1109/BigData66926.2025.11401828",
+     "journal": "arXiv cs.IR",
      "source": "arxiv",
-     "year": 2025
+     "year": 2026
     },
     {
-     "journal": "arXiv eess.IV",
-     "doi": "10.1186/s12938-025-01462-w",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.24550986",
+     "journal": "International Journal of Molecular Sciences",
+     "doi": "10.3390/ijms272310986",
      "source": "openalex",
-     "year": 2027
+     "year": 2026
+    },
+    {
+     "journal": "Electronics",
+     "doi": "10.3390/electronics15235541",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Methods in Ecology and Evolution",
+     "doi": "10.1111/2041-210x.70428",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -164,18 +163,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 90,
+   "support": 92,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "arXiv cs.SD",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -190,10 +179,20 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -209,14 +208,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 20,
+   "support": 21,
    "sources": [
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.514",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2080",
@@ -239,10 +232,15 @@
      "doi": "10.1016/S0550-3213(01)00405-9",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "arXiv cs.NE",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 15,
    "origin": "seed"
   },
   {
@@ -260,37 +258,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 152,
+   "support": 164,
    "sources": [
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
+     "journal": "npj Heritage Science",
+     "doi": "10.1038/s40494-026-03187-y",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
-     "doi": "10.15847/cct.42683",
+     "journal": "Frontiers in Immunology",
+     "doi": "10.3389/fimmu.2026.1977972",
      "source": "openalex",
-     "year": 2027
+     "year": 2026
+    },
+    {
+     "journal": "Cogent Business & Management",
+     "doi": "10.1080/23311975.2026.2761829",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.24789778",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "JOURNAL OF LANGUAGE",
+     "doi": "10.30743/jol.v8i2.14431",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "mined"
   },
   {
@@ -310,18 +312,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 50,
+   "support": 52,
    "sources": [
-    {
-     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
      "doi": "10.1016/j.patcog.2025.112507",
@@ -337,10 +329,20 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cond-mat.mtrl-sci",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 14,
+   "last_seen_step": 15,
    "origin": "mined"
   },
   {
@@ -356,7 +358,7 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 9,
+   "support": 10,
    "sources": [
     {
      "journal": "arXiv cs.CV",
@@ -386,7 +388,7 @@
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 13,
+   "last_seen_step": 15,
    "origin": "mined"
   },
   {
