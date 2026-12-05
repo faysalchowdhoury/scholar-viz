@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 13,
- "updated_at": "2026-12-04T21:12:21+00:00",
+ "step": 14,
+ "updated_at": "2026-12-05T08:26:56+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,38 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 113,
+   "support": 121,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cond-mat.quant-gas",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "doi": "10.1109/JETCAS.2026.3707339",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
      "source": "arxiv",
      "year": 2025
     },
     {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2025
     },
     {
-     "journal": "Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988",
-     "doi": "10.1609/aaai.v38i15.29641",
+     "journal": "arXiv stat.ME",
      "source": "arxiv",
      "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2023
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "seed"
   },
   {
@@ -167,41 +166,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 16,
+   "support": 20,
    "sources": [
-    {
-     "journal": "Computer Vision and Pattern Recognition",
-     "doi": "10.1109/CVPR46437.2021.01306",
-     "source": "semanticscholar",
-     "year": 2020
-    },
-    {
-     "journal": "Journal of Materials in Civil Engineering",
-     "doi": "10.1061/jmcee7.mteng-24019",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.15",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.12",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Sensors and Actuators B: Chemical, Volume 436, 1 August 2025, 137688",
+     "doi": "10.1016/j.snb.2025.137688",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.15",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.12",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.14",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "seed"
   },
   {
@@ -220,14 +219,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 38,
+   "support": 39,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1115",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "World Journal of Gastroenterology",
      "doi": "10.3748/wjg.124236",
@@ -251,10 +244,16 @@
      "doi": "10.14525/jjd.93",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.23679561",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "mined"
   },
   {
@@ -270,14 +269,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 25,
+   "support": 26,
    "sources": [
-    {
-     "journal": "Rock mechanics letters.",
-     "doi": "10.70425/rml.202701.56",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "International Journal of Engineering",
      "doi": "10.5829/ije.2027.40.01a.06",
@@ -301,10 +294,15 @@
      "doi": "10.1061/ajrua6.rueng-2036",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 12,
+   "last_seen_step": 14,
    "origin": "mined"
   }
  ]

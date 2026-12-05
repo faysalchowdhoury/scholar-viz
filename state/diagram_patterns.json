@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 13,
- "updated_at": "2026-12-04T21:12:21+00:00",
+ "step": 14,
+ "updated_at": "2026-12-05T08:26:56+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,40 +17,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 81,
+   "support": 92,
    "sources": [
     {
-     "journal": "Visual ..",
-     "doi": "10.1109/VIS60296.2025.00044",
-     "source": "semanticscholar",
-     "year": 2025
-    },
-    {
-     "journal": "Journal of Applied Physics",
-     "doi": "10.1063/5.0288257",
-     "source": "semanticscholar",
-     "year": 2025
-    },
-    {
-     "journal": "IEEE Transactions on Visualization and Computer Graphics",
-     "doi": "10.1109/TVCG.2023.3326913",
-     "source": "semanticscholar",
-     "year": 2023
-    },
-    {
-     "journal": "Briefings Bioinform.",
-     "doi": "10.1093/bib/bbac619",
-     "source": "semanticscholar",
-     "year": 2023
-    },
-    {
-     "journal": "arXiv cs.RO",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "PoS(ICRC2025)383 (2025)",
+     "doi": "10.22323/1.501.0383",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
+     "doi": "10.1109/BigData66926.2025.11401828",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "doi": "10.1186/s12938-025-01462-w",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.24550986",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "seed"
   },
   {
@@ -164,23 +164,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 87,
+   "support": 90,
    "sources": [
-    {
-     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2020
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -190,10 +175,25 @@
      "journal": "arXiv cs.SD",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "seed"
   },
   {
@@ -260,38 +260,37 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 147,
+   "support": 152,
    "sources": [
     {
-     "journal": "Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988",
-     "doi": "10.1609/aaai.v38i15.29641",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2024
+     "year": 2026
     },
     {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
-     "year": 2024
+     "year": 2025
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2025
     },
     {
      "journal": "arXiv cs.LG",
-     "doi": "10.1016/j.energy.2024.132840",
      "source": "arxiv",
-     "year": 2024
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2023
+     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
+     "doi": "10.15847/cct.42683",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "mined"
   },
   {
@@ -311,14 +310,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 48,
+   "support": 50,
    "sources": [
-    {
-     "journal": "AAAI Conference on Artificial Intelligence",
-     "doi": "10.48550/arXiv.2407.02482",
-     "source": "semanticscholar",
-     "year": 2024
-    },
     {
      "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
      "source": "arxiv",
@@ -339,10 +332,15 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 13,
+   "last_seen_step": 14,
    "origin": "mined"
   },
   {
