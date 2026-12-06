@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 15,
- "updated_at": "2026-12-05T20:54:45+00:00",
+ "step": 16,
+ "updated_at": "2026-12-06T08:11:16+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,40 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 138,
+   "support": 144,
    "sources": [
     {
-     "journal": "arXiv physics.comp-ph",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
      "journal": "Research Square",
-     "doi": "10.21203/rs.3.rs-11985511/v1",
+     "doi": "10.21203/rs.3.rs-11956034/v1",
      "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "PLoS Genetics",
-     "doi": "10.1371/journal.pgen.1012394",
+     "journal": "Discover Informatics",
+     "doi": "10.1007/s44564-026-00052-9",
      "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "Economies",
-     "doi": "10.3390/economies14120602",
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.24774644",
      "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "Methods in Ecology and Evolution",
-     "doi": "10.1111/2041-210x.70428",
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "seed"
   },
   {
@@ -170,20 +170,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 22,
+   "support": 24,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.15",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.12",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.14",
@@ -201,10 +189,22 @@
      "doi": "10.3390/rs18223993",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Discover Informatics",
+     "doi": "10.1007/s44564-026-00052-9",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "seed"
   },
   {
@@ -223,25 +223,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 42,
+   "support": 45,
    "sources": [
-    {
-     "journal": "Jordan Journal of dentistry",
-     "doi": "10.14525/jjd.93",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv physics.comp-ph",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Journal of Gynecologic Oncology",
      "doi": "10.3802/jgo.2027.38.e30",
@@ -253,10 +236,28 @@
      "doi": "10.3390/molecules31234448",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "Discover Informatics",
+     "doi": "10.1007/s44564-026-00052-9",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "INSPIREE: Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-245",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Romanian Journal of Veterinary Sciences",
+     "doi": "10.59463/rjvs.2025.4.19",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "mined"
   },
   {

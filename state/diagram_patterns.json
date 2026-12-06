@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 15,
- "updated_at": "2026-12-05T20:54:45+00:00",
+ "step": 16,
+ "updated_at": "2026-12-06T08:11:16+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,24 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 98,
+   "support": 101,
    "sources": [
-    {
-     "journal": "arXiv astro-ph.CO",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.IR",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "International Journal of Molecular Sciences",
-     "doi": "10.3390/ijms272310986",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "Electronics",
      "doi": "10.3390/electronics15235541",
@@ -46,10 +30,27 @@
      "doi": "10.1111/2041-210x.70428",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.24774644",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Pipeline Systems Engineering and Practice",
+     "doi": "10.1061/jpsea2.pseng-2308",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "seed"
   },
   {
@@ -111,14 +112,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 16,
+   "support": 17,
    "sources": [
-    {
-     "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
-     "doi": "10.32604/cmc.2026.091169",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Brodogradnja",
      "doi": "10.21278/brod78105",
@@ -142,10 +137,16 @@
      "doi": "10.1061/ajrua6.rueng-2024",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Physical review. E",
+     "doi": "10.1103/5mf2-5hhn",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 12,
+   "last_seen_step": 16,
    "origin": "seed"
   },
   {
@@ -163,18 +164,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 92,
+   "support": 94,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -189,10 +180,21 @@
      "journal": "arXiv cs.AR",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Nanotechnology",
+     "doi": "10.1088/1361-6528/aec603",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "seed"
   },
   {
@@ -258,26 +260,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 164,
+   "support": 167,
    "sources": [
-    {
-     "journal": "npj Heritage Science",
-     "doi": "10.1038/s40494-026-03187-y",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Frontiers in Immunology",
-     "doi": "10.3389/fimmu.2026.1977972",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Cogent Business & Management",
-     "doi": "10.1080/23311975.2026.2761829",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
      "doi": "10.5281/zenodo.24789778",
@@ -289,10 +273,28 @@
      "doi": "10.30743/jol.v8i2.14431",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Discover Informatics",
+     "doi": "10.1007/s44564-026-00052-9",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Materials Chemistry Frontiers",
+     "doi": "10.1039/d6qm00589f",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "mined"
   },
   {
@@ -312,14 +314,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 52,
+   "support": 53,
    "sources": [
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -339,10 +335,15 @@
      "journal": "arXiv cs.AR",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "ORBi (University of Liège)",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 15,
+   "last_seen_step": 16,
    "origin": "mined"
   },
   {
@@ -408,7 +409,7 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 2,
+   "support": 3,
    "sources": [
     {
      "journal": "International Journal on Information Technologies and Security",
@@ -421,10 +422,16 @@
      "doi": "10.1061/ajrua6.rueng-2074",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Discover Informatics",
+     "doi": "10.1007/s44564-026-00052-9",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 10,
-   "last_seen_step": 12,
+   "last_seen_step": 16,
    "origin": "mined"
   }
  ]

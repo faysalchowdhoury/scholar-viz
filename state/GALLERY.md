@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 15 (2026-12-05T20:54:45+00:00)._
+_Auto-generated at step 16 (2026-12-06T08:11:16+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 15 | 61 | 46 | 9 | 6 | 482 | 1524 | 100.0 |
+| 16 | 61 | 46 | 9 | 6 | 501 | 1644 | 100.0 |
 
 ## Newest recipes
 
@@ -32,11 +32,11 @@ _Auto-generated at step 15 (2026-12-05T20:54:45+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Journal of Aerospace Engineering ([doi](https://doi.org/10.1061/jaeeez.aseng-6660)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Pattern Recognition, Volume 172, Part B, April 2026 ([doi](https://doi.org/10.1016/j.patcog.2025.112507)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Journal of Pedagogical Sociology and Psychology ([doi](https://doi.org/10.33902/jpsp.202646584)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | npj Heritage Science ([doi](https://doi.org/10.1038/s40494-026-03187-y)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Beni-Suef University Journal of Basic and Applied Sciences ([doi](https://doi.org/10.1186/s43088-026-00863-7)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.24789778)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 | plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv eess.SY |
@@ -45,49 +45,50 @@ _Auto-generated at step 15 (2026-12-05T20:54:45+00:00)._
 
 ## Last run
 
-- `arxiv` query “Pareto front”: 40 papers
-- `openalex` query “Sankey diagram”: 40 papers
-- `crossref` query “violin plot”: 40 papers
+- `openalex` query “phase portrait”: 40 papers
+- `crossref` query “small multiples”: 40 papers
+- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “chord diagram”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.LG
-- arXiv math.OC
-- arXiv cs.CG
-- arXiv cond-mat.mtrl-sci
-- arXiv physics.comp-ph
-- arXiv cs.DC
-- arXiv physics.flu-dyn
-- 2026 IEEE Congress on Evolutionary Computation (CEC)
-- arXiv cs.AR
-- arXiv hep-th
-- arXiv cs.IR
-- arXiv astro-ph.CO
-- arXiv cs.AI
-- arXiv cs.NE
-- arXiv physics.app-ph
-- arXiv physics.bio-ph
-- arXiv cs.RO
-- arXiv eess.SY
-- arXiv q-bio.BM
-- Journal of Pedagogical Sociology and Psychology
-- International Journal of Engineering
-- Journal of Gynecologic Oncology
-- Energy Engineering
-- RSC Sustainability
+- Jurnal Ilmiah Multidisiplin
+- BIROn (Birkbeck, University of London)
+- Zenodo (CERN European Organization for Nuclear Research)
+- Archaeopress Archaeology eBooks
+- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
+- Revista de modelamiento matemático de sistemas biológicos
 - GeoJournal of Tourism and Geosites
-- Scientific Bulletin of Naval Academy
-- IRIS UniPA (University of Palermo)
-- Beni-Suef University Journal of Basic and Applied Sciences
-- Clinical Cancer Research
-- NVA (Nasjonalt vitenarkiv)
-- Hydrogeology Journal
-- Scientia Horticulturae
-- Research Square
-- Scientific Reports
-- International Journal of Molecular Sciences
+- Journal of Social and Political Sciences
+- Qlantic journal of social sciences.
+- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
+- Studii si Cercetari Filologice: Seria Limbi Straine Aplicate
+- ORBi (University of Liège)
+- Sciences du Nord Humanities and Social Sciences
+- The European Physical Journal C
 - Physical Review Letters
-- Environmental Remediation
-- PLoS Genetics
-- Blood Advances
-- PLoS ONE
+- Journal of Chemical Theory and Computation
+- Physical review. E
+- Nanotechnology
+- Revista CICSA online Serie Nouă
+- Fractal and Fractional
+- Scientific Reports
+- Journal of Social Physics
+- Journal of High Energy Physics
+- Physica Scripta
+- Sustainability
+- Věda a perspektivy
+- Research Square
+- Journal of Applied Analysis & Computation
+- Discover Informatics
+- Sensors
+- Journal of Materials in Civil Engineering
+- World Journal of Gastroenterology
+- Journal of Construction Engineering and Management
+- Journal of Pipeline Systems Engineering and Practice
+- INSPIREE: Indonesian Sport Innovation Review
+- Scientific Experiences in Applied Technology
+- Journal of Technology in Entrepreneurship and Strategic Management
+- Journal of Synchrotron Radiation
+- Aerospace Testing International
+- Mundo FESC
