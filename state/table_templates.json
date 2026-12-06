@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 16,
- "updated_at": "2026-12-06T08:11:16+00:00",
+ "step": 17,
+ "updated_at": "2026-12-06T20:55:48+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,40 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 144,
+   "support": 162,
    "sources": [
     {
-     "journal": "Research Square",
-     "doi": "10.21203/rs.3.rs-11956034/v1",
-     "source": "openalex",
-     "year": 2026
+     "journal": "arXiv cs.CL",
+     "source": "arxiv",
+     "year": 2025
     },
     {
-     "journal": "Discover Informatics",
-     "doi": "10.1007/s44564-026-00052-9",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850041",
      "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.24774644",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Materials in Civil Engineering",
-     "doi": "10.1061/jmcee7.mteng-24019",
-     "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850066",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i2.9",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "INSPIREE Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-239",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 16,
+   "last_seen_step": 17,
    "origin": "seed"
   },
   {
@@ -68,26 +68,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 12,
+   "support": 16,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2008",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "IEEE Transactions on Visualization and Computer Graphics",
-     "doi": "10.1109/TVCG.2024.3383089",
-     "source": "semanticscholar",
-     "year": 2023
-    },
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "Expert Systems with Applications, 120280 (2023)",
      "doi": "10.1016/j.eswa.2023.120280",
@@ -99,10 +81,26 @@
      "doi": "10.3390/agriculture16232606",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CL",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "doi": "10.1145/3711896.3737163",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 15,
+   "last_seen_step": 17,
    "origin": "seed"
   },
   {
@@ -120,13 +118,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 24,
+   "support": 26,
    "sources": [
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2089",
@@ -149,10 +142,15 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 15,
+   "last_seen_step": 17,
    "origin": "seed"
   },
   {
@@ -170,14 +168,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 24,
+   "support": 25,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Molecules",
      "doi": "10.3390/molecules31234448",
@@ -201,10 +193,16 @@
      "doi": "10.1061/jmcee7.mteng-24019",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.15",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 16,
+   "last_seen_step": 17,
    "origin": "seed"
   },
   {
@@ -223,14 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 45,
+   "support": 46,
    "sources": [
-    {
-     "journal": "Journal of Gynecologic Oncology",
-     "doi": "10.3802/jgo.2027.38.e30",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Molecules",
      "doi": "10.3390/molecules31234448",
@@ -254,10 +246,15 @@
      "doi": "10.59463/rjvs.2025.4.19",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 16,
+   "last_seen_step": 17,
    "origin": "mined"
   },
   {
@@ -273,20 +270,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 27,
+   "support": 31,
    "sources": [
-    {
-     "journal": "International Journal of Engineering",
-     "doi": "10.5829/ije.2027.40.01a.06",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of artificial intelligence and metaheuristics.",
-     "doi": "10.54216/jaim.120103",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2051",
@@ -303,10 +288,21 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.569",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 15,
+   "last_seen_step": 17,
    "origin": "mined"
   }
  ]
