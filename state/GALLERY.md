@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 17 (2026-12-06T20:55:48+00:00)._
+_Auto-generated at step 18 (2026-12-07T08:57:24+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 17 | 61 | 46 | 9 | 6 | 509 | 1764 | 100.0 |
+| 18 | 61 | 46 | 9 | 6 | 511 | 1850 | 100.0 |
 
 ## Newest recipes
 
@@ -32,60 +32,61 @@ _Auto-generated at step 17 (2026-12-06T20:55:48+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1118)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.AR |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-026-82258-3)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv q-fin.GN |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.IR |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Sciences du Nord Humanities and Social Sciences ([doi](https://doi.org/10.71238/snhss.v3i02.215)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.LG ([doi](https://doi.org/10.1016/j.energy.2024.132840)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.CL |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2051)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026 ([doi](https://doi.org/10.1145/3772318.3791941)) |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2036)) |
 | plot | histogram | distribution | single-panel | 100.0 | 0.619 | arXiv cs.HC ([doi](https://doi.org/10.1111/cgf.14826)) |
 
 ## Last run
 
-- `crossref` query “uncertainty visualization”: 40 papers
-- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “embedding visualization”: 40 papers
-- `arxiv` query “benchmark comparison table”: 0 papers
-- `openalex` query “benchmark comparison table”: 40 papers
+- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “latency breakdown”: 6 papers
+- `arxiv` query “dual-stream network”: 40 papers
+- `openalex` query “feedback control loop”: 40 papers
 
 ### Journals sampled in the last run
 
-- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
-- Journal of Urban Planning and Development
-- The Mathematics Enthusiast
-- Journal of Pipeline Systems Engineering and Practice
-- Computer Journal
-- Journal of Analytical Atomic Spectrometry
-- The Analyst
-- Chemistry Education Research and Practice
-- Far East Journal of Theoretical Statistics
+- arXiv cs.PF
 - arXiv cs.LG
+- arXiv cs.SE
+- Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300
+- arXiv cs.CR
+- arXiv cs.DC
 - arXiv cs.CV
+- arXiv cs.AI
 - arXiv eess.IV
-- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
-- arXiv cs.HC
 - arXiv cs.RO
-- arXiv cs.CL
-- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
-- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
-- arXiv q-fin.GN
-- arXiv cs.IR
-- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
-- Journée Visu 2022, Jun 2022, Bordeaux, France
-- Murdoch University Research Portal
-- Working paper - Bank of Greece
-- Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- Nusantara Journal of Law Studies
+- Pattern Recognition, Volume 172, Part B, April 2026
+- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
+- arXiv q-bio.NC
+- arXiv cs.SD
+- 2022-The 10th International Conference on Information Systems and Computing Technology
+- Machine Intelligence Research 2022
+- Expert Systems with Applications, 120280 (2023)
+- Knowledge Web Multidisciplinary International Journal
+- Campus Verlag eBooks
+- Progress in Physics of Metals
+- Zenodo (CERN European Organization for Nuclear Research)
 - International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
-- Integration of Industry and Education Journal
-- Brazilian Journal of Nephrology
-- TEKNOSAINS Jurnal Sains Teknologi dan Informatika
-- Archives of The Medicine and Case Reports
-- INSPIREE Indonesian Sport Innovation Review
-- Rock mechanics letters.
-- Journal Of Stem Cell Research
-- Croatian veterinary journal
+- Leiden University Press eBooks
+- World Journal of Gastroenterology
+- SBS Journal of Applied Business Research
+- Jurnal Indonesia Manajemen Informatika dan Komunikasi
+- Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+- Journal of Innovation Economics & Management
+- Revista Brasileira de Ciências Ambientais
+- Computers, materials & continua/Computers, materials & continua (Print)
+- Energy Engineering
+- Digital Discovery
+- Healthcare Engineering
+- Scientometrica
+- Korean Circulation Journal
+- International Journal of Engineering
+- Journal of Historical Research Law and Policy
+- EES Catalysis
