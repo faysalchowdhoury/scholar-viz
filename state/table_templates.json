@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 19,
- "updated_at": "2026-12-08T02:35:10+00:00",
+ "step": 20,
+ "updated_at": "2026-12-08T19:04:09+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,38 +19,36 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 180,
+   "support": 192,
    "sources": [
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850041",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cond-mat.quant-gas",
+     "journal": "arXiv cs.CL",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AR",
-     "doi": "10.1109/JETCAS.2026.3707339",
+     "journal": "arXiv cs.CR",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv eess.IV",
+     "journal": "arXiv cs.SE",
      "source": "arxiv",
-     "year": 2025
+     "year": 2026
+    },
+    {
+     "journal": "arXiv q-bio.QM",
+     "source": "arxiv",
+     "year": 2026
     },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2025
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 19,
+   "last_seen_step": 20,
    "origin": "seed"
   },
   {
@@ -66,19 +64,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 19,
+   "support": 21,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "doi": "10.1145/3711896.3737163",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -95,10 +82,21 @@
      "doi": "10.1016/j.eswa.2023.120280",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "Agriculture",
+     "doi": "10.3390/agriculture16232606",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 18,
+   "last_seen_step": 20,
    "origin": "seed"
   },
   {
@@ -219,19 +217,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 51,
+   "support": 53,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
      "doi": "10.18860/cauchy.v12i1.47354",
@@ -249,10 +236,22 @@
      "doi": "10.64548/rafid.2026.7",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Gynecologic Oncology",
+     "doi": "10.3802/jgo.2027.38.e30",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Research Square",
+     "doi": "10.21203/rs.3.rs-11863110/v1",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 19,
+   "last_seen_step": 20,
    "origin": "mined"
   },
   {
@@ -268,14 +267,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 33,
+   "support": 34,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2036",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -297,10 +290,16 @@
      "doi": "10.32604/ee.2026.074923",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-82136-y",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 19,
+   "last_seen_step": 20,
    "origin": "mined"
   }
  ]
