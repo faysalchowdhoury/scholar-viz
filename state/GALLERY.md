@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 20 (2026-12-08T19:04:09+00:00)._
+_Auto-generated at step 21 (2026-12-09T11:59:12+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 20 | 62 | 47 | 9 | 6 | 536 | 2090 | 100.0 |
+| 21 | 62 | 47 | 9 | 6 | 537 | 2171 | 100.0 |
 
 ## Newest recipes
 
@@ -37,7 +37,7 @@ _Auto-generated at step 20 (2026-12-08T19:04:09+00:00)._
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CL |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.CV |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.SE |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 | plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025 ([doi](https://doi.org/10.1109/BigData66926.2025.11401828)) |
@@ -45,50 +45,50 @@ _Auto-generated at step 20 (2026-12-08T19:04:09+00:00)._
 
 ## Last run
 
-- `openalex` query “Sankey diagram”: 40 papers
-- `crossref` query “violin plot”: 40 papers
-- `semanticscholar` query “confusion matrix”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “confusion matrix”: 40 papers
+- `crossref` query “small multiples”: 40 papers
+- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “chord diagram”: 40 papers
+- `arxiv` query “raincloud plot”: 1 papers
 
 ### Journals sampled in the last run
 
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Journal of Gynecologic Oncology
-- Energy Engineering
+- Journal of Materials in Civil Engineering
+- World Journal of Gastroenterology
+- Journal of Construction Engineering and Management
+- Journal of Pipeline Systems Engineering and Practice
+- INSPIREE: Indonesian Sport Innovation Review
+- Scientific Experiences in Applied Technology
+- Journal of Technology in Entrepreneurship and Strategic Management
+- Journal of Synchrotron Radiation
+- Aerospace Testing International
+- Journal of Science and Technology (Ghana)
+- Mundo FESC
+- Journal of Advanced Biotechnology and Experimental Therapeutics
+- Journal of Analytical Atomic Spectrometry
+- Journal of Applied Fluid Mechanics
+- RSC Pharmaceutics
+- The Analyst
+- Materials Chemistry Frontiers
+- Journal of Imaging Science and Technology
+- Lab on a Chip
 - RSC Sustainability
-- GeoJournal of Tourism and Geosites
-- Scientific Bulletin of Naval Academy
-- IRIS UniPA (University of Palermo)
-- Annals of Internal Medicine
-- Communications Earth & Environment
-- Research Square
-- Communications Biology
-- World Journal of Diabetes
-- Studies in Higher Education
-- Carbon Balance and Management
-- Anaesthesia
-- Environmental Economics and Policy Studies
-- Humanities and Social Sciences Communications
-- Journal of the Association for Information Science and Technology
-- Journal of the American Society for Mass Spectrometry
-- Scientific Reports
-- Nature Communications
-- npj Precision Oncology
-- Journal of Oral Microbiology
-- Beni-Suef University Journal of Basic and Applied Sciences
-- JMIR Aging
-- Clinical Cancer Research
-- NVA (Nasjonalt vitenarkiv)
-- Cancers
-- Clavius Revista académica de ciencia y tecnología
-- Hydrogeology Journal
-- Journal of Systems and Educational Management
-- Arbitrazh-Civil Procedure
-- JURIST
-- ResearchEquals
-- Agronomy
-- Academic Journal of Digital Economics and Stability
-- Conservatorium / Konservatoryum
-- Дальневосточный филологический журнал
+- Inorganic Chemistry Frontiers
+- The Innovation Drug Discovery
+- INGENIOUS
+- ESP Today
+- Digital Discovery
+- Revista Română de Geografie Politică
+- Applied Science Letters
+- Sustainable Business and Society in Emerging Economies
+- Journal of Business and Social Review in Emerging Economies
+- Notes Académiques de l Académie d agriculture de France / Academic Notes of the French Academy of Agriculture
+- Aquatic Ecosystems and Environmental Frontiers
+- Journal Economic Systems
+- Journal of Human Resources Training
+- Romanian Journal of Veterinary Sciences
+- arXiv math.CO
+- arXiv math.QA
+- arXiv hep-th
+- arXiv math.GT
+- arXiv cs.DS
+- arXiv math.PR

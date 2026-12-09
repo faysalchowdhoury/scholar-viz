@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 20,
- "updated_at": "2026-12-08T19:04:09+00:00",
+ "step": 21,
+ "updated_at": "2026-12-09T11:59:12+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,18 +19,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 192,
+   "support": 194,
    "sources": [
-    {
-     "journal": "arXiv cs.CL",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.SE",
      "source": "arxiv",
@@ -45,10 +35,21 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 20,
+   "last_seen_step": 21,
    "origin": "seed"
   },
   {
@@ -164,7 +165,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 29,
+   "support": 30,
    "sources": [
     {
      "journal": "Journal of Materials in Civil Engineering",
@@ -198,7 +199,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 19,
+   "last_seen_step": 21,
    "origin": "seed"
   },
   {
@@ -217,20 +218,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 53,
+   "support": 55,
    "sources": [
-    {
-     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.47354",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Revista Fluminense de Odontologia",
-     "doi": "10.22409/7dh4mn36",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Rawafed Journal for Social and Human Studies",
      "doi": "10.64548/rafid.2026.7",
@@ -248,10 +237,22 @@
      "doi": "10.21203/rs.3.rs-11863110/v1",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "INSPIREE: Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-245",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Romanian Journal of Veterinary Sciences",
+     "doi": "10.59463/rjvs.2025.4.19",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 20,
+   "last_seen_step": 21,
    "origin": "mined"
   },
   {

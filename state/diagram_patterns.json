@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 20,
- "updated_at": "2026-12-08T19:04:09+00:00",
+ "step": 21,
+ "updated_at": "2026-12-09T11:59:12+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,19 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 137,
+   "support": 139,
    "sources": [
-    {
-     "journal": "arXiv eess.AS",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv astro-ph.IM",
-     "doi": "10.1016/j.ascom.2026.101198}{10.1016/j.ascom.2026.101198",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CR",
      "source": "arxiv",
@@ -44,10 +33,21 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Pipeline Systems Engineering and Practice",
+     "doi": "10.1061/jpsea2.pseng-2308",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 20,
+   "last_seen_step": 21,
    "origin": "seed"
   },
   {
@@ -160,14 +160,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 127,
+   "support": 128,
    "sources": [
-    {
-     "journal": "Healthcare Engineering",
-     "doi": "10.5267/j.ijdns.2026.25",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "arXiv eess.SY",
      "source": "arxiv",
@@ -187,10 +181,15 @@
      "journal": "arXiv cs.NI",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 20,
+   "last_seen_step": 21,
    "origin": "seed"
   },
   {
@@ -254,18 +253,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 211,
+   "support": 213,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv quant-ph",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.SE",
      "source": "arxiv",
@@ -280,10 +269,22 @@
      "journal": "arXiv cs.HC",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Materials Chemistry Frontiers",
+     "doi": "10.1039/d6qm00589f",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 20,
+   "last_seen_step": 21,
    "origin": "mined"
   },
   {
