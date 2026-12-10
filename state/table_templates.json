@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 22,
- "updated_at": "2026-12-10T03:39:54+00:00",
+ "step": 23,
+ "updated_at": "2026-12-10T23:33:02+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,8 +19,18 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 212,
+   "support": 227,
    "sources": [
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2023
+    },
     {
      "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
      "doi": "10.1145/3845814.3850041",
@@ -28,32 +38,20 @@
      "year": 2027
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850066",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Agronomy",
+     "doi": "10.3390/agronomy16232475",
+     "source": "crossref",
+     "year": 2026
     },
     {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "INSPIREE Indonesian Sport Innovation Review",
-     "doi": "10.53905/inspiree.81-239",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Burleigh Dodds series in agricultural science",
-     "doi": "10.19103/as.2027.0178.24",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Methods in Ecology and Evolution",
+     "doi": "10.1111/2041-210x.70428",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 22,
+   "last_seen_step": 23,
    "origin": "seed"
   },
   {
@@ -69,38 +67,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 24,
+   "support": 28,
    "sources": [
-    {
-     "journal": "Agriculture",
-     "doi": "10.3390/agriculture16232606",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CL",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.LG",
      "doi": "10.1145/3711896.3737163",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
+     "doi": "10.1016/j.patcog.2025.112507",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Expert Systems with Applications, 120280 (2023)",
+     "doi": "10.1016/j.eswa.2023.120280",
+     "source": "arxiv",
+     "year": 2022
+    },
+    {
+     "journal": "Agriculture",
+     "doi": "10.3390/agriculture16232606",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 22,
+   "last_seen_step": 23,
    "origin": "seed"
   },
   {
@@ -118,7 +118,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 29,
+   "support": 31,
    "sources": [
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
@@ -150,7 +150,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 22,
+   "last_seen_step": 23,
    "origin": "seed"
   },
   {
@@ -168,14 +168,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 32,
+   "support": 33,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.15",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Sensors and Actuators B: Chemical, Volume 436, 1 August 2025, 137688",
      "doi": "10.1016/j.snb.2025.137688",
@@ -199,10 +193,16 @@
      "doi": "10.51244/ijrsi.2026.1311000179",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Remote Sensing",
+     "doi": "10.3390/rs18223993",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 22,
+   "last_seen_step": 23,
    "origin": "seed"
   },
   {
@@ -221,13 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 60,
+   "support": 61,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Water and Environmental Sustainability",
      "doi": "10.52293/wes.1206.1115",
@@ -251,10 +246,16 @@
      "doi": "10.32738/jeppm-2026-0197",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.23679561",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 22,
+   "last_seen_step": 23,
    "origin": "mined"
   },
   {
@@ -270,7 +271,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 36,
+   "support": 38,
    "sources": [
     {
      "journal": "arXiv cs.LG",
@@ -302,7 +303,7 @@
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 22,
+   "last_seen_step": 23,
    "origin": "mined"
   }
  ]

@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 22 (2026-12-10T03:39:54+00:00)._
+_Auto-generated at step 23 (2026-12-10T23:33:02+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 22 | 62 | 47 | 9 | 6 | 539 | 2291 | 100.0 |
+| 23 | 62 | 47 | 9 | 6 | 546 | 2411 | 100.0 |
 
 ## Newest recipes
 
@@ -33,63 +33,61 @@ _Auto-generated at step 22 (2026-12-10T03:39:54+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1118)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.AI |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CL |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Journal of Pedagogical Sociology and Psychology ([doi](https://doi.org/10.33902/jpsp.202646584)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | International journal of research and scientific innovation ([doi](https://doi.org/10.51244/ijrsi.2026.1311000179)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | SBS Journal of Applied Business Research ([doi](https://doi.org/10.70301/jour/sbs-jabr/2027/15/1/2)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.CL |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850086)) |
 | table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | arXiv cs.LG |
 
 ## Last run
 
-- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “embedding visualization”: 40 papers
-- `arxiv` query “benchmark comparison table”: 0 papers
-- `openalex` query “benchmark comparison table”: 40 papers
-- `openalex` query “attention map”: 40 papers
+- `arxiv` query “dual-stream network”: 40 papers
+- `openalex` query “feedback control loop”: 40 papers
+- `crossref` query “ridgeline plot”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.LG
 - arXiv cs.CV
+- arXiv cs.LG
+- arXiv cs.AI
 - arXiv eess.IV
-- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
-- arXiv cs.HC
 - arXiv cs.RO
-- arXiv cs.CL
-- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
-- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
-- arXiv q-fin.GN
-- arXiv cs.IR
-- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
-- Journée Visu 2022, Jun 2022, Bordeaux, France
-- Murdoch University Research Portal
-- Working paper - Bank of Greece
-- Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- Nusantara Journal of Law Studies
-- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
-- Integration of Industry and Education Journal
-- Brazilian Journal of Nephrology
-- Computer Journal
-- TEKNOSAINS Jurnal Sains Teknologi dan Informatika
-- Archives of The Medicine and Case Reports
-- INSPIREE Indonesian Sport Innovation Review
-- Rock mechanics letters.
-- Journal Of Stem Cell Research
-- Croatian veterinary journal
-- Zenodo (CERN European Organization for Nuclear Research)
-- International journal of research and scientific innovation
-- De Gruyter eBooks
+- Pattern Recognition, Volume 172, Part B, April 2026
+- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
+- arXiv q-bio.NC
+- arXiv cs.SD
+- 2022-The 10th International Conference on Information Systems and Computing Technology
+- Machine Intelligence Research 2022
+- Expert Systems with Applications, 120280 (2023)
+- Knowledge Web Multidisciplinary International Journal
 - Campus Verlag eBooks
 - Progress in Physics of Metals
-- Journal of Pedagogical Sociology and Psychology
-- World Wide Journal of Multidisciplinary Research and Development
-- Rendiconti online della Società Geologica Italiana
-- Cidades, comunidades e território/Cidades comunidades e territórios
-- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
-- CAUCHY Jurnal Matematika Murni dan Aplikasi
-- Journal of Law and Bibliometrics Studies
+- Zenodo (CERN European Organization for Nuclear Research)
+- Management of Biological Invasions
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- Power, Control and Data Processing Systems
+- Brazilian Journal of Nephrology
+- Leiden University Press eBooks
+- World Journal of Gastroenterology
+- SBS Journal of Applied Business Research
+- Jurnal Indonesia Manajemen Informatika dan Komunikasi
+- Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+- Journal of Innovation Economics & Management
+- Revista Brasileira de Ciências Ambientais
+- Computers, materials & continua/Computers, materials & continua (Print)
+- Energy Engineering
+- Environmental Science Processes & Impacts
+- Digital Discovery
+- Healthcare Engineering
+- Scientometrica
+- Arbitrazh-Civil Procedure
+- Theoretical and Applied Climatology
+- JURIST
+- Acta Theologica
+- JKP - Jurnal Kelautan dan Pesisir
+- Languages and Folklore of Indigenous Peoples of Siberia
