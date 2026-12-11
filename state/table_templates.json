@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 23,
- "updated_at": "2026-12-10T23:33:02+00:00",
+ "step": 24,
+ "updated_at": "2026-12-11T15:49:25+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,39 +19,36 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 227,
+   "support": 239,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.RO",
      "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850041",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Agronomy",
-     "doi": "10.3390/agronomy16232475",
-     "source": "crossref",
      "year": 2026
     },
     {
-     "journal": "Methods in Ecology and Evolution",
-     "doi": "10.1111/2041-210x.70428",
-     "source": "crossref",
+     "journal": "arXiv cond-mat.mes-hall",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.SP",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv econ.GN",
+     "source": "arxiv",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 23,
+   "last_seen_step": 24,
    "origin": "seed"
   },
   {
@@ -118,14 +115,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 31,
+   "support": 32,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2089",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
      "doi": "10.1016/j.patcog.2025.112507",
@@ -147,10 +138,15 @@
      "journal": "arXiv eess.IV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 23,
+   "last_seen_step": 24,
    "origin": "seed"
   },
   {
@@ -168,14 +164,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 33,
+   "support": 36,
    "sources": [
-    {
-     "journal": "Sensors and Actuators B: Chemical, Volume 436, 1 August 2025, 137688",
-     "doi": "10.1016/j.snb.2025.137688",
-     "source": "arxiv",
-     "year": 2024
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.12",
@@ -199,10 +189,16 @@
      "doi": "10.3390/rs18223993",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.15",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 23,
+   "last_seen_step": 24,
    "origin": "seed"
   },
   {
@@ -221,26 +217,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 61,
+   "support": 65,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1115",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1118",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
-     "doi": "10.23863/kalem.2026.357",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Engineering Project and Production Management",
      "doi": "10.32738/jeppm-2026-0197",
@@ -252,10 +230,28 @@
      "doi": "10.5281/zenodo.23679561",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
+     "doi": "10.18860/cauchy.v12i1.47354",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Revista Fluminense de Odontologia",
+     "doi": "10.22409/7dh4mn36",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Rawafed Journal for Social and Human Studies",
+     "doi": "10.64548/rafid.2026.7",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 23,
+   "last_seen_step": 24,
    "origin": "mined"
   },
   {
