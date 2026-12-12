@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 24,
- "updated_at": "2026-12-11T15:49:25+00:00",
+ "step": 25,
+ "updated_at": "2026-12-12T09:55:51+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,36 +19,36 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 239,
+   "support": 255,
    "sources": [
     {
-     "journal": "arXiv cs.RO",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cond-mat.mes-hall",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.SE",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv econ.GN",
+     "journal": "arXiv cs.DB",
      "source": "arxiv",
-     "year": 2026
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 24,
+   "last_seen_step": 25,
    "origin": "seed"
   },
   {
@@ -64,14 +64,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 28,
+   "support": 30,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "doi": "10.1145/3711896.3737163",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -94,10 +88,15 @@
      "doi": "10.3390/agriculture16232606",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 23,
+   "last_seen_step": 25,
    "origin": "seed"
   },
   {
@@ -115,20 +114,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 32,
+   "support": 35,
    "sources": [
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -143,10 +130,20 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 24,
+   "last_seen_step": 25,
    "origin": "seed"
   },
   {
@@ -267,13 +264,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 38,
+   "support": 40,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -296,10 +288,15 @@
      "doi": "10.1038/s41598-026-82136-y",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 23,
+   "last_seen_step": 25,
    "origin": "mined"
   }
  ]
