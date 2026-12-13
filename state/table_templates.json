@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 25,
- "updated_at": "2026-12-12T09:55:51+00:00",
+ "step": 26,
+ "updated_at": "2026-12-13T04:54:28+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,36 +19,39 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 255,
+   "support": 259,
    "sources": [
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.DB",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Journal of Applied Fluid Mechanics",
+     "doi": "10.47176/jafm.20.2.4763",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123989",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Perfect: Journal of Smart Algorithms",
+     "doi": "10.62671/perfect.v4i1.335",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 26,
    "origin": "seed"
   },
   {
@@ -214,26 +217,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 65,
+   "support": 68,
    "sources": [
-    {
-     "journal": "Journal of Engineering Project and Production Management",
-     "doi": "10.32738/jeppm-2026-0197",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.47354",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Revista Fluminense de Odontologia",
      "doi": "10.22409/7dh4mn36",
@@ -245,10 +230,28 @@
      "doi": "10.64548/rafid.2026.7",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1115",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.124236",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Korean Circulation Journal",
+     "doi": "10.4070/kcj.2025.0522",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 24,
+   "last_seen_step": 26,
    "origin": "mined"
   },
   {
@@ -264,19 +267,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 40,
+   "support": 43,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.569",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Energy Engineering",
      "doi": "10.32604/ee.2026.074923",
@@ -293,10 +285,22 @@
      "journal": "arXiv cs.HC",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Rock Mechanics Letters",
+     "doi": "10.70425/rml.202701.56",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Engineering",
+     "doi": "10.5829/ije.2027.40.01a.06",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 25,
+   "last_seen_step": 26,
    "origin": "mined"
   }
  ]

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 25,
- "updated_at": "2026-12-12T09:55:51+00:00",
+ "step": 26,
+ "updated_at": "2026-12-13T04:54:28+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,18 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 179,
+   "support": 181,
    "sources": [
-    {
-     "journal": "arXiv physics.chem-ph",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.SE",
      "doi": "10.1145/3843775.3844549",
@@ -44,10 +34,21 @@
      "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 26,
    "origin": "seed"
   },
   {
@@ -108,14 +109,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 35,
+   "support": 36,
    "sources": [
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.076832",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Energy Engineering",
      "doi": "10.32604/ee.2026.077001",
@@ -136,10 +131,16 @@
      "journal": "arXiv cs.NI",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Digital Discovery",
+     "doi": "10.1039/d6dd00590j",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 26,
    "origin": "seed"
   },
   {
@@ -157,23 +158,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 166,
+   "support": 169,
    "sources": [
-    {
-     "journal": "arXiv cs.NI",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -183,10 +169,27 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Rock Mechanics Letters",
+     "doi": "10.70425/rml.202701.56",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 26,
    "origin": "seed"
   },
   {
@@ -202,18 +205,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 32,
+   "support": 34,
    "sources": [
-    {
-     "journal": "arXiv cs.NE",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.DB",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -228,10 +221,22 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.514",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Perfect: Journal of Smart Algorithms",
+     "doi": "10.62671/perfect.v4i1.335",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 26,
    "origin": "seed"
   },
   {

@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 25 (2026-12-12T09:55:51+00:00)._
+_Auto-generated at step 26 (2026-12-13T04:54:28+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 25 | 62 | 47 | 9 | 6 | 550 | 2646 | 100.0 |
+| 26 | 62 | 47 | 9 | 6 | 555 | 2727 | 100.0 |
 
 ## Newest recipes
 
@@ -31,7 +31,7 @@ _Auto-generated at step 25 (2026-12-12T09:55:51+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1118)) |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | IEEE Transactions on Image Processing ([doi](https://doi.org/10.1109/TIP.2022.3148874)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
 | diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv astro-ph.IM ([doi](https://doi.org/10.1016/j.ascom.2026.101198}{10.1016/j.ascom.2026.101198)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
@@ -40,55 +40,49 @@ _Auto-generated at step 25 (2026-12-12T09:55:51+00:00)._
 | diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.SE |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.CV |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | arXiv cs.LG |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv physics.chem-ph |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Energy Engineering ([doi](https://doi.org/10.32604/ee.2026.074923)) |
 
 ## Last run
 
-- `crossref` query “violin plot”: 40 papers
-- `semanticscholar` query “confusion matrix”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “confusion matrix”: 40 papers
-- `arxiv` query “architecture diagram”: 35 papers
+- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “chord diagram”: 40 papers
+- `arxiv` query “raincloud plot”: 1 papers
+- `openalex` query “forest plot”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Systems and Educational Management
-- Arbitrazh-Civil Procedure
-- Sensors
-- Theoretical and Applied Climatology
-- JURIST
-- Acta Theologica
-- JKP - Jurnal Kelautan dan Pesisir
-- ResearchEquals
-- Agronomy
-- Scientific Reports
-- Academic Journal of Digital Economics and Stability
-- Conservatorium / Konservatoryum
-- Дальневосточный филологический журнал
-- Remote Sensing
-- Jurnal Minfo Polgan
-- Scientific Data
-- The Journal of Chemical Physics
-- Akuntansi
-- Studies in the Novel
-- Open Forum Infectious Diseases
-- East African Journal of Arts and Social Sciences
-- Journal of Urban Planning and Development
-- Jurnal Algoritma
-- Вестник смоленской государственной медицинской академии
-- The Stata Journal: Promoting communications on statistics and Stata
-- Oil Crops
-- Korean Music Education Society
-- Expert Systems
-- Electronics
-- Vestnik NSU. Series: History and Philology
-- Journal of Functional Morphology and Kinesiology
-- Agriculture
-- BioRisk
-- Nizhnevartovsk Philological Bulletin
-- 2017 4th International Conference on Signal Processing and Integrated Networks (SPIN), pp. 550-554 (2017)
-- arXiv cs.CV
-- arXiv cs.DB
-- arXiv cs.LG
-- arXiv eess.IV
-- arXiv cs.AI
+- arXiv hep-th
+- arXiv math.CO
+- arXiv math.QA
+- arXiv math.GT
+- arXiv cs.DS
+- arXiv math.PR
+- arXiv cs.DL
+- arXiv math.AT
+- arXiv cs.HC
+- arXiv nlin.SI
+- arXiv q-bio.BM
+- European Journal of Combinatorics, 2026
+- arXiv math.AG
+- European Journal of Combinatorics Volume 130, December 2025, 104221
+- De Gruyter eBooks
+- Records of Natural Products
+- Water and Environmental Sustainability
+- Zenodo (CERN European Organization for Nuclear Research)
+- Rendiconti online della Società Geologica Italiana
+- Burleigh Dodds series in agricultural science
+- Computer Journal
+- Journal of Applied Fluid Mechanics
+- World Journal of Gastroenterology
+- Rock Mechanics Letters
+- Jurnal Indonesia Manajemen Informatika dan Komunikasi
+- Perfect: Journal of Smart Algorithms
+- Statistica Sinica
+- Developmental Psychology
+- Energy Engineering
+- Industrial Chemistry and Materials
+- Korean Circulation Journal
+- International Journal of Engineering
+- Digital Discovery
+- Environmental Science Advances
