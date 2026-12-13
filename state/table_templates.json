@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 26,
- "updated_at": "2026-12-13T04:54:28+00:00",
+ "step": 27,
+ "updated_at": "2026-12-13T22:16:14+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,39 +19,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 259,
+   "support": 269,
    "sources": [
     {
-     "journal": "arXiv cs.DB",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Journal of Applied Fluid Mechanics",
-     "doi": "10.47176/jafm.20.2.4763",
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i2.9",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123989",
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2088443.1071",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Perfect: Journal of Smart Algorithms",
-     "doi": "10.62671/perfect.v4i1.335",
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2096254.1104",
      "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2093054.1091",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i2.9",
+     "source": "crossref",
      "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 26,
+   "last_seen_step": 27,
    "origin": "seed"
   },
   {
@@ -117,13 +119,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 35,
+   "support": 37,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -143,10 +140,16 @@
      "journal": "arXiv cs.CR",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2096254.1104",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 27,
    "origin": "seed"
   },
   {
@@ -164,26 +167,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 36,
+   "support": 40,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.12",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International journal of research and scientific innovation",
-     "doi": "10.51244/ijrsi.2026.1311000179",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Remote Sensing",
      "doi": "10.3390/rs18223993",
@@ -195,10 +180,28 @@
      "doi": "10.67449/jodesma.v1i3.15",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.15",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.14",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.12",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 24,
+   "last_seen_step": 27,
    "origin": "seed"
   },
   {
@@ -217,41 +220,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 68,
+   "support": 74,
    "sources": [
     {
-     "journal": "Revista Fluminense de Odontologia",
-     "doi": "10.22409/7dh4mn36",
-     "source": "crossref",
+     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
+     "doi": "10.18860/cauchy.v12i1.46422",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Rawafed Journal for Social and Human Studies",
-     "doi": "10.64548/rafid.2026.7",
-     "source": "crossref",
+     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
+     "doi": "10.18860/cauchy.v12i1.46703",
+     "source": "openalex",
      "year": 2027
     },
     {
      "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1115",
+     "doi": "10.52293/wes.1206.1118",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124236",
+     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
+     "doi": "10.23863/kalem.2026.357",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Korean Circulation Journal",
-     "doi": "10.4070/kcj.2025.0522",
+     "journal": "Journal of Engineering Project and Production Management",
+     "doi": "10.32738/jeppm-2026-0197",
      "source": "openalex",
      "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 26,
+   "last_seen_step": 27,
    "origin": "mined"
   },
   {
@@ -267,14 +270,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 43,
+   "support": 44,
    "sources": [
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.074923",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Scientific Reports",
      "doi": "10.1038/s41598-026-82136-y",
@@ -297,10 +294,16 @@
      "doi": "10.5829/ije.2027.40.01a.06",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Engineering, Project, and Production Management",
+     "doi": "10.32738/jeppm-2025-362",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 26,
+   "last_seen_step": 27,
    "origin": "mined"
   }
  ]

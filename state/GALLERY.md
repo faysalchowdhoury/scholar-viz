@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 26 (2026-12-13T04:54:28+00:00)._
+_Auto-generated at step 27 (2026-12-13T22:16:14+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 26 | 62 | 47 | 9 | 6 | 555 | 2727 | 100.0 |
+| 27 | 62 | 47 | 9 | 6 | 564 | 2847 | 100.0 |
 
 ## Newest recipes
 
@@ -31,58 +31,64 @@ _Auto-generated at step 26 (2026-12-13T04:54:28+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | IEEE Transactions on Image Processing ([doi](https://doi.org/10.1109/TIP.2022.3148874)) |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Technische Universität Dortmund Eldorado (Technische Universität Dortmund) ([doi](https://doi.org/10.17877/tudobooks-11.168)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv astro-ph.IM ([doi](https://doi.org/10.1016/j.ascom.2026.101198}{10.1016/j.ascom.2026.101198)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.LG |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.SE |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Journal of Soft Computing in Civil Engineering ([doi](https://doi.org/10.22115/scce.2026.2310)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv physics.chem-ph |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Energy Engineering ([doi](https://doi.org/10.32604/ee.2026.074923)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850086)) |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-026-82136-y)) |
 
 ## Last run
 
-- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “chord diagram”: 40 papers
-- `arxiv` query “raincloud plot”: 1 papers
-- `openalex` query “forest plot”: 40 papers
+- `arxiv` query “benchmark comparison table”: 0 papers
+- `openalex` query “benchmark comparison table”: 40 papers
+- `openalex` query “attention map”: 40 papers
+- `crossref` query “multi-objective trade-off”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv hep-th
-- arXiv math.CO
-- arXiv math.QA
-- arXiv math.GT
-- arXiv cs.DS
-- arXiv math.PR
-- arXiv cs.DL
-- arXiv math.AT
-- arXiv cs.HC
-- arXiv nlin.SI
-- arXiv q-bio.BM
-- European Journal of Combinatorics, 2026
-- arXiv math.AG
-- European Journal of Combinatorics Volume 130, December 2025, 104221
-- De Gruyter eBooks
-- Records of Natural Products
+- Murdoch University Research Portal
+- Working paper - Bank of Greece
 - Water and Environmental Sustainability
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- Nusantara Journal of Law Studies
+- CAUCHY Jurnal Matematika Murni dan Aplikasi
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- Integration of Industry and Education Journal
+- Brazilian Journal of Nephrology
+- Power, Control and Data Processing Systems
 - Zenodo (CERN European Organization for Nuclear Research)
+- De Gruyter eBooks
+- Campus Verlag eBooks
+- Progress in Physics of Metals
+- Journal of Pedagogical Sociology and Psychology
+- World Wide Journal of Multidisciplinary Research and Development
 - Rendiconti online della Società Geologica Italiana
+- Cidades, comunidades e território/Cidades comunidades e territórios
+- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
+- Journal of Law and Bibliometrics Studies
 - Burleigh Dodds series in agricultural science
-- Computer Journal
-- Journal of Applied Fluid Mechanics
-- World Journal of Gastroenterology
-- Rock Mechanics Letters
-- Jurnal Indonesia Manajemen Informatika dan Komunikasi
-- Perfect: Journal of Smart Algorithms
-- Statistica Sinica
-- Developmental Psychology
-- Energy Engineering
-- Industrial Chemistry and Materials
-- Korean Circulation Journal
-- International Journal of Engineering
-- Digital Discovery
-- Environmental Science Advances
+- Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas
+- Journal of Engineering Project and Production Management
+- Journal of Nusantara Studies (JONUS)
+- Journal of Advances in Environmental Health Research
+- Gestion et management public
+- International Scientific Spectrum
+- Records of Natural Products
+- i-manager's Journal on Computer Science
+- Journal of Structural Design and Construction Practice
+- Hyrcanian Journal of Clinical Medicine
+- Journal of Engineering, Project, and Production Management
+- Journal of World Trade
+- Journal of Transportation Engineering, Part A: Systems
+- Archives of The Medicine and Case Reports
+- Jurnal Indonesia : Manajemen Informatika dan Komunikasi
+- Revista Brasileira de Ciências Ambientais
+- Retina
+- Chemical Science
