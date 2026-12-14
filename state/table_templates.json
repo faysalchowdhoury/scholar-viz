@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 27,
- "updated_at": "2026-12-13T22:16:14+00:00",
+ "step": 28,
+ "updated_at": "2026-12-14T14:54:12+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,41 +19,38 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 269,
+   "support": 276,
    "sources": [
     {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2088443.1071",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2093054.1091",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
+     "journal": "Agronomy",
+     "doi": "10.3390/agronomy16232475",
      "source": "crossref",
-     "year": 2027
+     "year": 2026
+    },
+    {
+     "journal": "Methods in Ecology and Evolution",
+     "doi": "10.1111/2041-210x.70428",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv physics.chem-ph",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 27,
+   "last_seen_step": 28,
    "origin": "seed"
   },
   {
@@ -69,7 +66,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 30,
+   "support": 31,
    "sources": [
     {
      "journal": "arXiv cs.CV",
@@ -101,7 +98,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 25,
+   "last_seen_step": 28,
    "origin": "seed"
   },
   {
@@ -167,7 +164,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 40,
+   "support": 41,
    "sources": [
     {
      "journal": "Remote Sensing",
@@ -201,7 +198,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 27,
+   "last_seen_step": 28,
    "origin": "seed"
   },
   {
@@ -220,20 +217,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 74,
+   "support": 76,
    "sources": [
-    {
-     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.46422",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "CAUCHY Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.46703",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Water and Environmental Sustainability",
      "doi": "10.52293/wes.1206.1118",
@@ -251,10 +236,22 @@
      "doi": "10.32738/jeppm-2026-0197",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.23679561",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 27,
+   "last_seen_step": 28,
    "origin": "mined"
   },
   {
@@ -270,19 +267,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 44,
+   "support": 46,
    "sources": [
-    {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-82136-y",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Rock Mechanics Letters",
      "doi": "10.70425/rml.202701.56",
@@ -300,10 +286,22 @@
      "doi": "10.32738/jeppm-2025-362",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Energy Engineering",
+     "doi": "10.32604/ee.2026.074923",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-82136-y",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 27,
+   "last_seen_step": 28,
    "origin": "mined"
   }
  ]
