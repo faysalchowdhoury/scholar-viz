@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 28,
- "updated_at": "2026-12-14T14:54:12+00:00",
+ "step": 29,
+ "updated_at": "2026-12-15T14:26:20+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,38 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 276,
+   "support": 304,
    "sources": [
     {
-     "journal": "Agronomy",
-     "doi": "10.3390/agronomy16232475",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Methods in Ecology and Evolution",
-     "doi": "10.1111/2041-210x.70428",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.HC",
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AI",
+     "journal": "arXiv cond-mat.mtrl-sci",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv physics.chem-ph",
+     "journal": "2026 IEEE Congress on Evolutionary Computation (CEC)",
+     "doi": "10.1109/CEC69861.2026.11727230",
      "source": "arxiv",
-     "year": 2024
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.IR",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 28,
+   "last_seen_step": 29,
    "origin": "seed"
   },
   {
@@ -116,13 +115,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 37,
+   "support": 41,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -143,10 +137,15 @@
      "doi": "10.30511/pcdp.2026.2096254.1104",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 27,
+   "last_seen_step": 29,
    "origin": "seed"
   },
   {
@@ -217,20 +216,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 76,
+   "support": 78,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1118",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
-     "doi": "10.23863/kalem.2026.357",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Engineering Project and Production Management",
      "doi": "10.32738/jeppm-2026-0197",
@@ -248,10 +235,22 @@
      "doi": "10.1556/446.2026.00361",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Revista Fluminense de Odontologia",
+     "doi": "10.22409/7dh4mn36",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Rawafed Journal for Social and Human Studies",
+     "doi": "10.64548/rafid.2026.7",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 28,
+   "last_seen_step": 29,
    "origin": "mined"
   },
   {
@@ -267,14 +266,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 46,
+   "support": 47,
    "sources": [
-    {
-     "journal": "Rock Mechanics Letters",
-     "doi": "10.70425/rml.202701.56",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "International Journal of Engineering",
      "doi": "10.5829/ije.2027.40.01a.06",
@@ -298,10 +291,15 @@
      "doi": "10.1038/s41598-026-82136-y",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.RO",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 28,
+   "last_seen_step": 29,
    "origin": "mined"
   }
  ]
