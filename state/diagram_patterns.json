@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 29,
- "updated_at": "2026-12-15T14:26:20+00:00",
+ "step": 30,
+ "updated_at": "2026-12-16T08:50:35+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,37 +17,37 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 208,
+   "support": 219,
    "sources": [
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Indonesian Community Empowerment Journal",
-     "doi": "10.37275/icejournal.v6i2.66",
-     "source": "crossref",
-     "year": 2029
-    },
-    {
-     "journal": "arXiv physics.flu-dyn",
+     "journal": "arXiv physics.chem-ph",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv astro-ph.CO",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.IR",
+     "journal": "arXiv cs.SE",
+     "doi": "10.1145/3843775.3844549",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.SE",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -109,24 +109,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 46,
+   "support": 49,
    "sources": [
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.076832",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv eess.SY",
      "source": "arxiv",
@@ -136,10 +120,27 @@
      "journal": "arXiv cond-mat.mtrl-sci",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.NI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Energy Engineering",
+     "doi": "10.32604/ee.2026.080534",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Fractal and Fractional",
+     "doi": "10.3390/fractalfract10120899",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -157,19 +158,17 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 192,
+   "support": 199,
    "sources": [
     {
-     "journal": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.002",
-     "source": "openalex",
-     "year": 2027
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     },
     {
-     "journal": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.004",
-     "source": "openalex",
-     "year": 2027
+     "journal": "arXiv cs.DC",
+     "source": "arxiv",
+     "year": 2026
     },
     {
      "journal": "arXiv cs.CV",
@@ -177,18 +176,19 @@
      "year": 2026
     },
     {
-     "journal": "arXiv cond-mat.mes-hall",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -204,8 +204,23 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 35,
+   "support": 39,
    "sources": [
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.DB",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
+    },
     {
      "journal": "arXiv cs.CR",
      "source": "arxiv",
@@ -215,27 +230,10 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2025
-    },
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.514",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Perfect: Journal of Smart Algorithms",
-     "doi": "10.62671/perfect.v4i1.335",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 28,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -253,36 +251,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 328,
+   "support": 370,
    "sources": [
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
-     "year": 2026
+     "year": 2022
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "EPTCS 223, 2016, pp. 83-97",
+     "doi": "10.4204/EPTCS.223.6",
      "source": "arxiv",
-     "year": 2026
+     "year": 2016
     },
     {
-     "journal": "arXiv cs.AR",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
-     "year": 2026
+     "year": 2012
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cond-mat.mtrl-sci",
-     "source": "arxiv",
+     "journal": "Symmetry",
+     "doi": "10.3390/sym18122111",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "mined"
   },
   {
@@ -302,39 +303,37 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 104,
+   "support": 115,
    "sources": [
     {
-     "journal": "Journal of Engineering Project and Production Management",
-     "doi": "10.32738/jeppm-2026-0197",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.002",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.076832",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv eess.SY",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "HAL",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Research Square",
+     "doi": "10.21203/rs.3.rs-9672720/v1",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "mined"
   },
   {

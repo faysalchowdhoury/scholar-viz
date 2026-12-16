@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 29,
- "updated_at": "2026-12-15T14:26:20+00:00",
+ "step": 30,
+ "updated_at": "2026-12-16T08:50:35+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,37 +19,36 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 304,
+   "support": 320,
    "sources": [
     {
-     "journal": "arXiv cs.DC",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cond-mat.mtrl-sci",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "2026 IEEE Congress on Evolutionary Computation (CEC)",
-     "doi": "10.1109/CEC69861.2026.11727230",
+     "journal": "arXiv cs.SE",
      "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.IR",
-     "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.DB",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -65,7 +64,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 31,
+   "support": 32,
    "sources": [
     {
      "journal": "arXiv cs.CV",
@@ -97,7 +96,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 28,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -115,13 +114,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 41,
+   "support": 45,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.AI",
      "source": "arxiv",
@@ -142,10 +136,16 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "seed"
   },
   {
@@ -266,14 +266,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 47,
+   "support": 48,
    "sources": [
-    {
-     "journal": "International Journal of Engineering",
-     "doi": "10.5829/ije.2027.40.01a.06",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Engineering, Project, and Production Management",
      "doi": "10.32738/jeppm-2025-362",
@@ -296,10 +290,15 @@
      "journal": "arXiv cs.RO",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 29,
+   "last_seen_step": 30,
    "origin": "mined"
   }
  ]
