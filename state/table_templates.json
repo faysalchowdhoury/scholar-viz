@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 32,
- "updated_at": "2026-12-17T06:37:32+00:00",
+ "step": 33,
+ "updated_at": "2026-12-17T13:46:42+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,40 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 328,
+   "support": 337,
    "sources": [
     {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2050",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2093054.1091",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.PF",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv physics.chem-ph",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "arXiv cond-mat.quant-gas",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "doi": "10.1109/JETCAS.2026.3707339",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 32,
+   "last_seen_step": 33,
    "origin": "seed"
   },
   {
@@ -223,14 +220,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 86,
+   "support": 87,
    "sources": [
-    {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124236",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Revista Contabilidade &amp; Finanças",
      "doi": "10.1590/1808-057x20262570",
@@ -254,10 +245,16 @@
      "doi": "10.32738/jeppm-2026-0197",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 32,
+   "last_seen_step": 33,
    "origin": "mined"
   },
   {
@@ -273,20 +270,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 53,
+   "support": 55,
    "sources": [
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.569",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Rock Mechanics Letters",
-     "doi": "10.70425/rml.202701.56",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2051",
@@ -304,10 +289,21 @@
      "doi": "10.32738/jeppm-2025-362",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-82136-y",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 32,
+   "last_seen_step": 33,
    "origin": "mined"
   }
  ]
