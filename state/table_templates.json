@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 33,
- "updated_at": "2026-12-17T13:46:42+00:00",
+ "step": 34,
+ "updated_at": "2026-12-17T22:29:24+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,37 +19,39 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 337,
+   "support": 371,
    "sources": [
     {
-     "journal": "arXiv cs.AI",
+     "journal": "arXiv cond-mat.mtrl-sci",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv physics.chem-ph",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cond-mat.quant-gas",
+     "journal": "2026 IEEE Congress on Evolutionary Computation (CEC)",
+     "doi": "10.1109/CEC69861.2026.11727230",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AR",
-     "doi": "10.1109/JETCAS.2026.3707339",
+     "journal": "arXiv cs.IR",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Clinical Epigenetics",
+     "doi": "10.1186/s13148-026-02297-5",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Industrial & Engineering Chemistry Research",
+     "doi": "10.1021/acs.iecr.6c03035",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 33,
+   "last_seen_step": 34,
    "origin": "seed"
   },
   {
@@ -116,14 +118,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 48,
+   "support": 51,
    "sources": [
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -146,10 +142,15 @@
      "doi": "10.1061/ajrua6.rueng-2089",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 32,
+   "last_seen_step": 34,
    "origin": "seed"
   },
   {
@@ -167,20 +168,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 44,
+   "support": 46,
    "sources": [
-    {
-     "journal": "Remote Sensing",
-     "doi": "10.3390/rs18223993",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.15",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.15",
@@ -198,10 +187,22 @@
      "doi": "10.67449/jodesma.v1i3.12",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Frontiers in Research Metrics and Analytics",
+     "doi": "10.3389/frma.2026.1945843",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "International Journal of Ophthalmology",
+     "doi": "10.18240/ijo.2027.01.11",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 32,
+   "last_seen_step": 34,
    "origin": "seed"
   },
   {
@@ -220,14 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 87,
+   "support": 88,
    "sources": [
-    {
-     "journal": "Revista Contabilidade &amp; Finanças",
-     "doi": "10.1590/1808-057x20262570",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Water and Environmental Sustainability",
      "doi": "10.52293/wes.1206.1118",
@@ -251,10 +246,16 @@
      "doi": "10.1556/446.2026.00361",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Gynecologic Oncology",
+     "doi": "10.3802/jgo.2027.38.e30",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 33,
+   "last_seen_step": 34,
    "origin": "mined"
   },
   {
@@ -270,14 +271,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 55,
+   "support": 56,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2051",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2036",
@@ -300,10 +295,15 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.RO",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 33,
+   "last_seen_step": 34,
    "origin": "mined"
   }
  ]

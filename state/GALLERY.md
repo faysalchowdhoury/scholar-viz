@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 33 (2026-12-17T13:46:42+00:00)._
+_Auto-generated at step 34 (2026-12-17T22:29:24+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 33 | 62 | 47 | 9 | 6 | 609 | 3489 | 100.0 |
+| 34 | 62 | 47 | 9 | 6 | 631 | 3609 | 100.0 |
 
 ## Newest recipes
 
@@ -22,73 +22,73 @@ _Auto-generated at step 33 (2026-12-17T13:46:42+00:00)._
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
 | plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.HC |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv eess.SP |
-| plot | flow diagram | — | single-panel | 100.0 | 0.384 | IRIS UniPA (University of Palermo) |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv cs.CV |
+| plot | flow diagram | — | single-panel | 100.0 | 0.384 | i-manager's Journal on Material Science ([doi](https://doi.org/10.26634/jms.14.1.11266)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
 | plot | saliency map | annotation, significance-marker, spatial | paired panels | 100.0 | 0.146 | arXiv cs.CV |
 | plot | annotated heatmap | clustering, significance-marker, spatial, uncertainty-band | single-panel | 100.0 | 0.133 | 2023 2nd International Conference on Applied Artificial Intelligence and Computing (ICAAIC) ([doi](https://doi.org/10.1109/ICAAIC56838.2023.10140204)) |
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
-| plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Information and Communication Technology ([doi](https://doi.org/10.32890/jict2026.25.4.1)) |
+| plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | arXiv cs.HC |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850039)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Journal of Engineering Project and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-0197)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Nature Communications ([doi](https://doi.org/10.1038/s41467-026-79748-3)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.CR |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv eess.SP |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.CV |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2051)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv math.OC |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2036)) |
 
 ## Last run
 
-- `crossref` query “ridgeline plot”: 40 papers
-- `semanticscholar` query “parallel coordinates”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “parallel coordinates”: 40 papers
-- `arxiv` query “calibration curve”: 40 papers
+- `semanticscholar` query “heatmap”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “heatmap”: 40 papers
+- `arxiv` query “Pareto front”: 40 papers
+- `openalex` query “Sankey diagram”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Irrigation and Drainage Engineering
-- INMATEH Agricultural Engineering
-- Arbitrazh-Civil Procedure
-- Frontiers in Conservation Science
-- Tree Genetics &amp; Genomes
-- Флагман науки
-- Agriculture
-- Studies in Theory of Literary Plot and Narratology
-- 'Atiqot
-- Progress in Agricultural Engineering Sciences
-- Növénytermelés
-- Sensors
-- Theoretical and Applied Climatology
-- JURIST
-- Acta Theologica
-- JKP - Jurnal Kelautan dan Pesisir
-- ResearchEquals
-- Agronomy
-- Scientific Reports
-- Academic Journal of Digital Economics and Stability
-- Дальневосточный филологический журнал
-- Remote Sensing
-- Scientific Data
-- The Journal of Chemical Physics
-- Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar
-- Studies in the Novel
-- Open Forum Infectious Diseases
-- East African Journal of Arts and Social Sciences
-- Journal of Urban Planning and Development
 - arXiv cs.CV
-- arXiv math.SP
-- arXiv cs.SE
-- arXiv cs.HC
-- arXiv cs.RO
-- arXiv stat.AP
+- arXiv cs.LG
+- arXiv eess.SP
+- arXiv cs.DS
 - arXiv cs.AI
-- arXiv cs.DC
-- arXiv astro-ph.SR
-- Monthly Notices of the Royal Astronomical Society, Volume 546, Issue 4, March 2026, stag222
+- arXiv eess.SY
+- arXiv cs.RO
+- 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8
+- arXiv cs.HC
+- arXiv cond-mat.mes-hall
+- arXiv econ.GN
+- arXiv cs.CL
 - arXiv stat.ML
+- arXiv cs.CE
+- arXiv cs.NE
+- arXiv math.OC
+- arXiv cond-mat.mtrl-sci
+- arXiv cs.AR
+- arXiv cs.CG
+- arXiv physics.comp-ph
+- arXiv cs.DC
+- arXiv physics.flu-dyn
+- 2026 IEEE Congress on Evolutionary Computation (CEC)
+- arXiv hep-th
+- arXiv cs.IR
+- Journal of Pedagogical Sociology and Psychology
+- Terra Alimentaria
+- International Journal of Engineering
+- Journal of Gynecologic Oncology
+- Energy Engineering
+- RSC Sustainability
+- GeoJournal of Tourism and Geosites
+- Zenodo (CERN European Organization for Nuclear Research)
+- Journal of Construction Engineering Management & Innovation
+- Nature Food
+- Nature
+- Science Advances
+- ACM Transactions on Software Engineering and Methodology
+- npj Science of Food
+- BMC Veterinary Research
