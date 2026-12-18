@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 35,
- "updated_at": "2026-12-18T05:55:06+00:00",
+ "step": 36,
+ "updated_at": "2026-12-18T13:22:37+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,38 +17,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 250,
+   "support": 264,
    "sources": [
     {
-     "journal": "arXiv cs.SE",
-     "doi": "10.1145/3843775.3844549",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.AI",
+     "journal": "arXiv cs.HC",
+     "doi": "10.1109/TVCG.2025.3634638",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.SE",
+     "journal": "arXiv cs.HC",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.DC",
+     "journal": "arXiv cs.HC",
+     "doi": "10.1109/VIS60296.2025.00044",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "Journal of Pipeline Systems Engineering and Practice",
-     "doi": "10.1061/jpsea2.pseng-2308",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -64,23 +64,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 139,
+   "support": 142,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2021
-    },
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Journal of Engineering, Project, and Production Management",
      "doi": "10.32738/jeppm-2026-19",
@@ -91,10 +76,25 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.IR",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 34,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -110,18 +110,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 56,
+   "support": 58,
    "sources": [
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv eess.SY",
      "source": "arxiv",
@@ -137,10 +127,21 @@
      "doi": "10.32604/ee.2026.080534",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2024",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -158,38 +159,39 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 230,
+   "support": 242,
    "sources": [
     {
-     "journal": "arXiv cs.DC",
+     "journal": "arXiv cs.HC",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CV",
+     "journal": "IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)",
+     "doi": "10.1109/JSEN.2025.3644788",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CV",
+     "journal": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026",
+     "doi": "10.1145/3772318.3791941",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "doi": "10.1109/VIS60296.2025.00044",
      "source": "arxiv",
      "year": 2025
     },
     {
-     "journal": "Computers, Materials & Continua",
-     "doi": "10.32604/cmc.2026.085860",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Irrigation and Drainage Engineering",
-     "doi": "10.1061/jidedh.ireng-10904",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -205,8 +207,24 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 45,
+   "support": 48,
    "sources": [
+    {
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.514",
+     "source": "openalex",
+     "year": 2027
+    },
     {
      "journal": "Perfect: Journal of Smart Algorithms",
      "doi": "10.62671/perfect.v4i1.335",
@@ -218,25 +236,10 @@
      "doi": "10.1061/ajrua6.rueng-2080",
      "source": "crossref",
      "year": 2027
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -254,40 +257,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 437,
+   "support": 444,
    "sources": [
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2012
-    },
-    {
-     "journal": "Computers, Materials & Continua",
-     "doi": "10.32604/cmc.2026.085860",
-     "source": "openalex",
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2080",
+     "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "Figshare",
-     "doi": "10.6084/m9.figshare.35346463",
-     "source": "openalex",
+     "journal": "The Mathematics Enthusiast",
+     "doi": "10.54870/1551-3440.1695",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "Journal of Materials in Civil Engineering",
-     "doi": "10.1061/jmcee7.mteng-24019",
-     "source": "crossref",
-     "year": 2027
+     "journal": "IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)",
+     "doi": "10.1109/JSEN.2025.3644788",
+     "source": "arxiv",
+     "year": 2026
     },
     {
-     "journal": "Materials Chemistry Frontiers",
-     "doi": "10.1039/d6qm00589f",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv q-fin.GN",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "mined"
   },
   {
@@ -307,13 +309,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 128,
+   "support": 130,
    "sources": [
-    {
-     "journal": "arXiv eess.SP",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.AI",
      "source": "arxiv",
@@ -333,10 +330,16 @@
      "journal": "HAL",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-1958",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "mined"
   },
   {
@@ -403,7 +406,7 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 7,
+   "support": 9,
    "sources": [
     {
      "journal": "International Journal on Information Technologies and Security",
@@ -430,7 +433,7 @@
     }
    ],
    "first_seen_step": 10,
-   "last_seen_step": 31,
+   "last_seen_step": 36,
    "origin": "mined"
   }
  ]

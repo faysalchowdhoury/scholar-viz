@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 35,
- "updated_at": "2026-12-18T05:55:06+00:00",
+ "step": 36,
+ "updated_at": "2026-12-18T13:22:37+00:00",
  "total": 6,
  "templates": [
   {
@@ -19,10 +19,16 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 380,
+   "support": 397,
    "sources": [
     {
-     "journal": "arXiv cs.SE",
+     "journal": "IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)",
+     "doi": "10.1109/JSEN.2025.3644788",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv q-fin.GN",
      "source": "arxiv",
      "year": 2025
     },
@@ -32,25 +38,19 @@
      "year": 2025
     },
     {
-     "journal": "arXiv cs.DB",
+     "journal": "arXiv cs.HC",
+     "doi": "10.1109/VIS60296.2025.00044",
      "source": "arxiv",
-     "year": 2024
+     "year": 2025
     },
     {
-     "journal": "Frontiers in Public Health",
-     "doi": "10.3389/fpubh.2026.2011738",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Materials in Civil Engineering",
-     "doi": "10.1061/jmcee7.mteng-24019",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.CL",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -66,26 +66,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 33,
+   "support": 37,
    "sources": [
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "Agriculture",
-     "doi": "10.3390/agriculture16232606",
-     "source": "crossref",
-     "year": 2026
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -96,10 +78,26 @@
      "doi": "10.1061/ajrua6.rueng-2008",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CL",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "doi": "10.1145/3711896.3737163",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 31,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -117,24 +115,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 55,
+   "support": 58,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2089",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CR",
      "source": "arxiv",
@@ -145,10 +127,27 @@
      "doi": "10.32604/cmc.2026.085860",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "MONTENEGRIN JOURNAL OF ECONOMICS",
+     "doi": "10.14254/1800-5845/2027.23-1.12",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2089",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "seed"
   },
   {
@@ -219,41 +218,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 90,
+   "support": 95,
    "sources": [
     {
-     "journal": "Journal of Engineering Project and Production Management",
-     "doi": "10.32738/jeppm-2026-0197",
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1115",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Progress in Agricultural Engineering Sciences",
-     "doi": "10.1556/446.2026.00361",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Gynecologic Oncology",
-     "doi": "10.3802/jgo.2027.38.e30",
+     "journal": "Brazilian Journal of Nephrology",
+     "doi": "10.1590/2175-8239-jbn-2026-0012en",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Journal of information and organizational sciences",
-     "doi": "10.31341/jios.50.2.3",
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.124236",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "INSPIREE: Indonesian Sport Innovation Review",
-     "doi": "10.53905/inspiree.81-245",
+     "journal": "Revista Contabilidade &amp; Finanças",
+     "doi": "10.1590/1808-057x20262570",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "mined"
   },
   {
@@ -269,38 +267,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 57,
+   "support": 62,
    "sources": [
     {
-     "journal": "Journal of Engineering, Project, and Production Management",
-     "doi": "10.32738/jeppm-2025-362",
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.569",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Rock Mechanics Letters",
+     "doi": "10.70425/rml.202701.56",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2051",
      "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-82136-y",
+     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+     "doi": "10.1061/ajrua6.rueng-2036",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
     },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2026
+     "year": 2025
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 35,
+   "last_seen_step": 36,
    "origin": "mined"
   }
  ]
