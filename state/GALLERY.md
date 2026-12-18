@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 34 (2026-12-17T22:29:24+00:00)._
+_Auto-generated at step 35 (2026-12-18T05:55:06+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 34 | 62 | 47 | 9 | 6 | 631 | 3609 | 100.0 |
+| 35 | 62 | 47 | 9 | 6 | 649 | 3724 | 100.0 |
 
 ## Newest recipes
 
@@ -33,62 +33,61 @@ _Auto-generated at step 34 (2026-12-17T22:29:24+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | arXiv cs.HC |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Journal of Engineering Project and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-0197)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv eess.SP |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Nature Communications ([doi](https://doi.org/10.1038/s41467-026-79748-3)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv eess.SP |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.AI |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv math.OC |
-| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2036)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | 2026 IEEE Congress on Evolutionary Computation (CEC) ([doi](https://doi.org/10.1109/CEC69861.2026.11727230)) |
+| table | hyper-parameter table | — | single-panel | 100.0 | 0.662 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2025-362)) |
 
 ## Last run
 
-- `semanticscholar` query “heatmap”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “heatmap”: 40 papers
-- `arxiv` query “Pareto front”: 40 papers
-- `openalex` query “Sankey diagram”: 40 papers
+- `arxiv` query “architecture diagram”: 35 papers
+- `openalex` query “phase portrait”: 40 papers
+- `crossref` query “small multiples”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.CV
-- arXiv cs.LG
-- arXiv eess.SP
-- arXiv cs.DS
 - arXiv cs.AI
-- arXiv eess.SY
-- arXiv cs.RO
-- 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8
+- arXiv cs.CR
+- arXiv cs.SE
 - arXiv cs.HC
-- arXiv cond-mat.mes-hall
-- arXiv econ.GN
+- arXiv cs.LG
+- arXiv cs.CV
 - arXiv cs.CL
-- arXiv stat.ML
-- arXiv cs.CE
-- arXiv cs.NE
-- arXiv math.OC
-- arXiv cond-mat.mtrl-sci
-- arXiv cs.AR
-- arXiv cs.CG
-- arXiv physics.comp-ph
+- arXiv eess.IV
 - arXiv cs.DC
-- arXiv physics.flu-dyn
-- 2026 IEEE Congress on Evolutionary Computation (CEC)
-- arXiv hep-th
-- arXiv cs.IR
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Journal of Gynecologic Oncology
+- arXiv q-bio.GN
+- Jurnal RESTI, Volume 10 No 2, 2026, 341 - 354
+- arXiv cs.DB
+- EPTCS 223, 2016, pp. 83-97
+- Iranian Journal of Numerical Analysis and Optimization
+- Jurnal Ilmiah Multidisiplin
+- Proceeding of International Conference on Islam and Humanities in the Modern Era
+- BIROn (Birkbeck, University of London)
 - Energy Engineering
-- RSC Sustainability
-- GeoJournal of Tourism and Geosites
+- Computers, Materials & Continua
+- HAL
 - Zenodo (CERN European Organization for Nuclear Research)
-- Journal of Construction Engineering Management & Innovation
-- Nature Food
-- Nature
-- Science Advances
+- Archaeopress Archaeology eBooks
+- Hollins Digital Commons (Hollins University)
+- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
+- Revista de modelamiento matemático de sistemas biológicos
+- GeoJournal of Tourism and Geosites
+- Journal of Social and Political Sciences
+- Qlantic Journal of Social Sciences
+- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
+- Nature Communications
 - ACM Transactions on Software Engineering and Methodology
-- npj Science of Food
-- BMC Veterinary Research
+- Journal of information and organizational sciences
+- Small Satellites Systems and Services Symposium (4S)
+- Clinical Cancer Research
+- Communication in Biomathematical Sciences
+- UKnowledge (University of Kentucky)
+- Literature, Critique, and Empire Today
+- Humanities and Social Sciences Communications
+- Applied Sciences
+- Open Book Publishers

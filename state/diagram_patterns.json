@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 34,
- "updated_at": "2026-12-17T22:29:24+00:00",
+ "step": 35,
+ "updated_at": "2026-12-18T05:55:06+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,39 +17,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 245,
+   "support": 250,
    "sources": [
     {
-     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
-     "doi": "10.1109/BigData66926.2025.11401828",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "doi": "10.1186/s12938-025-01462-w",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.SE",
+     "doi": "10.1145/3843775.3844549",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv physics.flu-dyn",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "Clinical Epigenetics",
-     "doi": "10.1186/s13148-026-02297-5",
-     "source": "openalex",
+     "journal": "arXiv cs.SE",
+     "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.DC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Pipeline Systems Engineering and Practice",
+     "doi": "10.1061/jpsea2.pseng-2308",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 34,
+   "last_seen_step": 35,
    "origin": "seed"
   },
   {
@@ -111,14 +110,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 55,
+   "support": 56,
    "sources": [
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850089",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "arXiv cs.RO",
      "source": "arxiv",
@@ -138,10 +131,16 @@
      "journal": "arXiv cond-mat.mtrl-sci",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Energy Engineering",
+     "doi": "10.32604/ee.2026.080534",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 34,
+   "last_seen_step": 35,
    "origin": "seed"
   },
   {
@@ -159,12 +158,12 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 224,
+   "support": 230,
    "sources": [
     {
-     "journal": "arXiv eess.SY",
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
-     "year": 2025
+     "year": 2026
     },
     {
      "journal": "arXiv cs.CV",
@@ -172,24 +171,25 @@
      "year": 2026
     },
     {
-     "journal": "arXiv cond-mat.mes-hall",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Frontiers in Research Metrics and Analytics",
-     "doi": "10.3389/frma.2026.1945843",
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
      "source": "openalex",
-     "year": 2026
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Irrigation and Drainage Engineering",
+     "doi": "10.1061/jidedh.ireng-10904",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 34,
+   "last_seen_step": 35,
    "origin": "seed"
   },
   {
@@ -205,19 +205,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 43,
+   "support": 45,
    "sources": [
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.514",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Perfect: Journal of Smart Algorithms",
      "doi": "10.62671/perfect.v4i1.335",
@@ -234,10 +223,20 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 33,
+   "last_seen_step": 35,
    "origin": "seed"
   },
   {
@@ -255,36 +254,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 402,
+   "support": 437,
    "sources": [
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
+     "year": 2012
+    },
+    {
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Figshare",
+     "doi": "10.6084/m9.figshare.35346463",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CL",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.AR",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cond-mat.mtrl-sci",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "Materials Chemistry Frontiers",
+     "doi": "10.1039/d6qm00589f",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 34,
+   "last_seen_step": 35,
    "origin": "mined"
   },
   {
@@ -304,37 +307,36 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 124,
+   "support": 128,
    "sources": [
-    {
-     "journal": "Journal of Engineering Project and Production Management",
-     "doi": "10.32738/jeppm-2026-0197",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv eess.SP",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "HAL",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 34,
+   "last_seen_step": 35,
    "origin": "mined"
   },
   {
