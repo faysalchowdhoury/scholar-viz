@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 39 (2026-12-19T12:46:16+00:00)._
+_Auto-generated at step 40 (2026-12-19T21:41:19+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 39 | 63 | 47 | 9 | 7 | 680 | 4170 | 100.0 |
+| 40 | 63 | 47 | 9 | 7 | 694 | 4290 | 100.0 |
 
 ## Newest recipes
 
@@ -34,60 +34,61 @@ _Auto-generated at step 39 (2026-12-19T12:46:16+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Pattern Recognition, Volume 172, Part B, April 2026 ([doi](https://doi.org/10.1016/j.patcog.2025.112507)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.CL |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Physical Review Research ([doi](https://doi.org/10.1103/tph8-gpj6)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv math.OC |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | INMATEH Agricultural Engineering ([doi](https://doi.org/10.35633/inmateh-80-19)) |
 
 ## Last run
 
-- `arxiv` query “Pareto front”: 40 papers
-- `openalex` query “Sankey diagram”: 40 papers
-- `crossref` query “violin plot”: 40 papers
+- `openalex` query “phase portrait”: 40 papers
+- `crossref` query “small multiples”: 40 papers
+- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “chord diagram”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.CV
-- arXiv cs.CL
-- arXiv cond-mat.mtrl-sci
-- arXiv cs.LG
-- arXiv stat.ML
-- arXiv cs.RO
-- arXiv cs.CE
-- arXiv cs.NE
-- arXiv eess.SP
-- arXiv math.OC
-- arXiv eess.SY
-- arXiv cs.AI
-- arXiv cs.AR
-- arXiv cs.CG
-- arXiv physics.comp-ph
-- arXiv cs.DC
-- arXiv physics.flu-dyn
-- 2026 IEEE Congress on Evolutionary Computation (CEC)
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Neuropsychology
-- Journal of Gynecologic Oncology
+- Iranian Journal of Numerical Analysis and Optimization
+- Jurnal Ilmiah Multidisiplin
+- Proceeding of International Conference on Islam and Humanities in the Modern Era
+- BIROn (Birkbeck, University of London)
 - Energy Engineering
-- RSC Sustainability
-- GeoJournal of Tourism and Geosites
+- Computers, Materials & Continua
+- HAL
 - Zenodo (CERN European Organization for Nuclear Research)
-- Journal of Construction Engineering Management & Innovation
-- International Journal of Molecular Sciences
-- Communications Biology
-- New Journal of Physics
-- Scientific Reports
-- Journal of Imaging
-- Haematologica
-- Ocean & Coastal Management
-- Computational and Structural Biotechnology Journal
-- Physical Review Letters
-- Heritage
-- Communications Medicine
-- Jurnal Rechts Vinding: Media Pembinaan Hukum Nasional
+- Archaeopress Archaeology eBooks
+- Hollins Digital Commons (Hollins University)
+- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
+- Revista de modelamiento matemático de sistemas biológicos
+- GeoJournal of Tourism and Geosites
+- Journal of Social and Political Sciences
+- Qlantic Journal of Social Sciences
+- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
+- Malala
+- Journal of Computational Mathematics
+- Physical Review Research
+- Science Advances
+- Sports Medicine - Open
+- Science
+- PLoS ONE
+- Physical review. E
+- Physical Review D
+- Cancer Research
+- ACS Bio & Med Chem Au
+- Health Psychology and Behavioral Medicine
+- International Journal of Multilingualism
+- kommunikation gesellschaft
+- Theoretical and Applied Linguistics ro
+- Revue Organisations & territoires
+- Mathematics
+- The Nordic Journal of Aesthetics
+- Journal of Materials in Civil Engineering
+- Computer Science and Information Technologies
+- World Journal of Gastroenterology
+- Journal of Irrigation and Drainage Engineering
+- Journal of Construction Engineering and Management
+- Journal of Pipeline Systems Engineering and Practice

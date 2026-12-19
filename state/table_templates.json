@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 39,
- "updated_at": "2026-12-19T12:46:16+00:00",
+ "step": 40,
+ "updated_at": "2026-12-19T21:41:19+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,41 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 438,
+   "support": 443,
    "sources": [
     {
-     "journal": "2026 IEEE Congress on Evolutionary Computation (CEC)",
-     "doi": "10.1109/CEC69861.2026.11727230",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "ACS Applied Electronic Materials",
-     "doi": "10.1021/acsaelm.6c01550",
+     "journal": "Physical Review Research",
+     "doi": "10.1103/tph8-gpj6",
      "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "Studies in Theory of Literary Plot and Narratology",
-     "doi": "10.25205/2713-3133-2026-4-127-134",
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Progress in Agricultural Engineering Sciences",
-     "doi": "10.1556/446.2026.00361",
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Agronomy",
-     "doi": "10.3390/agronomy16232475",
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 39,
+   "last_seen_step": 40,
    "origin": "seed"
   },
   {
@@ -119,13 +118,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 63,
+   "support": 64,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
      "doi": "10.1016/j.patcog.2025.112507",
@@ -147,10 +141,16 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 39,
+   "last_seen_step": 40,
    "origin": "seed"
   },
   {
@@ -168,14 +168,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 55,
+   "support": 56,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.15",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.12",
@@ -199,10 +193,16 @@
      "doi": "10.1103/sbzy-wrhr",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 39,
+   "last_seen_step": 40,
    "origin": "seed"
   },
   {
@@ -221,19 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 99,
+   "support": 101,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
      "doi": "10.18860/cauchy.v12i1.47354",
@@ -251,10 +240,22 @@
      "doi": "10.1556/446.2026.00361",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "PLoS ONE",
+     "doi": "10.1371/journal.pone.0357172",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "INSPIREE: Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-245",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 39,
+   "last_seen_step": 40,
    "origin": "mined"
   },
   {
@@ -270,13 +271,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 66,
+   "support": 67,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "Journal of Engineering, Project, and Production Management",
      "doi": "10.32738/jeppm-2025-362",
@@ -298,10 +294,16 @@
      "doi": "10.1038/s41598-026-82136-y",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 39,
+   "last_seen_step": 40,
    "origin": "mined"
   },
   {
