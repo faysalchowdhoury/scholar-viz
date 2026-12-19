@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 38,
- "updated_at": "2026-12-19T05:44:13+00:00",
+ "step": 39,
+ "updated_at": "2026-12-19T12:46:16+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,25 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 277,
+   "support": 280,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "PoS(ICRC2025)383 (2025)",
-     "doi": "10.22323/1.501.0383",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
-     "doi": "10.1109/BigData66926.2025.11401828",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv eess.IV",
      "doi": "10.1186/s12938-025-01462-w",
@@ -47,10 +30,26 @@
      "doi": "10.5281/zenodo.24550986",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv physics.flu-dyn",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Computational Humanities Research",
+     "doi": "10.1017/chr.2026.10056",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 38,
+   "last_seen_step": 39,
    "origin": "seed"
   },
   {
@@ -66,14 +65,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 183,
+   "support": 184,
    "sources": [
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -93,10 +86,16 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2021
+    },
+    {
+     "journal": "Journal of Imaging",
+     "doi": "10.3390/jimaging12120655",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 37,
+   "last_seen_step": 39,
    "origin": "seed"
   },
   {
@@ -112,7 +111,7 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 58,
+   "support": 60,
    "sources": [
     {
      "journal": "arXiv eess.SY",
@@ -143,7 +142,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 36,
+   "last_seen_step": 39,
    "origin": "seed"
   },
   {
@@ -161,18 +160,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 253,
+   "support": 255,
    "sources": [
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2020
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -187,10 +176,20 @@
      "journal": "arXiv eess.SY",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.RO",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 38,
+   "last_seen_step": 39,
    "origin": "seed"
   },
   {
@@ -256,12 +255,17 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 466,
+   "support": 472,
    "sources": [
     {
-     "journal": "arXiv eess.IV",
+     "journal": "arXiv cs.CL",
      "source": "arxiv",
-     "year": 2023
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "source": "arxiv",
+     "year": 2026
     },
     {
      "journal": "arXiv cs.LG",
@@ -269,24 +273,19 @@
      "year": 2026
     },
     {
-     "journal": "arXiv cs.DC",
+     "journal": "arXiv cond-mat.mtrl-sci",
      "source": "arxiv",
-     "year": 2025
+     "year": 2026
     },
     {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
-     "doi": "10.15847/cct.42683",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-82136-y",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 38,
+   "last_seen_step": 39,
    "origin": "mined"
   },
   {
@@ -306,7 +305,7 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 135,
+   "support": 136,
    "sources": [
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
@@ -337,7 +336,7 @@
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 38,
+   "last_seen_step": 39,
    "origin": "mined"
   },
   {
@@ -353,7 +352,7 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 26,
+   "support": 27,
    "sources": [
     {
      "journal": "arXiv cs.CV",
@@ -383,7 +382,7 @@
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 37,
+   "last_seen_step": 39,
    "origin": "mined"
   },
   {
