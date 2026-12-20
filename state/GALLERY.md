@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 40 (2026-12-19T21:41:19+00:00)._
+_Auto-generated at step 41 (2026-12-20T05:39:32+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 40 | 63 | 47 | 9 | 7 | 694 | 4290 | 100.0 |
+| 41 | 63 | 47 | 9 | 7 | 695 | 4410 | 100.0 |
 
 ## Newest recipes
 
@@ -22,7 +22,7 @@ _Auto-generated at step 40 (2026-12-19T21:41:19+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.CL |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
 | plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv econ.GN |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | i-manager's Journal on Material Science ([doi](https://doi.org/10.26634/jms.14.1.11266)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
@@ -34,61 +34,57 @@ _Auto-generated at step 40 (2026-12-19T21:41:19+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Pattern Recognition, Volume 172, Part B, April 2026 ([doi](https://doi.org/10.1016/j.patcog.2025.112507)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p213-218)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Physical Review Research ([doi](https://doi.org/10.1103/tph8-gpj6)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850066)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | INMATEH Agricultural Engineering ([doi](https://doi.org/10.35633/inmateh-80-19)) |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.CL |
 
 ## Last run
 
-- `openalex` query “phase portrait”: 40 papers
-- `crossref` query “small multiples”: 40 papers
-- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “chord diagram”: 40 papers
+- `crossref` query “uncertainty visualization”: 40 papers
+- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “embedding visualization”: 40 papers
+- `arxiv` query “benchmark comparison table”: 0 papers
+- `openalex` query “benchmark comparison table”: 40 papers
 
 ### Journals sampled in the last run
 
-- Iranian Journal of Numerical Analysis and Optimization
-- Jurnal Ilmiah Multidisiplin
-- Proceeding of International Conference on Islam and Humanities in the Modern Era
-- BIROn (Birkbeck, University of London)
-- Energy Engineering
-- Computers, Materials & Continua
-- HAL
-- Zenodo (CERN European Organization for Nuclear Research)
-- Archaeopress Archaeology eBooks
-- Hollins Digital Commons (Hollins University)
-- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
-- Revista de modelamiento matemático de sistemas biológicos
-- GeoJournal of Tourism and Geosites
-- Journal of Social and Political Sciences
-- Qlantic Journal of Social Sciences
-- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
-- Malala
-- Journal of Computational Mathematics
-- Physical Review Research
-- Science Advances
-- Sports Medicine - Open
-- Science
-- PLoS ONE
-- Physical review. E
-- Physical Review D
-- Cancer Research
-- ACS Bio & Med Chem Au
-- Health Psychology and Behavioral Medicine
-- International Journal of Multilingualism
-- kommunikation gesellschaft
-- Theoretical and Applied Linguistics ro
-- Revue Organisations & territoires
-- Mathematics
-- The Nordic Journal of Aesthetics
-- Journal of Materials in Civil Engineering
-- Computer Science and Information Technologies
-- World Journal of Gastroenterology
-- Journal of Irrigation and Drainage Engineering
-- Journal of Construction Engineering and Management
+- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
+- Journal of Urban Planning and Development
+- Journal of Water Resources Planning and Management
+- The Mathematics Enthusiast
 - Journal of Pipeline Systems Engineering and Practice
+- Computer Journal
+- Revista Contabilidade &amp; Finanças
+- Journal of Analytical Atomic Spectrometry
+- Journal of Orthopaedic Trauma
+- arXiv cs.LG
+- arXiv cs.CV
+- arXiv eess.IV
+- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
+- arXiv cs.HC
+- arXiv cs.RO
+- arXiv cs.CL
+- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
+- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
+- arXiv q-fin.GN
+- arXiv cs.IR
+- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
+- Journée Visu 2022, Jun 2022, Bordeaux, France
+- Murdoch University Research Portal
+- Working paper - Bank of Greece
+- Water and Environmental Sustainability
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- Nusantara: Journal of Law Studies
+- Zenodo (CERN European Organization for Nuclear Research)
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- International Journal of Responsible Artificial Intelligence Research
+- Integration of Industry and Education Journal
+- Brazilian Journal of Nephrology
+- Power, Control and Data Processing Systems
