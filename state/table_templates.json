@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 42,
- "updated_at": "2026-12-20T12:52:28+00:00",
+ "step": 43,
+ "updated_at": "2026-12-20T21:55:22+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,25 +19,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 479,
+   "support": 482,
    "sources": [
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988",
-     "doi": "10.1609/aaai.v38i15.29641",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2024
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -48,10 +31,26 @@
      "doi": "10.1145/3845814.3850041",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cond-mat.quant-gas",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "doi": "10.1109/JETCAS.2026.3707339",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 42,
+   "last_seen_step": 43,
    "origin": "seed"
   },
   {
@@ -168,20 +167,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 57,
+   "support": 60,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Neuropsychology",
-     "doi": "10.1037/neu0001105",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Physical Review Letters",
      "doi": "10.1103/sbzy-wrhr",
@@ -199,10 +186,22 @@
      "doi": "10.67449/jodesma.v1i3.15",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.12",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.14",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 41,
+   "last_seen_step": 43,
    "origin": "seed"
   },
   {
@@ -221,19 +220,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 106,
+   "support": 109,
    "sources": [
-    {
-     "journal": "Revista Contabilidade &amp; Finanças",
-     "doi": "10.1590/1808-057x20262570",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
      "doi": "10.18860/cauchy.v12i1.46422",
@@ -251,10 +239,22 @@
      "doi": "10.5281/zenodo.23679561",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
+     "doi": "10.18860/cauchy.v12i1.47354",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Revista Fluminense de Odontologia",
+     "doi": "10.22409/7dh4mn36",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 42,
+   "last_seen_step": 43,
    "origin": "mined"
   },
   {
@@ -270,14 +270,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 71,
+   "support": 72,
    "sources": [
-    {
-     "journal": "International Journal of Intelligent Engineering and Systems",
-     "doi": "10.22266/ijies2027.0131.44",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2051",
@@ -300,10 +294,15 @@
      "doi": "10.32604/ee.2026.074923",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 42,
+   "last_seen_step": 43,
    "origin": "mined"
   },
   {
