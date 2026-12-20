@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 41 (2026-12-20T05:39:32+00:00)._
+_Auto-generated at step 42 (2026-12-20T12:52:28+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 41 | 63 | 47 | 9 | 7 | 695 | 4410 | 100.0 |
+| 42 | 63 | 47 | 9 | 7 | 697 | 4496 | 100.0 |
 
 ## Newest recipes
 
@@ -34,57 +34,61 @@ _Auto-generated at step 41 (2026-12-20T05:39:32+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p213-218)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300 |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Rock mechanics letters. ([doi](https://doi.org/10.70425/rml.202701.55)) |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-19)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850066)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.CV |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
-| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | arXiv cs.CL |
+| plot | multi-objective trade-off plot | — | single-panel | 100.0 | 0.686 | Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026 ([doi](https://doi.org/10.1145/3772318.3791941)) |
 
 ## Last run
 
-- `crossref` query “uncertainty visualization”: 40 papers
-- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “embedding visualization”: 40 papers
-- `arxiv` query “benchmark comparison table”: 0 papers
-- `openalex` query “benchmark comparison table”: 40 papers
+- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “latency breakdown”: 6 papers
+- `arxiv` query “dual-stream network”: 40 papers
+- `openalex` query “feedback control loop”: 40 papers
 
 ### Journals sampled in the last run
 
-- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
-- Journal of Urban Planning and Development
-- Journal of Water Resources Planning and Management
-- The Mathematics Enthusiast
-- Journal of Pipeline Systems Engineering and Practice
-- Computer Journal
-- Revista Contabilidade &amp; Finanças
-- Journal of Analytical Atomic Spectrometry
-- Journal of Orthopaedic Trauma
+- arXiv cs.PF
 - arXiv cs.LG
+- arXiv cs.SE
+- Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300
+- arXiv cs.CR
+- arXiv cs.DC
 - arXiv cs.CV
+- arXiv cs.AI
 - arXiv eess.IV
-- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
-- arXiv cs.HC
 - arXiv cs.RO
-- arXiv cs.CL
-- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
-- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
-- arXiv q-fin.GN
-- arXiv cs.IR
-- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
-- Journée Visu 2022, Jun 2022, Bordeaux, France
-- Murdoch University Research Portal
-- Working paper - Bank of Greece
-- Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- Nusantara: Journal of Law Studies
+- Pattern Recognition, Volume 172, Part B, April 2026
+- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
+- arXiv q-bio.NC
+- arXiv cs.SD
+- 2022-The 10th International Conference on Information Systems and Computing Technology
+- Machine Intelligence Research 2022
+- Expert Systems with Applications, 120280 (2023)
+- Campus Verlag eBooks
+- Knowledge Web Multidisciplinary International Journal
+- Progress in Physics of Metals
 - Zenodo (CERN European Organization for Nuclear Research)
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Management of Biological Invasions
 - International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
 - Journal of Soft Computing in Civil Engineering
 - International Journal of Responsible Artificial Intelligence Research
-- Integration of Industry and Education Journal
-- Brazilian Journal of Nephrology
 - Power, Control and Data Processing Systems
+- Brazilian Journal of Nephrology
+- Leiden University Press eBooks
+- World Journal of Gastroenterology
+- SBS Journal of Applied Business Research
+- Journal of Applied Fluid Mechanics
+- Experimental and Theoretical NANOTECHNOLOGY
+- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
+- Indian Journal of Pharmaceutical Education and Research
+- Proceeding of International Conference on Islam and Humanities in the Modern Era
+- Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+- International Conference on Distributed Computing and Networking (ICDCN)
+- Journal of Innovation Economics & Management
+- Revista Brasileira de Ciências Ambientais
+- Scientific Experiences in Energy and Thermal Engineering
