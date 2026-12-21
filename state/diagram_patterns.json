@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 43,
- "updated_at": "2026-12-20T21:55:22+00:00",
+ "step": 44,
+ "updated_at": "2026-12-21T06:19:56+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,14 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 318,
+   "support": 319,
    "sources": [
-    {
-     "journal": "PoS(ICRC2025)383 (2025)",
-     "doi": "10.22323/1.501.0383",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
      "doi": "10.1109/BigData66926.2025.11401828",
@@ -48,10 +42,16 @@
      "doi": "10.37275/icejournal.v6i2.66",
      "source": "crossref",
      "year": 2029
+    },
+    {
+     "journal": "Journal of Parkinson's Disease",
+     "doi": "10.1177/1877718x261512617",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 43,
+   "last_seen_step": 44,
    "origin": "seed"
   },
   {
@@ -67,14 +67,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 228,
+   "support": 229,
    "sources": [
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -94,10 +88,16 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2021
+    },
+    {
+     "journal": "Journal of Imaging",
+     "doi": "10.3390/jimaging12120655",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 42,
+   "last_seen_step": 44,
    "origin": "seed"
   },
   {
@@ -213,14 +213,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 54,
+   "support": 55,
    "sources": [
-    {
-     "journal": "Perfect: Journal of Smart Algorithms",
-     "doi": "10.62671/perfect.v4i1.335",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2080",
@@ -242,10 +236,16 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Jurnal Nasional Teknologi dan Sistem Informasi",
+     "doi": "10.25077/teknosi.v8i2.2022.81-88",
+     "source": "semanticscholar",
+     "year": 2022
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 42,
+   "last_seen_step": 44,
    "origin": "seed"
   },
   {
@@ -263,14 +263,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 514,
+   "support": 515,
    "sources": [
-    {
-     "journal": "SBS Journal of Applied Business Research",
-     "doi": "10.70301/jour/sbs-jabr/2027/15/1/2",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Experimental and Theoretical NANOTECHNOLOGY",
      "doi": "10.56053/11.1.37",
@@ -293,10 +287,16 @@
      "doi": "10.64488/kwmij.v2i2.45",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Scientific Reports",
+     "doi": "10.1038/s41598-026-82136-y",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 43,
+   "last_seen_step": 44,
    "origin": "mined"
   },
   {
