@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 44,
- "updated_at": "2026-12-21T06:19:56+00:00",
+ "step": 45,
+ "updated_at": "2026-12-21T16:13:35+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,41 +17,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 319,
+   "support": 325,
    "sources": [
     {
-     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
-     "doi": "10.1109/BigData66926.2025.11401828",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "doi": "10.1186/s12938-025-01462-w",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.24550986",
-     "source": "openalex",
+     "journal": "Journal of Pipeline Systems Engineering and Practice",
+     "doi": "10.1061/jpsea2.pseng-2308",
+     "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "Indonesian Community Empowerment Journal",
-     "doi": "10.37275/icejournal.v6i2.66",
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
      "source": "crossref",
-     "year": 2029
+     "year": 2027
     },
     {
-     "journal": "Journal of Parkinson's Disease",
-     "doi": "10.1177/1877718x261512617",
-     "source": "openalex",
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.03",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.52",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "seed"
   },
   {
@@ -67,13 +66,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 229,
+   "support": 230,
    "sources": [
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv cs.SD",
      "source": "arxiv",
@@ -94,10 +88,16 @@
      "doi": "10.3390/jimaging12120655",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "seed"
   },
   {
@@ -164,20 +164,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 291,
+   "support": 293,
    "sources": [
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850057",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850033",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
      "doi": "10.58346/jowua.2027.i1.002",
@@ -194,10 +182,21 @@
      "journal": "arXiv eess.SY",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "Journal of Irrigation and Drainage Engineering",
+     "doi": "10.1061/jidedh.ireng-10904",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 43,
+   "last_seen_step": 45,
    "origin": "seed"
   },
   {
@@ -263,25 +262,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 515,
+   "support": 518,
    "sources": [
-    {
-     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
-     "doi": "10.56053/11.1.37",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
-     "doi": "10.15847/cct.42683",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Knowledge Web Multidisciplinary International Journal",
      "doi": "10.64488/kwmij.v2i2.45",
@@ -293,10 +275,28 @@
      "doi": "10.1038/s41598-026-82136-y",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Materials Chemistry Frontiers",
+     "doi": "10.1039/d6qm00589f",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "mined"
   },
   {
@@ -316,13 +316,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 149,
+   "support": 150,
    "sources": [
-    {
-     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
-     "source": "arxiv",
-     "year": 2024
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -344,10 +339,16 @@
      "doi": "10.58346/jowua.2027.i1.002",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 43,
+   "last_seen_step": 45,
    "origin": "mined"
   },
   {

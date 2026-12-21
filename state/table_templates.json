@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 44,
- "updated_at": "2026-12-21T06:19:56+00:00",
+ "step": 45,
+ "updated_at": "2026-12-21T16:13:35+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,41 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 487,
+   "support": 491,
    "sources": [
-    {
-     "journal": "Bioresource Technology Reports",
-     "doi": "10.1016/j.biteb.2026.103309",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Studies in Theory of Literary Plot and Narratology",
-     "doi": "10.25205/2713-3133-2026-4-127-134",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Progress in Agricultural Engineering Sciences",
-     "doi": "10.1556/446.2026.00361",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Agronomy",
-     "doi": "10.3390/agronomy16232475",
-     "source": "crossref",
-     "year": 2026
-    },
     {
      "journal": "Journal of Electrical Systems",
      "doi": "10.52783/jes.1139",
      "source": "semanticscholar",
      "year": 2024
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "seed"
   },
   {
@@ -171,14 +170,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 63,
+   "support": 64,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.12",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.14",
@@ -202,10 +195,16 @@
      "doi": "10.1103/sbzy-wrhr",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "seed"
   },
   {
@@ -224,14 +223,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 111,
+   "support": 112,
    "sources": [
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
      "doi": "10.18860/cauchy.v12i1.47354",
@@ -255,10 +248,16 @@
      "doi": "10.1556/446.2026.00361",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "INSPIREE: Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-245",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "mined"
   },
   {
@@ -274,13 +273,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 74,
+   "support": 75,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "Energy Engineering",
      "doi": "10.32604/ee.2026.074923",
@@ -303,10 +297,16 @@
      "doi": "10.21111/fij.v10i1.14311",
      "source": "semanticscholar",
      "year": 2025
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 44,
+   "last_seen_step": 45,
    "origin": "mined"
   },
   {

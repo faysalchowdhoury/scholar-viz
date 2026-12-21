@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 44 (2026-12-21T06:19:56+00:00)._
+_Auto-generated at step 45 (2026-12-21T16:13:35+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 44 | 64 | 48 | 9 | 7 | 740 | 4736 | 100.0 |
+| 45 | 64 | 48 | 9 | 7 | 740 | 4817 | 100.0 |
 
 ## Newest recipes
 
@@ -35,59 +35,60 @@ _Auto-generated at step 44 (2026-12-21T06:19:56+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300 |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | arXiv cs.CV |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-19)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Experimental and Theoretical NANOTECHNOLOGY ([doi](https://doi.org/10.56053/11.1.37)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Knowledge Web Multidisciplinary International Journal ([doi](https://doi.org/10.64488/kwmij.v2i2.45)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 
 ## Last run
 
-- `openalex` query “Sankey diagram”: 40 papers
-- `crossref` query “violin plot”: 40 papers
-- `semanticscholar` query “confusion matrix”: 40 papers
+- `crossref` query “small multiples”: 40 papers
+- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “chord diagram”: 40 papers
+- `arxiv` query “raincloud plot”: 1 papers
 
 ### Journals sampled in the last run
 
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Neuropsychology
-- Journal of Gynecologic Oncology
-- Energy Engineering
-- RSC Sustainability
-- GeoJournal of Tourism and Geosites
-- Zenodo (CERN European Organization for Nuclear Research)
-- Journal of Construction Engineering Management & Innovation
-- Journal of Research in Instructional
-- Journal of Parkinson's Disease
-- International Journal of Molecular Sciences
-- Communications Biology
-- New Journal of Physics
-- Scientific Reports
-- Computer Applications in Engineering Education
-- ChemRxiv
-- bioRxiv (Cold Spring Harbor Laboratory)
-- Research Square
-- Landscape Ecology
-- Advanced Science
-- Langenbeck s Archives of Surgery
-- Neonatology
-- Journal of Imaging
-- Circular Economy and Sustainability
-- Sociální studia / Social Studies
-- medRxiv
-- HIV Medicine
-- Haematologica
-- Ocean & Coastal Management
-- Computational and Structural Biotechnology Journal
-- Physical Review Letters
-- LWT
-- Bioresource Technology Reports
-- Heritage
+- Journal of Materials in Civil Engineering
+- Computer Science and Information Technologies
+- World Journal of Gastroenterology
 - Journal of Irrigation and Drainage Engineering
-- INMATEH Agricultural Engineering
-- Journal of Systems and Educational Management
-- Plants
+- Journal of Construction Engineering and Management
+- Journal of Pipeline Systems Engineering and Practice
+- International Journal of Intelligent Engineering and Systems
+- INSPIREE: Indonesian Sport Innovation Review
+- Tribologie und Schmierungstechnik
+- Scientific Experiences in Applied Technology
+- Journal of Technology in Entrepreneurship and Strategic Management
+- Journal of Synchrotron Radiation
+- Aerospace Testing International
+- Journal of Materials Chemistry A
+- Reaction Chemistry &amp; Engineering
+- RSC Chemical Biology
+- Journal of Science and Technology (Ghana)
+- Mundo FESC
+- Dalton Transactions
+- RSC Medicinal Chemistry
+- Journal of Advanced Biotechnology and Experimental Therapeutics
+- Journal of Analytical Atomic Spectrometry
+- The Innovation Medicine
+- JP Journal of Algebra, Number Theory and Applications
+- Journal of Applied Fluid Mechanics
+- The Analyst
+- RSC Pharmaceutics
+- Materials Chemistry Frontiers
+- American Journal of Physiology-Cell Physiology
+- Journal of Imaging Science and Technology
+- Lab on a Chip
+- Inorganic Chemistry Frontiers
+- RSC Sustainability
+- arXiv math.CO
+- arXiv hep-th
+- arXiv math.QA
+- arXiv math.GT
+- arXiv cs.DS
+- arXiv math.PR
+- arXiv cs.DL
