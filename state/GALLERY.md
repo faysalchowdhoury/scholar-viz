@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 45 (2026-12-21T16:13:35+00:00)._
+_Auto-generated at step 46 (2026-12-22T01:00:00+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 45 | 64 | 48 | 9 | 7 | 740 | 4817 | 100.0 |
+| 46 | 64 | 48 | 9 | 7 | 741 | 4937 | 100.0 |
 
 ## Newest recipes
 
@@ -23,8 +23,8 @@ _Auto-generated at step 45 (2026-12-21T16:13:35+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.CL |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv econ.GN |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3456370)) |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.23406422)) |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | arXiv cs.AI |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
@@ -35,60 +35,60 @@ _Auto-generated at step 45 (2026-12-21T16:13:35+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out ([doi](https://doi.org/10.48550/arXiv.2103.15949)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | arXiv cs.CV |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Engineering, Project, and Production Management ([doi](https://doi.org/10.32738/jeppm-2026-19)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Knowledge Web Multidisciplinary International Journal ([doi](https://doi.org/10.64488/kwmij.v2i2.45)) |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.IR |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | International Journal of Molecular Sciences ([doi](https://doi.org/10.3390/ijms272411516)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850089)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 
 ## Last run
 
-- `crossref` query “small multiples”: 40 papers
-- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “chord diagram”: 40 papers
-- `arxiv` query “raincloud plot”: 1 papers
+- `semanticscholar` query “embedding visualization”: 40 papers
+- `arxiv` query “benchmark comparison table”: 0 papers
+- `openalex` query “benchmark comparison table”: 40 papers
+- `openalex` query “attention map”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Materials in Civil Engineering
-- Computer Science and Information Technologies
-- World Journal of Gastroenterology
-- Journal of Irrigation and Drainage Engineering
-- Journal of Construction Engineering and Management
-- Journal of Pipeline Systems Engineering and Practice
-- International Journal of Intelligent Engineering and Systems
-- INSPIREE: Indonesian Sport Innovation Review
-- Tribologie und Schmierungstechnik
-- Scientific Experiences in Applied Technology
-- Journal of Technology in Entrepreneurship and Strategic Management
-- Journal of Synchrotron Radiation
-- Aerospace Testing International
-- Journal of Materials Chemistry A
-- Reaction Chemistry &amp; Engineering
-- RSC Chemical Biology
-- Journal of Science and Technology (Ghana)
-- Mundo FESC
-- Dalton Transactions
-- RSC Medicinal Chemistry
-- Journal of Advanced Biotechnology and Experimental Therapeutics
-- Journal of Analytical Atomic Spectrometry
-- The Innovation Medicine
-- JP Journal of Algebra, Number Theory and Applications
-- Journal of Applied Fluid Mechanics
-- The Analyst
-- RSC Pharmaceutics
-- Materials Chemistry Frontiers
-- American Journal of Physiology-Cell Physiology
-- Journal of Imaging Science and Technology
-- Lab on a Chip
-- Inorganic Chemistry Frontiers
-- RSC Sustainability
-- arXiv math.CO
-- arXiv hep-th
-- arXiv math.QA
-- arXiv math.GT
-- arXiv cs.DS
-- arXiv math.PR
-- arXiv cs.DL
+- Visual ..
+- Journal of Applied Physics
+- arXiv.org
+- IEEE Transactions on Visualization and Computer Graphics
+- Journal of eScience Librarianship
+- Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out
+- The Web Conference
+- Nature Communications
+- Web Search and Data Mining
+- INFORMS journal on computing
+- Science
+- Industrial & Engineering Chemistry Research
+- IEEE Transactions on Evolutionary Computation
+- Comput. Math. Methods Medicine
+- Similarity Search and Applications
+- Digital Investigation. The International Journal of Digital Forensics and Incident Response
+- Molecular Informatics
+- AAAI Conference on Artificial Intelligence
+- J. Sensors
+- bioRxiv
+- IEEE International Conference on Computer Vision
+- Annual Meeting of the Association for Computational Linguistics
+- Briefings Bioinform.
+- ACM Computing Surveys
+- Nature Methods
+- Nature Biotechnology
+- Murdoch University Research Portal
+- Working paper - Bank of Greece
+- Water and Environmental Sustainability
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- Nusantara: Journal of Law Studies
+- Zenodo (CERN European Organization for Nuclear Research)
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- International Journal of Responsible Artificial Intelligence Research
+- Integration of Industry and Education Journal
+- Brazilian Journal of Nephrology
+- Power, Control and Data Processing Systems
+- De Gruyter eBooks
