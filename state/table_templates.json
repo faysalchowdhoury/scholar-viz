@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 46,
- "updated_at": "2026-12-22T01:00:00+00:00",
+ "step": 47,
+ "updated_at": "2026-12-22T14:37:51+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,41 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 504,
+   "support": 520,
    "sources": [
     {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2023
+    },
+    {
      "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850066",
+     "doi": "10.1145/3845814.3850041",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Studies in Theory of Literary Plot and Narratology",
+     "doi": "10.25205/2713-3133-2026-4-127-134",
+     "source": "crossref",
+     "year": 2026
     },
     {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2088443.1071",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     },
     {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2093054.1091",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Agronomy",
+     "doi": "10.3390/agronomy16232475",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 46,
+   "last_seen_step": 47,
    "origin": "seed"
   },
   {
@@ -69,7 +68,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 48,
+   "support": 51,
    "sources": [
     {
      "journal": "arXiv cs.LG",
@@ -102,7 +101,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 46,
+   "last_seen_step": 47,
    "origin": "seed"
   },
   {
@@ -120,7 +119,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 74,
+   "support": 76,
    "sources": [
     {
      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -154,7 +153,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 46,
+   "last_seen_step": 47,
    "origin": "seed"
   },
   {
@@ -225,26 +224,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 117,
+   "support": 120,
    "sources": [
-    {
-     "journal": "Briefings Bioinform.",
-     "doi": "10.1093/bib/bbac619",
-     "source": "semanticscholar",
-     "year": 2023
-    },
-    {
-     "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.46422",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.46703",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Water and Environmental Sustainability",
      "doi": "10.52293/wes.1206.1115",
@@ -256,10 +237,28 @@
      "doi": "10.23863/kalem.2026.357",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.23679561",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Plants",
+     "doi": "10.3390/plants15244048",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 46,
+   "last_seen_step": 47,
    "origin": "mined"
   },
   {
@@ -275,7 +274,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 75,
+   "support": 76,
    "sources": [
     {
      "journal": "Energy Engineering",
@@ -308,7 +307,7 @@
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 45,
+   "last_seen_step": 47,
    "origin": "mined"
   },
   {

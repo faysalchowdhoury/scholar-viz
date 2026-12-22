@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 46 (2026-12-22T01:00:00+00:00)._
+_Auto-generated at step 47 (2026-12-22T14:37:51+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 46 | 64 | 48 | 9 | 7 | 741 | 4937 | 100.0 |
+| 47 | 64 | 48 | 9 | 7 | 747 | 5057 | 100.0 |
 
 ## Newest recipes
 
@@ -35,60 +35,59 @@ _Auto-generated at step 46 (2026-12-22T01:00:00+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out ([doi](https://doi.org/10.48550/arXiv.2103.15949)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Power, Control and Data Processing Systems ([doi](https://doi.org/10.30511/pcdp.2026.2095440.1101)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | arXiv cs.CV |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.IR |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | International Journal of Molecular Sciences ([doi](https://doi.org/10.3390/ijms272411516)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) ([doi](https://doi.org/10.1145/3845814.3850089)) |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv stat.ML |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv.org ([doi](https://doi.org/10.48550/arXiv.1910.03833)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv eess.IV |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 
 ## Last run
 
-- `semanticscholar` query “embedding visualization”: 40 papers
-- `arxiv` query “benchmark comparison table”: 0 papers
-- `openalex` query “benchmark comparison table”: 40 papers
-- `openalex` query “attention map”: 40 papers
+- `arxiv` query “dual-stream network”: 40 papers
+- `openalex` query “feedback control loop”: 40 papers
+- `crossref` query “ridgeline plot”: 40 papers
 
 ### Journals sampled in the last run
 
-- Visual ..
-- Journal of Applied Physics
-- arXiv.org
-- IEEE Transactions on Visualization and Computer Graphics
-- Journal of eScience Librarianship
-- Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out
-- The Web Conference
-- Nature Communications
-- Web Search and Data Mining
-- INFORMS journal on computing
-- Science
-- Industrial & Engineering Chemistry Research
-- IEEE Transactions on Evolutionary Computation
-- Comput. Math. Methods Medicine
-- Similarity Search and Applications
-- Digital Investigation. The International Journal of Digital Forensics and Incident Response
-- Molecular Informatics
-- AAAI Conference on Artificial Intelligence
-- J. Sensors
-- bioRxiv
-- IEEE International Conference on Computer Vision
-- Annual Meeting of the Association for Computational Linguistics
-- Briefings Bioinform.
-- ACM Computing Surveys
-- Nature Methods
-- Nature Biotechnology
-- Murdoch University Research Portal
-- Working paper - Bank of Greece
-- Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- Nusantara: Journal of Law Studies
+- arXiv cs.CV
+- arXiv cs.LG
+- arXiv cs.AI
+- arXiv eess.IV
+- arXiv cs.RO
+- Pattern Recognition, Volume 172, Part B, April 2026
+- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
+- arXiv q-bio.NC
+- arXiv cs.SD
+- 2022-The 10th International Conference on Information Systems and Computing Technology
+- Machine Intelligence Research 2022
+- Expert Systems with Applications, 120280 (2023)
+- Campus Verlag eBooks
+- Knowledge Web Multidisciplinary International Journal
+- Progress in Physics of Metals
 - Zenodo (CERN European Organization for Nuclear Research)
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Management of Biological Invasions
 - International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
 - Journal of Soft Computing in Civil Engineering
 - International Journal of Responsible Artificial Intelligence Research
-- Integration of Industry and Education Journal
-- Brazilian Journal of Nephrology
 - Power, Control and Data Processing Systems
-- De Gruyter eBooks
+- Brazilian Journal of Nephrology
+- Leiden University Press eBooks
+- World Journal of Gastroenterology
+- SBS Journal of Applied Business Research
+- Journal of Applied Fluid Mechanics
+- Experimental and Theoretical NANOTECHNOLOGY
+- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
+- Indian Journal of Pharmaceutical Education and Research
+- Xibei Nong-Lin Keji Daxue xuebao. Ziran kexue ban
+- Proceeding of International Conference on Islam and Humanities in the Modern Era
+- Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+- International Conference on Distributed Computing and Networking (ICDCN)
+- Journal of Innovation Economics & Management
+- Revista Brasileira de Ciências Ambientais
+- Scientific Experiences in Energy and Thermal Engineering
+- Lund University Publications (Lund University)
+- Computers, Materials & Continua
+- Psychology of Popular Media
+- Energy Engineering
