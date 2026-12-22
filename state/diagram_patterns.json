@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 47,
- "updated_at": "2026-12-22T14:37:51+00:00",
+ "step": 48,
+ "updated_at": "2026-12-22T23:33:19+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,40 +17,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 344,
+   "support": 351,
    "sources": [
-    {
-     "journal": "Journal of Soft Computing in Civil Engineering",
-     "doi": "10.22115/scce.2026.2310",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
-     "doi": "10.56053/11.1.37",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
-     "doi": "10.63447/jimik.v8i1.2342",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "International Conference on Distributed Computing and Networking (ICDCN)",
      "doi": "10.1145/3861277.3861279",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.24550986",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Indonesian Community Empowerment Journal",
+     "doi": "10.37275/icejournal.v6i2.66",
+     "source": "crossref",
+     "year": 2029
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "doi": "10.1186/s12911-026-03918-y",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "seed"
   },
   {
@@ -66,14 +66,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 270,
+   "support": 271,
    "sources": [
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -93,10 +87,15 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2021
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "seed"
   },
   {
@@ -112,19 +111,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 72,
+   "support": 74,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850089",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "World Journal of Gastroenterology",
      "doi": "10.3748/wjg.126681",
@@ -142,10 +130,20 @@
      "doi": "10.32604/ee.2025.075585",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.RO",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "seed"
   },
   {
@@ -163,19 +161,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 318,
+   "support": 323,
    "sources": [
-    {
-     "journal": "arXiv cs.SD",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850057",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
      "doi": "10.58346/jowua.2027.i1.002",
@@ -193,10 +180,20 @@
      "doi": "10.3389/fagro.2026.2001640",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cond-mat.mes-hall",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "seed"
   },
   {
@@ -262,40 +259,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 551,
+   "support": 560,
    "sources": [
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "Journal of Soft Computing in Civil Engineering",
-     "doi": "10.22115/scce.2026.2310",
+     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
+     "doi": "10.15847/cct.42683",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "SBS Journal of Applied Business Research",
-     "doi": "10.70301/jour/sbs-jabr/2027/15/1/2",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
-     "doi": "10.56053/11.1.37",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-82136-y",
+     "journal": "Knowledge Web Multidisciplinary International Journal",
+     "doi": "10.64488/kwmij.v2i2.45",
      "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.SP",
+     "source": "arxiv",
      "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "mined"
   },
   {
@@ -315,19 +310,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 162,
+   "support": 167,
    "sources": [
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2095440.1101",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
      "doi": "10.1016/j.patcog.2025.112507",
@@ -344,10 +328,20 @@
      "doi": "10.58346/jowua.2027.i1.002",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.SP",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "mined"
   },
   {
@@ -363,13 +357,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 32,
+   "support": 33,
    "sources": [
-    {
-     "journal": "arXiv stat.ML",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -392,10 +381,15 @@
      "doi": "10.58346/jowua.2027.i1.002",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 47,
+   "last_seen_step": 48,
    "origin": "mined"
   },
   {

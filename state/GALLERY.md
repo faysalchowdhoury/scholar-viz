@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 47 (2026-12-22T14:37:51+00:00)._
+_Auto-generated at step 48 (2026-12-22T23:33:19+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 47 | 64 | 48 | 9 | 7 | 747 | 5057 | 100.0 |
+| 48 | 64 | 48 | 9 | 7 | 748 | 5177 | 100.0 |
 
 ## Newest recipes
 
@@ -23,9 +23,9 @@ _Auto-generated at step 47 (2026-12-22T14:37:51+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3456370)) |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.23406422)) |
-| plot | flow diagram | — | single-panel | 100.0 | 0.384 | arXiv cs.AI |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Annual Meeting of the Association for Computational Linguistics ([doi](https://doi.org/10.48550/arXiv.2306.09328)) |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv cs.CV |
+| plot | flow diagram | — | single-panel | 100.0 | 0.384 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1860)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
 | plot | saliency map | annotation, significance-marker, spatial | paired panels | 100.0 | 0.146 | arXiv cs.CV |
@@ -35,59 +35,60 @@ _Auto-generated at step 47 (2026-12-22T14:37:51+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Power, Control and Data Processing Systems ([doi](https://doi.org/10.30511/pcdp.2026.2095440.1101)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Pattern Recognition, Volume 172, Part B, April 2026 ([doi](https://doi.org/10.1016/j.patcog.2025.112507)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | arXiv cs.CV |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv stat.ML |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv.org ([doi](https://doi.org/10.48550/arXiv.1910.03833)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv eess.IV |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Cidades, comunidades e território/Cidades comunidades e territórios ([doi](https://doi.org/10.15847/cct.42683)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
 | plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 
 ## Last run
 
-- `arxiv` query “dual-stream network”: 40 papers
-- `openalex` query “feedback control loop”: 40 papers
-- `crossref` query “ridgeline plot”: 40 papers
+- `openalex` query “visualization”: 40 papers
+- `crossref` query “ablation study”: 40 papers
+- `semanticscholar` query “heatmap”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “heatmap”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.CV
-- arXiv cs.LG
-- arXiv cs.AI
-- arXiv eess.IV
-- arXiv cs.RO
-- Pattern Recognition, Volume 172, Part B, April 2026
-- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
-- arXiv q-bio.NC
-- arXiv cs.SD
-- 2022-The 10th International Conference on Information Systems and Computing Technology
-- Machine Intelligence Research 2022
-- Expert Systems with Applications, 120280 (2023)
-- Campus Verlag eBooks
-- Knowledge Web Multidisciplinary International Journal
-- Progress in Physics of Metals
+- Records of Natural Products
+- Biochemical Journal
+- De Gruyter eBooks
 - Zenodo (CERN European Organization for Nuclear Research)
+- Progress in Physics of Metals
+- Journal of Pedagogical Sociology and Psychology
+- Revista Fluminense de Odontologia
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- World Wide Journal of Multidisciplinary Research and Development
+- International Journal of Sustainable Law
+- International Symposium on Occupational Safety and Hygiene (SHO)
+- At-Ta'lim: Media Informasi Pendidikan Islam
+- Nusantara: Journal of Law Studies
+- Rendiconti online della Società Geologica Italiana
+- Cidades, comunidades e território/Cidades comunidades e territórios
+- Water and Environmental Sustainability
+- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
 - Management of Biological Invasions
-- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
-- Journal of Soft Computing in Civil Engineering
-- International Journal of Responsible Artificial Intelligence Research
-- Power, Control and Data Processing Systems
-- Brazilian Journal of Nephrology
-- Leiden University Press eBooks
-- World Journal of Gastroenterology
-- SBS Journal of Applied Business Research
-- Journal of Applied Fluid Mechanics
-- Experimental and Theoretical NANOTECHNOLOGY
-- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
-- Indian Journal of Pharmaceutical Education and Research
-- Xibei Nong-Lin Keji Daxue xuebao. Ziran kexue ban
-- Proceeding of International Conference on Islam and Humanities in the Modern Era
-- Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-- International Conference on Distributed Computing and Networking (ICDCN)
-- Journal of Innovation Economics & Management
-- Revista Brasileira de Ciências Ambientais
-- Scientific Experiences in Energy and Thermal Engineering
-- Lund University Publications (Lund University)
-- Computers, Materials & Continua
-- Psychology of Popular Media
-- Energy Engineering
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Journal of Advances in Environmental Health Research
+- Journal of Client-Centered Nursing Care
+- International Journal of Science and Healthcare Research
+- Gestion et management public
+- Journal of Institute of Mathematics and Digital Technology
+- APN Science Bulletin
+- Indonesian Community Empowerment Journal
+- Journal of Applied Health Sciences and Medicine
+- European Journal of Educational Management
+- European Journal of Prosthodontics and Restorative Dentistry
+- IPS Journal of Public Health
+- International Journal of Pharmacological and Pharmaceutical Innovations (IJPPI)
+- European Journal of Education and Pedagogy
+- 人文及社會科學集刊
+- Knowledge Web Multidisciplinary International Journal
+- Rendiconti Online della Società Geologica Italiana
+- Journal of Structural Design and Construction Practice
+- International Journal of Research and Review
+- Kompleksnoe Ispolzovanie Mineralnogo Syra = Complex Use of Mineral Resources
+- Electronics ETF
+- i-manager's Journal on Computer Science
