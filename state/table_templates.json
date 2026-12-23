@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 48,
- "updated_at": "2026-12-22T23:33:19+00:00",
+ "step": 49,
+ "updated_at": "2026-12-23T06:34:26+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,36 +19,36 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 535,
+   "support": 546,
    "sources": [
+    {
+     "journal": "arXiv cs.SE",
+     "source": "arxiv",
+     "year": 2026
+    },
     {
      "journal": "arXiv cs.AI",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.RO",
+     "journal": "arXiv cs.SE",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cond-mat.mes-hall",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.DB",
      "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "seed"
   },
   {
@@ -115,20 +115,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 78,
+   "support": 81,
    "sources": [
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "Expert Systems with Applications, 120280 (2023)",
      "doi": "10.1016/j.eswa.2023.120280",
@@ -145,10 +133,20 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "seed"
   },
   {
@@ -219,20 +217,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 123,
+   "support": 127,
    "sources": [
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Plants",
-     "doi": "10.3390/plants15244048",
-     "source": "crossref",
-     "year": 2026
-    },
     {
      "journal": "Progress in Agricultural Engineering Sciences",
      "doi": "10.1556/446.2026.00361",
@@ -250,10 +236,22 @@
      "doi": "10.22409/7dh4mn36",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
+     "doi": "10.63447/jimik.v8i1.2231",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Healthcare Engineering",
+     "doi": "10.5267/j.ijdns.2026.14",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "mined"
   },
   {
@@ -269,40 +267,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 76,
+   "support": 81,
    "sources": [
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.074923",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Scientific Reports",
-     "doi": "10.1038/s41598-026-82136-y",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Fountain of Informatics Journal",
-     "doi": "10.21111/fij.v10i1.14311",
-     "source": "semanticscholar",
-     "year": 2025
-    },
     {
      "journal": "International Journal of Intelligent Engineering and Systems",
      "doi": "10.22266/ijies2027.0131.44",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.598",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal Of Computer Science And Technology (JOCSTEC)",
+     "doi": "10.59435/jocstec.v5i1.999",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Rock Mechanics Letters",
+     "doi": "10.70425/rml.202701.56",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 47,
+   "last_seen_step": 49,
    "origin": "mined"
   },
   {

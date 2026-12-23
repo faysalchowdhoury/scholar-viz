@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 48,
- "updated_at": "2026-12-22T23:33:19+00:00",
+ "step": 49,
+ "updated_at": "2026-12-23T06:34:26+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,40 +17,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 351,
+   "support": 357,
    "sources": [
     {
-     "journal": "International Conference on Distributed Computing and Networking (ICDCN)",
-     "doi": "10.1145/3861277.3861279",
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p187-206",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.24550986",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Indonesian Community Empowerment Journal",
-     "doi": "10.37275/icejournal.v6i2.66",
-     "source": "crossref",
-     "year": 2029
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "doi": "10.1186/s12911-026-03918-y",
+     "journal": "arXiv cs.SE",
+     "doi": "10.1145/3843775.3844549",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.SE",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "seed"
   },
   {
@@ -161,24 +159,22 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 323,
+   "support": 331,
    "sources": [
     {
-     "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.002",
+     "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
+     "doi": "10.63447/jimik.v8i1.2190",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.004",
-     "source": "openalex",
-     "year": 2027
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     },
     {
-     "journal": "Frontiers in Agronomy",
-     "doi": "10.3389/fagro.2026.2001640",
-     "source": "crossref",
+     "journal": "arXiv cs.DC",
+     "source": "arxiv",
      "year": 2026
     },
     {
@@ -187,13 +183,13 @@
      "year": 2026
     },
     {
-     "journal": "arXiv cond-mat.mes-hall",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "seed"
   },
   {
@@ -209,39 +205,39 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 58,
+   "support": 63,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2023
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.507",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "Machine Intelligence Research 2022",
-     "doi": "10.1016/S0550-3213(01)00405-9",
-     "source": "arxiv",
-     "year": 2022
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.514",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.CV",
+     "journal": "Perfect: Journal of Smart Algorithms",
+     "doi": "10.62671/perfect.v4i1.335",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CR",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "Jurnal Nasional Teknologi dan Sistem Informasi",
-     "doi": "10.25077/teknosi.v8i2.2022.81-88",
-     "source": "semanticscholar",
-     "year": 2022
-    },
-    {
-     "journal": "ACM Computing Surveys",
-     "doi": "10.1145/3483595",
-     "source": "semanticscholar",
-     "year": 2021
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 47,
+   "last_seen_step": 49,
    "origin": "seed"
   },
   {
@@ -259,38 +255,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 560,
+   "support": 595,
    "sources": [
     {
-     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
-     "doi": "10.15847/cct.42683",
-     "source": "openalex",
-     "year": 2027
+     "journal": "arXiv cs.SE",
+     "source": "arxiv",
+     "year": 2023
     },
     {
-     "journal": "Knowledge Web Multidisciplinary International Journal",
-     "doi": "10.64488/kwmij.v2i2.45",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.SE",
+     "doi": "10.1145/3550356.3561567",
+     "source": "arxiv",
+     "year": 2022
     },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
-     "year": 2026
+     "year": 2022
     },
     {
-     "journal": "arXiv cs.LG",
+     "journal": "EPTCS 223, 2016, pp. 83-97",
+     "doi": "10.4204/EPTCS.223.6",
      "source": "arxiv",
-     "year": 2026
+     "year": 2016
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
-     "year": 2026
+     "year": 2012
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "mined"
   },
   {
@@ -310,38 +306,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 167,
+   "support": 172,
    "sources": [
     {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.002",
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2095440.1101",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "arXiv eess.SY",
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p178-186",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 48,
+   "last_seen_step": 49,
    "origin": "mined"
   },
   {
