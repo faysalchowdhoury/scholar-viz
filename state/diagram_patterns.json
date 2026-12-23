@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 49,
- "updated_at": "2026-12-23T06:34:26+00:00",
+ "step": 50,
+ "updated_at": "2026-12-23T14:21:21+00:00",
  "total": 9,
  "patterns": [
   {
@@ -17,20 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 357,
+   "support": 359,
    "sources": [
-    {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p187-206",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.SE",
-     "doi": "10.1145/3843775.3844549",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.AI",
      "source": "arxiv",
@@ -45,10 +33,21 @@
      "journal": "arXiv cs.DC",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "seed"
   },
   {
@@ -159,24 +158,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 331,
+   "support": 334,
    "sources": [
-    {
-     "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
-     "doi": "10.63447/jimik.v8i1.2190",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -186,10 +169,27 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Rock Mechanics Letters",
+     "doi": "10.70425/rml.202701.56",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123466",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "seed"
   },
   {
@@ -205,7 +205,7 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 63,
+   "support": 65,
    "sources": [
     {
      "journal": "Computer Journal",
@@ -237,7 +237,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "seed"
   },
   {
@@ -255,13 +255,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 595,
+   "support": 596,
    "sources": [
-    {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2023
-    },
     {
      "journal": "arXiv cs.SE",
      "doi": "10.1145/3550356.3561567",
@@ -283,10 +278,16 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2012
+    },
+    {
+     "journal": "Montenegrin Journal of Economics",
+     "doi": "10.14254/1800-5845/2027.23-1.12",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "mined"
   },
   {
@@ -306,14 +307,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 172,
+   "support": 173,
    "sources": [
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2095440.1101",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Computer Science and Information Technologies",
      "doi": "10.11591/csit.v8i1.p178-186",
@@ -334,10 +329,16 @@
      "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p36-42",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "mined"
   },
   {

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 49,
- "updated_at": "2026-12-23T06:34:26+00:00",
+ "step": 50,
+ "updated_at": "2026-12-23T14:21:21+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,36 +19,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 546,
+   "support": 552,
    "sources": [
     {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p81-92",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p219-230",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Journal of Applied Fluid Mechanics",
+     "doi": "10.47176/jafm.20.2.4763",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.123989",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.DB",
-     "source": "arxiv",
-     "year": 2024
+     "journal": "Perfect: Journal of Smart Algorithms",
+     "doi": "10.62671/perfect.v4i1.335",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "seed"
   },
   {
@@ -115,20 +120,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 81,
+   "support": 83,
    "sources": [
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "Applied Sciences",
-     "doi": "10.3390/app15095198",
-     "source": "semanticscholar",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -143,10 +136,22 @@
      "journal": "arXiv cs.CR",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p81-92",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Montenegrin Journal of Economics",
+     "doi": "10.14254/1800-5845/2027.23-1.12",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "seed"
   },
   {
@@ -217,26 +222,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 127,
+   "support": 130,
    "sources": [
-    {
-     "journal": "Progress in Agricultural Engineering Sciences",
-     "doi": "10.1556/446.2026.00361",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.47354",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Revista Fluminense de Odontologia",
-     "doi": "10.22409/7dh4mn36",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
      "doi": "10.63447/jimik.v8i1.2231",
@@ -248,10 +235,28 @@
      "doi": "10.5267/j.ijdns.2026.14",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1115",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Brazilian Journal of Nephrology",
+     "doi": "10.1590/2175-8239-jbn-2026-0012en",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.124236",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "mined"
   },
   {
@@ -267,20 +272,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 81,
+   "support": 84,
    "sources": [
-    {
-     "journal": "International Journal of Intelligent Engineering and Systems",
-     "doi": "10.22266/ijies2027.0131.44",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.598",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal Of Computer Science And Technology (JOCSTEC)",
      "doi": "10.59435/jocstec.v5i1.999",
@@ -297,10 +290,22 @@
      "journal": "arXiv cs.HC",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p81-92",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Computer Journal",
+     "doi": "10.58477/cj.v5i1.569",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 49,
+   "last_seen_step": 50,
    "origin": "mined"
   },
   {
