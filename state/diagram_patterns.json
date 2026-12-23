@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "step": 50,
- "updated_at": "2026-12-23T14:21:21+00:00",
- "total": 9,
+ "step": 51,
+ "updated_at": "2026-12-23T23:30:43+00:00",
+ "total": 10,
  "patterns": [
   {
    "id": "diagram-end-to-end-pipeline-1118ac",
@@ -17,37 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 359,
+   "support": 368,
    "sources": [
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1125",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2026
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850028",
+     "source": "openalex",
+     "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123466",
+     "journal": "Journal of Soft Computing in Civil Engineering",
+     "doi": "10.22115/scce.2026.2310",
      "source": "openalex",
      "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 50,
+   "last_seen_step": 51,
    "origin": "seed"
   },
   {
@@ -108,14 +112,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 74,
+   "support": 76,
    "sources": [
-    {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.126681",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Innovation Economics & Management",
      "doi": "10.3917/e.jie.pr2.0219",
@@ -137,10 +135,16 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850089",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 48,
+   "last_seen_step": 51,
    "origin": "seed"
   },
   {
@@ -158,38 +162,41 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 334,
+   "support": 350,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv cs.HC",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Rock Mechanics Letters",
-     "doi": "10.70425/rml.202701.56",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123466",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850089",
      "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850033",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2096254.1104",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Chinese Physics C",
+     "doi": "10.1088/1674-1137/aeb3f7",
+     "source": "crossref",
      "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 50,
+   "last_seen_step": 51,
    "origin": "seed"
   },
   {
@@ -255,39 +262,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 596,
+   "support": 612,
    "sources": [
     {
-     "journal": "arXiv cs.SE",
-     "doi": "10.1145/3550356.3561567",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2022
-    },
-    {
-     "journal": "EPTCS 223, 2016, pp. 83-97",
-     "doi": "10.4204/EPTCS.223.6",
-     "source": "arxiv",
-     "year": 2016
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2012
-    },
-    {
-     "journal": "Montenegrin Journal of Economics",
-     "doi": "10.14254/1800-5845/2027.23-1.12",
+     "journal": "Journal of Soft Computing in Civil Engineering",
+     "doi": "10.22115/scce.2026.2310",
      "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2096254.1104",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2093054.1091",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of World Trade",
+     "doi": "10.54648/trad2027003",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.65",
+     "source": "crossref",
      "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 50,
+   "last_seen_step": 51,
    "origin": "mined"
   },
   {
@@ -307,19 +316,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 173,
+   "support": 176,
    "sources": [
-    {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p178-186",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -335,10 +333,22 @@
      "doi": "10.11591/csit.v8i1.p36-42",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2095440.1101",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 50,
+   "last_seen_step": 51,
    "origin": "mined"
   },
   {
@@ -434,6 +444,35 @@
    ],
    "first_seen_step": 10,
    "last_seen_step": 41,
+   "origin": "mined"
+  },
+  {
+   "id": "diagram-encoder-decoder-schematic-bc6892",
+   "kind": "diagram",
+   "family": "architecture",
+   "chart_type": "encoder-decoder schematic",
+   "renderer": "pipeline",
+   "encodings": [
+    "significance-marker",
+    "uncertainty-band"
+   ],
+   "topology": "multi-panel grid",
+   "template_language": "latex-tikz",
+   "template": "\\begin{tikzpicture}[font=\\sffamily\\scriptsize, >={Stealth[length=1.6mm]}, line width=0.5pt,\n  stage/.style={draw, rounded corners=1.5pt, align=center, minimum height=9mm, text width=17mm, inner sep=1.5pt},\n  dim/.style={font=\\sffamily\\tiny, text=black!65},\n  flow/.style={->, line width=0.5pt}]\n\\node[stage, fill=svData] (s0) {Data ingestion\\\\{\\tiny raw sensor / image streams}};\n\\node[stage, fill=svProc, right=5.0mm of s0] (s1) {Pre-processing\\\\{\\tiny normalise, augment}};\n\\node[stage, fill=svModel, right=5.0mm of s1] (s2) {Backbone\\\\{\\tiny feature extractor}};\n\\node[stage, fill=svSafe, right=5.0mm of s2] (s3) {Safety / verification head\\\\{\\tiny OOD + calibration}};\n\\node[stage, fill=svDeploy, right=5.0mm of s3] (s4) {Deployment\\\\{\\tiny quantised edge runtime}};\n\\node[dim, below=1pt of s0] {B$\\times$C$\\times$H$\\times$W};\n\\draw[flow] (s0.east) -- (s1.west);\n\\node[dim, below=1pt of s1] {B$\\times$C$\\times$H$\\times$W};\n\\draw[flow] (s1.east) -- (s2.west);\n\\node[dim, below=1pt of s2] {B$\\times$d};\n\\draw[flow] (s2.east) -- (s3.west);\n\\node[dim, below=1pt of s3] {B$\\times$k};\n\\draw[flow] (s3.east) -- (s4.west);\n\\end{tikzpicture}",
+   "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
+   "aesthetic": 100.0,
+   "novelty": 0.131,
+   "support": 1,
+   "sources": [
+    {
+     "journal": "Global Trade and Customs Journal",
+     "doi": "10.54648/gtcj2027011",
+     "source": "crossref",
+     "year": 2027
+    }
+   ],
+   "first_seen_step": 51,
+   "last_seen_step": 51,
    "origin": "mined"
   }
  ]

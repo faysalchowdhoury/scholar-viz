@@ -1,17 +1,18 @@
 # scholar-viz gallery
 
-_Auto-generated at step 50 (2026-12-23T14:21:21+00:00)._
+_Auto-generated at step 51 (2026-12-23T23:30:43+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 50 | 64 | 48 | 9 | 7 | 755 | 5373 | 100.0 |
+| 51 | 65 | 48 | 10 | 7 | 759 | 5493 | 100.0 |
 
 ## Newest recipes
 
 | kind | chart type | encodings | topology | aesthetic | novelty | first seen in |
 |---|---|---|---|---:|---:|---|
+| diagram | encoder-decoder schematic | significance-marker, uncertainty-band | multi-panel grid | 100.0 | 0.131 | Global Trade and Customs Journal ([doi](https://doi.org/10.54648/gtcj2027011)) |
 | plot | density ridges | clustering, distribution, spatial | single-panel | 100.0 | 0.633 | Research Square ([doi](https://doi.org/10.21203/rs.3.rs-11968333/v1)) |
 | table | significance-annotated table | shape, spatial | paired panels | 100.0 | 0.123 | Communications Medicine ([doi](https://doi.org/10.1038/s43856-026-02006-6)) |
 | plot | Sankey diagram | spatial, temporal | multi-panel grid | 100.0 | 0.127 | Carbon Balance and Management ([doi](https://doi.org/10.1186/s13021-026-00561-y)) |
@@ -35,54 +36,59 @@ _Auto-generated at step 50 (2026-12-23T14:21:21+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Journal of Official Statistics (2026) ([doi](https://doi.org/10.1177/0282423X261487530)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p178-186)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.LG |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2020.3030343)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | arXiv cs.CV |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
-| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | arXiv cs.SE ([doi](https://doi.org/10.1145/3550356.3561567)) |
+| diagram | architecture block diagram | temporal | single-panel | 100.0 | 0.459 | Journal of Soft Computing in Civil Engineering ([doi](https://doi.org/10.22115/scce.2026.2310)) |
 | plot | alluvial diagram | clustering, spatial | single-panel | 100.0 | 0.407 | Rendiconti online della Società Geologica Italiana ([doi](https://doi.org/10.3301/rol.2026.44)) |
-| plot | streamline field | annotation, size | single-panel | 100.0 | 0.736 | arXiv math.CO |
 
 ## Last run
 
-- `semanticscholar` query “chord diagram”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “chord diagram”: 40 papers
-- `arxiv` query “raincloud plot”: 1 papers
-- `openalex` query “forest plot”: 40 papers
+- `arxiv` query “benchmark comparison table”: 0 papers
+- `openalex` query “benchmark comparison table”: 40 papers
+- `openalex` query “attention map”: 40 papers
+- `crossref` query “multi-objective trade-off”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv math.CO
-- arXiv hep-th
-- arXiv math.QA
-- arXiv math.GT
-- arXiv cs.DS
-- arXiv math.PR
-- arXiv cs.DL
-- arXiv math.AT
-- arXiv cs.HC
-- arXiv nlin.SI
-- arXiv q-bio.BM
-- European Journal of Combinatorics, 2026
-- arXiv math.AG
-- European Journal of Combinatorics Volume 130, December 2025, 104221
-- Journal of Water and Climate Change
-- De Gruyter eBooks
-- Records of Natural Products
+- Murdoch University Research Portal
+- Working paper - Bank of Greece
 - Water and Environmental Sustainability
-- Rendiconti online della Società Geologica Italiana
-- Burleigh Dodds series in agricultural science
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- Nusantara: Journal of Law Studies
+- Zenodo (CERN European Organization for Nuclear Research)
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- International Journal of Responsible Artificial Intelligence Research
+- Integration of Industry and Education Journal
 - Brazilian Journal of Nephrology
-- Computer Science and Information Technologies
-- Computer Journal
-- Journal of Applied Fluid Mechanics
-- World Journal of Gastroenterology
-- Rock Mechanics Letters
-- Journal of Global Innovations in Agricultural Sciences
-- VU Research Portal
-- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
-- Montenegrin Journal of Economics
-- Indian Journal of Pharmaceutical Education and Research
-- Xibei Nong-Lin Keji Daxue xuebao. Ziran kexue ban
-- International Conference on Distributed Computing and Networking (ICDCN)
-- Perfect: Journal of Smart Algorithms
+- Power, Control and Data Processing Systems
+- De Gruyter eBooks
+- Campus Verlag eBooks
+- Progress in Physics of Metals
+- Journal of Pedagogical Sociology and Psychology
+- World Wide Journal of Multidisciplinary Research and Development
+- Rendiconti online della Società Geologica Italiana
+- Cidades, comunidades e território/Cidades comunidades e territórios
+- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
+- Journal of Law and Bibliometrics Studies
+- Burleigh Dodds series in agricultural science
+- Medicus
+- Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas
+- Journal of Advances in Environmental Health Research
+- Gestion et management public
+- International Scientific Spectrum
+- Records of Natural Products
+- Journal of Urban Planning and Development
+- i-manager's Journal on Computer Science
+- Journal of Structural Design and Construction Practice
+- Journal of Artificial Intelligence in Engineering Practice
+- Hyrcanian Journal of Clinical Medicine
+- Journal of Environmental Engineering
+- International Journal of Engineering, Science and Information Technology
+- Journal of Engineering, Project, and Production Management
+- Global Trade and Customs Journal
+- Journal of World Trade
+- Journal of Sports Science and Medicine
