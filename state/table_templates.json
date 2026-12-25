@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 53,
- "updated_at": "2026-12-24T19:14:56+00:00",
+ "step": 54,
+ "updated_at": "2026-12-25T06:59:44+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,36 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 604,
+   "support": 621,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv eess.SP",
+     "journal": "arXiv cs.SE",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
-     "year": 2026
+     "year": 2025
     },
     {
-     "journal": "arXiv cs.RO",
+     "journal": "arXiv cs.DB",
      "source": "arxiv",
-     "year": 2026
+     "year": 2024
     },
     {
-     "journal": "arXiv math.OC",
-     "source": "arxiv",
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.25567952",
+     "source": "openalex",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 53,
+   "last_seen_step": 54,
    "origin": "seed"
   },
   {
@@ -64,14 +65,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 52,
+   "support": 53,
    "sources": [
-    {
-     "journal": "arXiv cs.LG",
-     "doi": "10.1145/3711896.3737163",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -94,10 +89,15 @@
      "doi": "10.1109/TVCG.2024.3383089",
      "source": "semanticscholar",
      "year": 2023
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 53,
+   "last_seen_step": 54,
    "origin": "seed"
   },
   {
@@ -115,26 +115,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 89,
+   "support": 93,
    "sources": [
-    {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p81-92",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Montenegrin Journal of Economics",
-     "doi": "10.14254/1800-5845/2027.23-1.12",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.25124790",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Power, Control and Data Processing Systems",
      "doi": "10.30511/pcdp.2026.2096254.1104",
@@ -145,10 +127,26 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AI",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 53,
+   "last_seen_step": 54,
    "origin": "seed"
   },
   {
@@ -166,20 +164,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 72,
+   "support": 74,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.12",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.15",
@@ -197,10 +183,22 @@
      "doi": "10.67449/jodesma.v1i3.12",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Physical Review D",
+     "doi": "10.1103/d2rn-3p6d",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Frontiers in Neurology",
+     "doi": "10.3389/fneur.2026.2038125",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 51,
+   "last_seen_step": 54,
    "origin": "seed"
   },
   {
@@ -269,14 +267,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 88,
+   "support": 90,
    "sources": [
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.569",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Engineering, Project, and Production Management",
      "doi": "10.32738/jeppm-2025-362",
@@ -298,10 +290,15 @@
      "journal": "arXiv cs.RO",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.HC",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 53,
+   "last_seen_step": 54,
    "origin": "mined"
   },
   {
@@ -320,7 +317,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 4,
+   "support": 5,
    "sources": [
     {
      "journal": "Communications Medicine",
@@ -339,10 +336,16 @@
      "doi": "10.52293/wes.1206.1118",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "World Journal of Advanced Research and Reviews",
+     "doi": "10.30574/wjarr.2026.32.3.3139",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 39,
-   "last_seen_step": 51,
+   "last_seen_step": 54,
    "origin": "mined"
   }
  ]
