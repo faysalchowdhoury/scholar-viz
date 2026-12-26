@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 57 (2026-12-26T13:44:40+00:00)._
+_Auto-generated at step 58 (2026-12-26T22:25:56+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 57 | 67 | 50 | 10 | 7 | 782 | 6136 | 100.0 |
+| 58 | 67 | 50 | 10 | 7 | 801 | 6256 | 100.0 |
 
 ## Newest recipes
 
@@ -27,7 +27,7 @@ _Auto-generated at step 57 (2026-12-26T13:44:40+00:00)._
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
 | plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Nature Methods ([doi](https://doi.org/10.1038/s41592-018-0308-4)) |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8 ([doi](https://doi.org/10.1109/IEEE-CH69852.2026.11780186)) |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv cs.RO |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
@@ -38,57 +38,57 @@ _Auto-generated at step 57 (2026-12-26T13:44:40+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-022-07137-z)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas ([doi](https://doi.org/10.37360/blacpma.27.26.2.11)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
 
 ## Last run
 
-- `crossref` query “ridgeline plot”: 40 papers
-- `semanticscholar` query “parallel coordinates”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “parallel coordinates”: 40 papers
-- `arxiv` query “calibration curve”: 40 papers
+- `semanticscholar` query “heatmap”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “heatmap”: 40 papers
+- `arxiv` query “Pareto front”: 40 papers
+- `openalex` query “Sankey diagram”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Irrigation and Drainage Engineering
-- INMATEH Agricultural Engineering
-- Forests
-- INTERNATIONAL AGRICULTURAL JOURNAL
-- Journal of Evidence-Based Medicine
-- Geomatics, Landmanagement and Landscape
-- Frontiers in Agronomy
-- Brazilian Journal of Experimental Design, Data Analysis and Inferential Statistics
-- Al-Nahrain Journal for Engineering Sciences
-- Plants
-- Frontiers in Ecology and Evolution
-- MVM: Cuadernos de Estudios Manuel Vázquez Montalbán
-- Journal for Social Science Studies
-- Iudaica Russica
-- Arbitrazh-Civil Procedure
-- Annals of Noninvasive Electrocardiology
-- Frontiers in Conservation Science
-- Tree Genetics &amp; Genomes
-- Флагман науки
-- Science and Innovation
-- Agriculture
-- Studies in Theory of Literary Plot and Narratology
-- 'Atiqot
-- Progress in Agricultural Engineering Sciences
-- ACTIO NOVA: Revista de Teoría de la Literatura y Literatura Comparada
-- Növénytermelés
-- Sensors
-- Theoretical and Applied Climatology
-- JURIST
-- Acta Theologica
-- JKP - Jurnal Kelautan dan Pesisir
-- arXiv cs.CV
-- arXiv math.SP
-- arXiv cs.SE
-- arXiv cs.HC
-- arXiv cs.RO
-- arXiv stat.AP
 - arXiv cs.AI
-- arXiv cs.DC
-- arXiv astro-ph.SR
+- arXiv cs.CV
+- arXiv cs.LG
+- arXiv eess.SP
+- arXiv cs.DS
+- arXiv eess.SY
+- arXiv cs.RO
+- 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8
+- arXiv cs.HC
+- arXiv cond-mat.mes-hall
+- arXiv cond-mat.mtrl-sci
+- arXiv math-ph
+- arXiv math.OC
+- arXiv cs.CL
+- arXiv stat.ML
+- arXiv cs.CE
+- arXiv cs.NE
+- arXiv cs.AR
+- Journal of Pedagogical Sociology and Psychology
+- Terra Alimentaria
+- International Journal of Engineering
+- Neuropsychology
+- Journal of Gynecologic Oncology
+- Cyberspace Studies
+- Energy Engineering
+- RSC Sustainability
+- GeoJournal of Tourism and Geosites
+- Zenodo (CERN European Organization for Nuclear Research)
+- Journal of Construction Engineering Management & Innovation
+- ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice
+- Thermal Science and Engineering Progress
+- Pharmacy
+- International Journal of Molecular Sciences
+- Land
+- Biomolecules
+- Journal of CO2 Utilization
+- Physical Review Materials
+- International Journal of Electrochemical Science
+- Research Square
+- Energy Conversion and Management
