@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 56,
- "updated_at": "2026-12-26T06:39:31+00:00",
+ "step": 57,
+ "updated_at": "2026-12-26T13:44:40+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,39 +19,37 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 632,
+   "support": 640,
    "sources": [
     {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2093054.1091",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i2.9",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "International Journal of Engineering, Science and Information Technology",
-     "doi": "10.52088/ijesty.v7i1.2051",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.DB",
+     "journal": "arXiv cs.AI",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.PF",
+     "journal": "arXiv physics.chem-ph",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "arXiv cond-mat.quant-gas",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "doi": "10.1109/JETCAS.2026.3707339",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 56,
+   "last_seen_step": 57,
    "origin": "seed"
   },
   {
@@ -223,20 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 144,
+   "support": 146,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1115",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Brazilian Journal of Nephrology",
-     "doi": "10.1590/2175-8239-jbn-2026-0012en",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "World Journal of Gastroenterology",
      "doi": "10.3748/wjg.124236",
@@ -254,10 +240,22 @@
      "doi": "10.23863/kalem.2026.357",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Plants",
+     "doi": "10.3390/plants15244048",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 56,
+   "last_seen_step": 57,
    "origin": "mined"
   },
   {
@@ -273,14 +271,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 96,
+   "support": 97,
    "sources": [
-    {
-     "journal": "Computer Journal",
-     "doi": "10.58477/cj.v5i1.569",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Rock Mechanics Letters",
      "doi": "10.70425/rml.202701.56",
@@ -304,10 +296,15 @@
      "doi": "10.32738/jeppm-2025-362",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 56,
+   "last_seen_step": 57,
    "origin": "mined"
   },
   {

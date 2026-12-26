@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 56 (2026-12-26T06:39:31+00:00)._
+_Auto-generated at step 57 (2026-12-26T13:44:40+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 56 | 67 | 50 | 10 | 7 | 776 | 6016 | 100.0 |
+| 57 | 67 | 50 | 10 | 7 | 782 | 6136 | 100.0 |
 
 ## Newest recipes
 
@@ -27,7 +27,7 @@ _Auto-generated at step 56 (2026-12-26T06:39:31+00:00)._
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
 | plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Nature Methods ([doi](https://doi.org/10.1038/s41592-018-0308-4)) |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv cs.RO |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8 ([doi](https://doi.org/10.1109/IEEE-CH69852.2026.11780186)) |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
@@ -38,57 +38,57 @@ _Auto-generated at step 56 (2026-12-26T06:39:31+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p36-42)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-022-07137-z)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas ([doi](https://doi.org/10.37360/blacpma.27.26.2.11)) |
 
 ## Last run
 
-- `openalex` query “attention map”: 40 papers
-- `crossref` query “multi-objective trade-off”: 40 papers
-- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “latency breakdown”: 7 papers
+- `crossref` query “ridgeline plot”: 40 papers
+- `semanticscholar` query “parallel coordinates”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “parallel coordinates”: 40 papers
+- `arxiv` query “calibration curve”: 40 papers
 
 ### Journals sampled in the last run
 
-- De Gruyter eBooks
-- Campus Verlag eBooks
-- Progress in Physics of Metals
-- Journal of Pedagogical Sociology and Psychology
-- Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- World Wide Journal of Multidisciplinary Research and Development
-- Rendiconti online della Società Geologica Italiana
-- Cidades, comunidades e território/Cidades comunidades e territórios
-- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
-- Journal of Law and Bibliometrics Studies
-- Burleigh Dodds series in agricultural science
-- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
-- Journal of Soft Computing in Civil Engineering
-- Medicus
-- International Journal of Responsible Artificial Intelligence Research
-- Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas
-- Brazilian Journal of Nephrology
-- Power, Control and Data Processing Systems
-- Journal of Advances in Environmental Health Research
-- Gestion et management public
-- International Scientific Spectrum
-- Records of Natural Products
-- Journal of Urban Planning and Development
-- i-manager's Journal on Computer Science
-- Journal of Structural Design and Construction Practice
-- Journal of Artificial Intelligence in Engineering Practice
-- Hyrcanian Journal of Clinical Medicine
-- Journal of Environmental Engineering
-- International Journal of Engineering, Science and Information Technology
-- Journal of Engineering, Project, and Production Management
-- Journal of the Physical Society of Japan
-- Global Trade and Customs Journal
-- Journal of World Trade
-- Journal of Sports Science and Medicine
-- Chinese Physics C
-- Journal of Transportation Engineering, Part A: Systems
-- International Journal of Intelligent Engineering and Systems
-- arXiv cs.DB
+- Journal of Irrigation and Drainage Engineering
+- INMATEH Agricultural Engineering
+- Forests
+- INTERNATIONAL AGRICULTURAL JOURNAL
+- Journal of Evidence-Based Medicine
+- Geomatics, Landmanagement and Landscape
+- Frontiers in Agronomy
+- Brazilian Journal of Experimental Design, Data Analysis and Inferential Statistics
+- Al-Nahrain Journal for Engineering Sciences
+- Plants
+- Frontiers in Ecology and Evolution
+- MVM: Cuadernos de Estudios Manuel Vázquez Montalbán
+- Journal for Social Science Studies
+- Iudaica Russica
+- Arbitrazh-Civil Procedure
+- Annals of Noninvasive Electrocardiology
+- Frontiers in Conservation Science
+- Tree Genetics &amp; Genomes
+- Флагман науки
+- Science and Innovation
+- Agriculture
+- Studies in Theory of Literary Plot and Narratology
+- 'Atiqot
+- Progress in Agricultural Engineering Sciences
+- ACTIO NOVA: Revista de Teoría de la Literatura y Literatura Comparada
+- Növénytermelés
+- Sensors
+- Theoretical and Applied Climatology
+- JURIST
+- Acta Theologica
+- JKP - Jurnal Kelautan dan Pesisir
+- arXiv cs.CV
+- arXiv math.SP
+- arXiv cs.SE
+- arXiv cs.HC
+- arXiv cs.RO
+- arXiv stat.AP
+- arXiv cs.AI
+- arXiv cs.DC
+- arXiv astro-ph.SR
