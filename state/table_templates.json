@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 55,
- "updated_at": "2026-12-25T19:00:40+00:00",
+ "step": 56,
+ "updated_at": "2026-12-26T06:39:31+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,41 +19,39 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 626,
+   "support": 632,
    "sources": [
     {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p81-92",
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2093054.1091",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p219-230",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Applied Fluid Mechanics",
-     "doi": "10.47176/jafm.20.2.4763",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.123989",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2050",
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i2.9",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "International Journal of Engineering, Science and Information Technology",
+     "doi": "10.52088/ijesty.v7i1.2051",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv cs.DB",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.PF",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 55,
+   "last_seen_step": 56,
    "origin": "seed"
   },
   {
@@ -120,13 +118,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 96,
+   "support": 97,
    "sources": [
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Computers, Materials & Continua",
      "doi": "10.32604/cmc.2026.085860",
@@ -150,10 +143,16 @@
      "doi": "10.1061/ajrua6.rueng-2089",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2096254.1104",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 55,
+   "last_seen_step": 56,
    "origin": "seed"
   },
   {
@@ -171,7 +170,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 74,
+   "support": 77,
    "sources": [
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
@@ -205,7 +204,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 54,
+   "last_seen_step": 56,
    "origin": "seed"
   },
   {
@@ -224,14 +223,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 142,
+   "support": 144,
    "sources": [
-    {
-     "journal": "Revista Fluminense de Odontologia",
-     "doi": "10.22409/7dh4mn36",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Water and Environmental Sustainability",
      "doi": "10.52293/wes.1206.1115",
@@ -255,10 +248,16 @@
      "doi": "10.1590/1808-057x20262570",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
+     "doi": "10.23863/kalem.2026.357",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 55,
+   "last_seen_step": 56,
    "origin": "mined"
   },
   {
@@ -274,14 +273,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 95,
+   "support": 96,
    "sources": [
-    {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p81-92",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Computer Journal",
      "doi": "10.58477/cj.v5i1.569",
@@ -305,10 +298,16 @@
      "doi": "10.1061/ajrua6.rueng-2036",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Engineering, Project, and Production Management",
+     "doi": "10.32738/jeppm-2025-362",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 55,
+   "last_seen_step": 56,
    "origin": "mined"
   },
   {
@@ -327,7 +326,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 5,
+   "support": 6,
    "sources": [
     {
      "journal": "Communications Medicine",
@@ -355,7 +354,7 @@
     }
    ],
    "first_seen_step": 39,
-   "last_seen_step": 54,
+   "last_seen_step": 56,
    "origin": "mined"
   }
  ]

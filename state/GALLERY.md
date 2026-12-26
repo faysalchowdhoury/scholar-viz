@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 55 (2026-12-25T19:00:40+00:00)._
+_Auto-generated at step 56 (2026-12-26T06:39:31+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 55 | 67 | 50 | 10 | 7 | 775 | 5929 | 100.0 |
+| 56 | 67 | 50 | 10 | 7 | 776 | 6016 | 100.0 |
 
 ## Newest recipes
 
@@ -38,44 +38,57 @@ _Auto-generated at step 55 (2026-12-25T19:00:40+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.AI |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p36-42)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-022-07137-z)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas ([doi](https://doi.org/10.37360/blacpma.27.26.2.11)) |
 
 ## Last run
 
-- `arxiv` query “raincloud plot”: 1 papers
-- `openalex` query “forest plot”: 40 papers
-- `crossref` query “uncertainty visualization”: 40 papers
+- `openalex` query “attention map”: 40 papers
+- `crossref` query “multi-objective trade-off”: 40 papers
+- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “latency breakdown”: 7 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.HC
-- Journal of Water and Climate Change
 - De Gruyter eBooks
-- Records of Natural Products
+- Campus Verlag eBooks
+- Progress in Physics of Metals
+- Journal of Pedagogical Sociology and Psychology
 - Water and Environmental Sustainability
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- World Wide Journal of Multidisciplinary Research and Development
 - Rendiconti online della Società Geologica Italiana
+- Cidades, comunidades e território/Cidades comunidades e territórios
+- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Journal of Law and Bibliometrics Studies
 - Burleigh Dodds series in agricultural science
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- Medicus
+- International Journal of Responsible Artificial Intelligence Research
+- Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas
 - Brazilian Journal of Nephrology
-- Computer Science and Information Technologies
-- Computer Journal
-- Journal of Applied Fluid Mechanics
-- World Journal of Gastroenterology
-- Rock Mechanics Letters
-- Journal of Global Innovations in Agricultural Sciences
-- VU Research Portal
-- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
-- Montenegrin Journal of Economics
-- Indian Journal of Pharmaceutical Education and Research
-- Xibei Nong-Lin Keji Daxue xuebao. Ziran kexue ban
-- International Conference on Distributed Computing and Networking (ICDCN)
-- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
-- Journal of Infrastructure Systems
+- Power, Control and Data Processing Systems
+- Journal of Advances in Environmental Health Research
+- Gestion et management public
+- International Scientific Spectrum
+- Records of Natural Products
 - Journal of Urban Planning and Development
-- Journal of Water Resources Planning and Management
-- The Mathematics Enthusiast
-- Journal of Pipeline Systems Engineering and Practice
-- Revista Contabilidade &amp; Finanças
-- Journal of Analytical Atomic Spectrometry
+- i-manager's Journal on Computer Science
+- Journal of Structural Design and Construction Practice
+- Journal of Artificial Intelligence in Engineering Practice
+- Hyrcanian Journal of Clinical Medicine
+- Journal of Environmental Engineering
+- International Journal of Engineering, Science and Information Technology
+- Journal of Engineering, Project, and Production Management
+- Journal of the Physical Society of Japan
+- Global Trade and Customs Journal
+- Journal of World Trade
+- Journal of Sports Science and Medicine
+- Chinese Physics C
+- Journal of Transportation Engineering, Part A: Systems
+- International Journal of Intelligent Engineering and Systems
+- arXiv cs.DB
