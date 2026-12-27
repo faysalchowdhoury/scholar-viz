@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 60 (2026-12-27T13:58:25+00:00)._
+_Auto-generated at step 61 (2026-12-27T22:39:54+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 60 | 67 | 50 | 10 | 7 | 817 | 6491 | 100.0 |
+| 61 | 67 | 50 | 10 | 7 | 819 | 6578 | 100.0 |
 
 ## Newest recipes
 
@@ -38,56 +38,56 @@ _Auto-generated at step 60 (2026-12-27T13:58:25+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2020.3030343)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p11-23)) |
-| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv q-bio.QM |
+| diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Kasuari: Physics Education Journal (KPEJ) ([doi](https://doi.org/10.30862/kpej.v9i2.1366)) |
 
 ## Last run
 
-- `openalex` query “forest plot”: 40 papers
-- `crossref` query “uncertainty visualization”: 40 papers
-- `semanticscholar` query “embedding visualization”: 40 papers
+- `crossref` query “multi-objective trade-off”: 40 papers
+- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “latency breakdown”: 7 papers
+- `arxiv` query “dual-stream network”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Water and Climate Change
-- De Gruyter eBooks
+- Journal of Advances in Environmental Health Research
+- Gestion et management public
+- International Scientific Spectrum
 - Records of Natural Products
-- Water and Environmental Sustainability
-- Rendiconti online della Società Geologica Italiana
-- Burleigh Dodds series in agricultural science
-- Brazilian Journal of Nephrology
-- Computer Science and Information Technologies
-- Computer Journal
-- Journal of Applied Fluid Mechanics
-- World Journal of Gastroenterology
-- Rock Mechanics Letters
-- Journal of Global Innovations in Agricultural Sciences
-- VU Research Portal
-- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
-- Montenegrin Journal of Economics
-- Indian Journal of Pharmaceutical Education and Research
-- Xibei Nong-Lin Keji Daxue xuebao. Ziran kexue ban
-- International Conference on Distributed Computing and Networking (ICDCN)
-- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
-- Journal of Infrastructure Systems
 - Journal of Urban Planning and Development
-- Journal of Water Resources Planning and Management
-- The Mathematics Enthusiast
-- Journal of Pipeline Systems Engineering and Practice
-- Journal of Orthopaedic Trauma
-- Revista Contabilidade &amp; Finanças
-- Visual ..
-- Journal of Applied Physics
-- arXiv.org
-- IEEE Transactions on Visualization and Computer Graphics
-- Journal of eScience Librarianship
-- Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out
-- The Web Conference
-- Nature Communications
-- Web Search and Data Mining
-- INFORMS journal on computing
-- Science
-- Industrial & Engineering Chemistry Research
-- IEEE Transactions on Evolutionary Computation
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- i-manager's Journal on Computer Science
+- Journal of Structural Design and Construction Practice
+- Journal of Artificial Intelligence in Engineering Practice
+- Hyrcanian Journal of Clinical Medicine
+- Journal of Environmental Engineering
+- International Journal of Engineering, Science and Information Technology
+- Journal of Engineering, Project, and Production Management
+- Journal of the Physical Society of Japan
+- The Indonesian Journal of Economic Analysis of Law
+- Global Trade and Customs Journal
+- Journal of World Trade
+- Journal of Sports Science and Medicine
+- Chinese Physics C
+- Journal of Education and Learning (EduLearn)
+- Journal of Transportation Engineering, Part A: Systems
+- arXiv cs.DB
+- arXiv cs.PF
+- arXiv cs.LG
+- arXiv cs.SE
+- Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300
+- arXiv cs.CR
+- arXiv cs.DC
+- arXiv cs.CV
+- arXiv cs.AI
+- arXiv eess.IV
+- arXiv cs.RO
+- Pattern Recognition, Volume 172, Part B, April 2026
+- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
+- arXiv q-bio.NC
+- arXiv cs.SD
+- 2022-The 10th International Conference on Information Systems and Computing Technology
+- Machine Intelligence Research 2022
+- Expert Systems with Applications, 120280 (2023)

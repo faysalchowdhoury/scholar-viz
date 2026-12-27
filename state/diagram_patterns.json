@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 60,
- "updated_at": "2026-12-27T13:58:25+00:00",
+ "step": 61,
+ "updated_at": "2026-12-27T22:39:54+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,14 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 445,
+   "support": 446,
    "sources": [
-    {
-     "journal": "Journal of Pipeline Systems Engineering and Practice",
-     "doi": "10.1061/jpsea2.pseng-2287",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Visual ..",
      "doi": "10.1109/VIS60296.2025.00044",
@@ -48,10 +42,15 @@
      "doi": "10.1093/bib/bbac619",
      "source": "semanticscholar",
      "year": 2023
+    },
+    {
+     "journal": "arXiv cs.RO",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 60,
+   "last_seen_step": 61,
    "origin": "seed"
   },
   {
@@ -67,8 +66,24 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 275,
+   "support": 316,
    "sources": [
+    {
+     "journal": "Expert Systems with Applications, 120280 (2023)",
+     "doi": "10.1016/j.eswa.2023.120280",
+     "source": "arxiv",
+     "year": 2022
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2022
+    },
+    {
+     "journal": "arXiv cs.SD",
+     "source": "arxiv",
+     "year": 2022
+    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -78,26 +93,10 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2021
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.DB",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p213-218",
-     "source": "crossref",
-     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 59,
+   "last_seen_step": 61,
    "origin": "seed"
   },
   {
@@ -162,41 +161,36 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 413,
+   "support": 423,
    "sources": [
     {
-     "journal": "Journal of Water Resources Planning and Management",
-     "doi": "10.1061/jwrmd5.wreng-7719",
-     "source": "crossref",
-     "year": 2027
+     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
+     "source": "arxiv",
+     "year": 2024
     },
     {
-     "journal": "Revista Contabilidade &amp; Finanças",
-     "doi": "10.1590/1808-057x20262570",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.CR",
+     "source": "arxiv",
+     "year": 2024
     },
     {
-     "journal": "Visual ..",
-     "doi": "10.1109/VIS60296.2025.00044",
-     "source": "semanticscholar",
-     "year": 2025
+     "journal": "arXiv cs.DC",
+     "source": "arxiv",
+     "year": 2020
     },
     {
-     "journal": "Nature Communications",
-     "doi": "10.1038/s41467-019-13055-y",
-     "source": "semanticscholar",
-     "year": 2019
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2023
     },
     {
-     "journal": "Industrial & Engineering Chemistry Research",
-     "doi": "10.1021/ACS.IECR.9B00975",
-     "source": "semanticscholar",
-     "year": 2019
+     "journal": "arXiv cs.SD",
+     "source": "arxiv",
+     "year": 2022
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 60,
+   "last_seen_step": 61,
    "origin": "seed"
   },
   {
@@ -212,19 +206,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['cyber_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.693,
-   "support": 78,
+   "support": 80,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2080",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv cs.AI",
      "source": "arxiv",
@@ -241,10 +224,21 @@
      "doi": "10.48550/arXiv.1805.11273",
      "source": "semanticscholar",
      "year": 2018
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2023
+    },
+    {
+     "journal": "Machine Intelligence Research 2022",
+     "doi": "10.1016/S0550-3213(01)00405-9",
+     "source": "arxiv",
+     "year": 2022
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 60,
+   "last_seen_step": 61,
    "origin": "seed"
   },
   {
@@ -262,41 +256,38 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 740,
+   "support": 757,
    "sources": [
     {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p213-218",
-     "source": "crossref",
-     "year": 2027
+     "journal": "Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988",
+     "doi": "10.1609/aaai.v38i15.29641",
+     "source": "arxiv",
+     "year": 2024
     },
     {
-     "journal": "Montenegrin Journal of Economics",
-     "doi": "10.14254/1800-5845/2027.23-1.12",
-     "source": "openalex",
-     "year": 2027
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
     },
     {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-1958",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.LG",
+     "doi": "10.1016/j.energy.2024.132840",
+     "source": "arxiv",
+     "year": 2024
     },
     {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2080",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2023
     },
     {
-     "journal": "The Mathematics Enthusiast",
-     "doi": "10.54870/1551-3440.1695",
-     "source": "crossref",
-     "year": 2027
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2023
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 60,
+   "last_seen_step": 61,
    "origin": "mined"
   },
   {
@@ -316,26 +307,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 215,
+   "support": 218,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-1958",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv.org",
-     "doi": "10.48550/arXiv.2312.03789",
-     "source": "semanticscholar",
-     "year": 2023
-    },
-    {
-     "journal": "Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out",
-     "doi": "10.48550/arXiv.2103.15949",
-     "source": "semanticscholar",
-     "year": 2021
-    },
     {
      "journal": "IEEE Transactions on Visualization and Computer Graphics",
      "doi": "10.1109/TVCG.2020.3030343",
@@ -347,10 +320,26 @@
      "doi": "10.48550/arXiv.2407.02482",
      "source": "semanticscholar",
      "year": 2024
+    },
+    {
+     "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
+     "source": "arxiv",
+     "year": 2024
+    },
+    {
+     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
+     "doi": "10.1016/j.patcog.2025.112507",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2024
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 60,
+   "last_seen_step": 61,
    "origin": "mined"
   },
   {
@@ -366,14 +355,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 39,
+   "support": 40,
    "sources": [
-    {
-     "journal": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
-     "doi": "10.58346/jowua.2027.i1.002",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "IEEE Transactions on Visualization and Computer Graphics",
      "doi": "10.1109/TVCG.2024.3383089",
@@ -395,10 +378,15 @@
      "journal": "arXiv stat.ML",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2023
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 60,
+   "last_seen_step": 61,
    "origin": "mined"
   },
   {
@@ -464,7 +452,7 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.131,
-   "support": 5,
+   "support": 7,
    "sources": [
     {
      "journal": "Global Trade and Customs Journal",
@@ -482,10 +470,15 @@
      "doi": "10.11591/csit.v8i1.p213-218",
      "source": "crossref",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 51,
-   "last_seen_step": 59,
+   "last_seen_step": 61,
    "origin": "mined"
   }
  ]
