@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 58 (2026-12-26T22:25:56+00:00)._
+_Auto-generated at step 59 (2026-12-27T06:34:04+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 58 | 67 | 50 | 10 | 7 | 801 | 6256 | 100.0 |
+| 59 | 67 | 50 | 10 | 7 | 817 | 6371 | 100.0 |
 
 ## Newest recipes
 
@@ -38,57 +38,56 @@ _Auto-generated at step 58 (2026-12-26T22:25:56+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.LG |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-022-07137-z)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
 
 ## Last run
 
-- `semanticscholar` query “heatmap”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “heatmap”: 40 papers
-- `arxiv` query “Pareto front”: 40 papers
-- `openalex` query “Sankey diagram”: 40 papers
+- `arxiv` query “architecture diagram”: 35 papers
+- `openalex` query “phase portrait”: 40 papers
+- `crossref` query “small multiples”: 40 papers
 
 ### Journals sampled in the last run
 
 - arXiv cs.AI
-- arXiv cs.CV
-- arXiv cs.LG
-- arXiv eess.SP
-- arXiv cs.DS
-- arXiv eess.SY
-- arXiv cs.RO
-- 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8
+- arXiv cs.CR
+- arXiv cs.SE
 - arXiv cs.HC
-- arXiv cond-mat.mes-hall
-- arXiv cond-mat.mtrl-sci
-- arXiv math-ph
-- arXiv math.OC
+- arXiv cs.LG
+- arXiv cs.CV
 - arXiv cs.CL
-- arXiv stat.ML
-- arXiv cs.CE
-- arXiv cs.NE
-- arXiv cs.AR
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Neuropsychology
-- Journal of Gynecologic Oncology
-- Cyberspace Studies
+- arXiv eess.IV
+- arXiv cs.DC
+- arXiv q-bio.GN
+- Jurnal RESTI, Volume 10 No 2, 2026, 341 - 354
+- arXiv cs.DB
+- EPTCS 223, 2016, pp. 83-97
+- Journal of Water and Climate Change
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Iranian Journal of Numerical Analysis and Optimization
+- SZTE Repository of Dissertations (University of Szeged)
+- Jurnal Ilmiah Multidisiplin
+- Proceeding of International Conference on Islam and Humanities in the Modern Era
+- BIROn (Birkbeck, University of London)
 - Energy Engineering
-- RSC Sustainability
+- Computers, Materials & Continua
+- HAL
+- Schwabe Verlag eBooks
+- Archaeopress Archaeology eBooks
+- Hollins Digital Commons (Hollins University)
+- Depósito Académico Digital Universidad de Navarra (University of Navarra)
+- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
+- Revista de modelamiento matemático de sistemas biológicos
 - GeoJournal of Tourism and Geosites
+- Journal of Accounting and Finance in Emerging Economies
+- Vedic Science
+- Journal of Social and Political Sciences
+- Qlantic Journal of Social Sciences
+- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
+- Jurnal Pembelajaran Bahasa dan Sastra
 - Zenodo (CERN European Organization for Nuclear Research)
-- Journal of Construction Engineering Management & Innovation
-- ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice
-- Thermal Science and Engineering Progress
-- Pharmacy
-- International Journal of Molecular Sciences
-- Land
-- Biomolecules
-- Journal of CO2 Utilization
-- Physical Review Materials
-- International Journal of Electrochemical Science
 - Research Square
-- Energy Conversion and Management
+- Hexagon
+- ACM Computing Surveys
