@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 59 (2026-12-27T06:34:04+00:00)._
+_Auto-generated at step 60 (2026-12-27T13:58:25+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 59 | 67 | 50 | 10 | 7 | 817 | 6371 | 100.0 |
+| 60 | 67 | 50 | 10 | 7 | 817 | 6491 | 100.0 |
 
 ## Newest recipes
 
@@ -26,8 +26,8 @@ _Auto-generated at step 59 (2026-12-27T06:34:04+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Nature Methods ([doi](https://doi.org/10.1038/s41592-018-0308-4)) |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv cs.RO |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3456370)) |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8 ([doi](https://doi.org/10.1109/IEEE-CH69852.2026.11780186)) |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
@@ -38,56 +38,56 @@ _Auto-generated at step 59 (2026-12-27T06:34:04+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.LG |
-| plot | saliency map | — | single-panel | 100.0 | 0.767 | Scientific Reports ([doi](https://doi.org/10.1038/s41598-022-07137-z)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
+| plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p11-23)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications ([doi](https://doi.org/10.58346/jowua.2027.i1.002)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv q-bio.QM |
 
 ## Last run
 
-- `arxiv` query “architecture diagram”: 35 papers
-- `openalex` query “phase portrait”: 40 papers
-- `crossref` query “small multiples”: 40 papers
+- `openalex` query “forest plot”: 40 papers
+- `crossref` query “uncertainty visualization”: 40 papers
+- `semanticscholar` query “embedding visualization”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.AI
-- arXiv cs.CR
-- arXiv cs.SE
-- arXiv cs.HC
-- arXiv cs.LG
-- arXiv cs.CV
-- arXiv cs.CL
-- arXiv eess.IV
-- arXiv cs.DC
-- arXiv q-bio.GN
-- Jurnal RESTI, Volume 10 No 2, 2026, 341 - 354
-- arXiv cs.DB
-- EPTCS 223, 2016, pp. 83-97
 - Journal of Water and Climate Change
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
-- Iranian Journal of Numerical Analysis and Optimization
-- SZTE Repository of Dissertations (University of Szeged)
-- Jurnal Ilmiah Multidisiplin
-- Proceeding of International Conference on Islam and Humanities in the Modern Era
-- BIROn (Birkbeck, University of London)
-- Energy Engineering
-- Computers, Materials & Continua
-- HAL
-- Schwabe Verlag eBooks
-- Archaeopress Archaeology eBooks
-- Hollins Digital Commons (Hollins University)
-- Depósito Académico Digital Universidad de Navarra (University of Navarra)
-- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
-- Revista de modelamiento matemático de sistemas biológicos
-- GeoJournal of Tourism and Geosites
-- Journal of Accounting and Finance in Emerging Economies
-- Vedic Science
-- Journal of Social and Political Sciences
-- Qlantic Journal of Social Sciences
-- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
-- Jurnal Pembelajaran Bahasa dan Sastra
-- Zenodo (CERN European Organization for Nuclear Research)
-- Research Square
-- Hexagon
-- ACM Computing Surveys
+- De Gruyter eBooks
+- Records of Natural Products
+- Water and Environmental Sustainability
+- Rendiconti online della Società Geologica Italiana
+- Burleigh Dodds series in agricultural science
+- Brazilian Journal of Nephrology
+- Computer Science and Information Technologies
+- Computer Journal
+- Journal of Applied Fluid Mechanics
+- World Journal of Gastroenterology
+- Rock Mechanics Letters
+- Journal of Global Innovations in Agricultural Sciences
+- VU Research Portal
+- Jurnal Indonesia: Manajemen Informatika dan Komunikasi
+- Montenegrin Journal of Economics
+- Indian Journal of Pharmaceutical Education and Research
+- Xibei Nong-Lin Keji Daxue xuebao. Ziran kexue ban
+- International Conference on Distributed Computing and Networking (ICDCN)
+- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
+- Journal of Infrastructure Systems
+- Journal of Urban Planning and Development
+- Journal of Water Resources Planning and Management
+- The Mathematics Enthusiast
+- Journal of Pipeline Systems Engineering and Practice
+- Journal of Orthopaedic Trauma
+- Revista Contabilidade &amp; Finanças
+- Visual ..
+- Journal of Applied Physics
+- arXiv.org
+- IEEE Transactions on Visualization and Computer Graphics
+- Journal of eScience Librarianship
+- Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out
+- The Web Conference
+- Nature Communications
+- Web Search and Data Mining
+- INFORMS journal on computing
+- Science
+- Industrial & Engineering Chemistry Research
+- IEEE Transactions on Evolutionary Computation
