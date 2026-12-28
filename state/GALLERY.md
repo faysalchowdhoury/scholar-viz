@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 61 (2026-12-27T22:39:54+00:00)._
+_Auto-generated at step 62 (2026-12-28T07:24:23+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 61 | 67 | 50 | 10 | 7 | 819 | 6578 | 100.0 |
+| 62 | 67 | 50 | 10 | 7 | 819 | 6698 | 100.0 |
 
 ## Newest recipes
 
@@ -26,8 +26,8 @@ _Auto-generated at step 61 (2026-12-27T22:39:54+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3456370)) |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | 2026 IEEE International Conference on Cyber Humanities (IEEE-CH), Venice, Italy, 2026, pp. 1-8 ([doi](https://doi.org/10.1109/IEEE-CH69852.2026.11780186)) |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Briefings Bioinform. ([doi](https://doi.org/10.1093/bib/bbac619)) |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv eess.SP |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
@@ -38,56 +38,57 @@ _Auto-generated at step 61 (2026-12-27T22:39:54+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2020.3030343)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | AAAI Conference on Artificial Intelligence ([doi](https://doi.org/10.48550/arXiv.2407.02482)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p11-23)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Kasuari: Physics Education Journal (KPEJ) ([doi](https://doi.org/10.30862/kpej.v9i2.1366)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv.org ([doi](https://doi.org/10.48550/arXiv.1910.03833)) |
 
 ## Last run
 
-- `crossref` query “multi-objective trade-off”: 40 papers
-- `semanticscholar` query “latency breakdown”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “latency breakdown”: 7 papers
-- `arxiv` query “dual-stream network”: 40 papers
+- `semanticscholar` query “parallel coordinates”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “parallel coordinates”: 40 papers
+- `arxiv` query “calibration curve”: 40 papers
+- `openalex` query “visualization”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Advances in Environmental Health Research
-- Gestion et management public
-- International Scientific Spectrum
-- Records of Natural Products
-- Journal of Urban Planning and Development
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- i-manager's Journal on Computer Science
-- Journal of Structural Design and Construction Practice
-- Journal of Artificial Intelligence in Engineering Practice
-- Hyrcanian Journal of Clinical Medicine
-- Journal of Environmental Engineering
-- International Journal of Engineering, Science and Information Technology
-- Journal of Engineering, Project, and Production Management
-- Journal of the Physical Society of Japan
-- The Indonesian Journal of Economic Analysis of Law
-- Global Trade and Customs Journal
-- Journal of World Trade
-- Journal of Sports Science and Medicine
-- Chinese Physics C
-- Journal of Education and Learning (EduLearn)
-- Journal of Transportation Engineering, Part A: Systems
-- arXiv cs.DB
-- arXiv cs.PF
-- arXiv cs.LG
-- arXiv cs.SE
-- Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300
-- arXiv cs.CR
-- arXiv cs.DC
 - arXiv cs.CV
-- arXiv cs.AI
-- arXiv eess.IV
+- arXiv math.SP
+- arXiv cs.SE
+- arXiv cs.HC
 - arXiv cs.RO
-- Pattern Recognition, Volume 172, Part B, April 2026
-- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
-- arXiv q-bio.NC
-- arXiv cs.SD
-- 2022-The 10th International Conference on Information Systems and Computing Technology
-- Machine Intelligence Research 2022
-- Expert Systems with Applications, 120280 (2023)
+- arXiv stat.AP
+- arXiv cs.AI
+- arXiv cs.DC
+- arXiv astro-ph.SR
+- Monthly Notices of the Royal Astronomical Society, Volume 546, Issue 4, March 2026, stag222
+- arXiv stat.ML
+- arXiv cs.LG
+- Journal of Official Statistics (2026)
+- arXiv math.OC
+- arXiv cs.GR
+- J. Plasma Phys. 91 (2025) E120
+- arXiv physics.chem-ph
+- arXiv cond-mat.soft
+- arXiv hep-ph
+- arXiv stat.ME
+- arXiv cond-mat.quant-gas
+- arXiv math.AP
+- arXiv cs.SI
+- PoS(ICRC2025)383 (2025)
+- arXiv cs.AR
+- arXiv quant-ph
+- arXiv math.DS
+- arXiv physics.ins-det
+- Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025
+- arXiv eess.SY
+- Optics and Photonics Journal, 2018, 8, 66-74
+- arXiv eess.IV
+- arXiv physics.med-ph
+- Proceedings of the 28th International Conference on Artificial Intelligence and Statistics (AISTATS) 2025, Mai Khao, Thailand. PMLR: Volume 258
+- Res. synth. methods 17 (2026) 567-588
+- Records of Natural Products
+- Biochemical Journal
+- De Gruyter eBooks
+- Zenodo (CERN European Organization for Nuclear Research)
+- Progress in Physics of Metals
