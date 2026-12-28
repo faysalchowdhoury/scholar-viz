@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 62 (2026-12-28T07:24:23+00:00)._
+_Auto-generated at step 63 (2026-12-28T22:58:53+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 62 | 67 | 50 | 10 | 7 | 819 | 6698 | 100.0 |
+| 63 | 67 | 50 | 10 | 7 | 828 | 6818 | 100.0 |
 
 ## Newest recipes
 
@@ -27,7 +27,7 @@ _Auto-generated at step 62 (2026-12-28T07:24:23+00:00)._
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
 | plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Briefings Bioinform. ([doi](https://doi.org/10.1093/bib/bbac619)) |
-| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | arXiv eess.SP |
+| plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.23406422)) |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
 | plot | Pareto frontier | significance-marker, spatial | paired panels | 100.0 | 0.156 | arXiv cs.LG |
@@ -36,59 +36,58 @@ _Auto-generated at step 62 (2026-12-28T07:24:23+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Rock Mechanics Letters ([doi](https://doi.org/10.70425/rml.202701.54)) |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1118)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | AAAI Conference on Artificial Intelligence ([doi](https://doi.org/10.48550/arXiv.2407.02482)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300 |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p11-23)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv.org ([doi](https://doi.org/10.48550/arXiv.1910.03833)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
 
 ## Last run
 
-- `semanticscholar` query “parallel coordinates”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “parallel coordinates”: 40 papers
-- `arxiv` query “calibration curve”: 40 papers
-- `openalex` query “visualization”: 40 papers
+- `arxiv` query “Pareto front”: 40 papers
+- `openalex` query “Sankey diagram”: 40 papers
+- `crossref` query “violin plot”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cs.CV
-- arXiv math.SP
-- arXiv cs.SE
-- arXiv cs.HC
-- arXiv cs.RO
-- arXiv stat.AP
+- arXiv cond-mat.mtrl-sci
 - arXiv cs.AI
-- arXiv cs.DC
-- arXiv astro-ph.SR
-- Monthly Notices of the Royal Astronomical Society, Volume 546, Issue 4, March 2026, stag222
-- arXiv stat.ML
 - arXiv cs.LG
-- Journal of Official Statistics (2026)
+- arXiv math-ph
 - arXiv math.OC
-- arXiv cs.GR
-- J. Plasma Phys. 91 (2025) E120
-- arXiv physics.chem-ph
-- arXiv cond-mat.soft
-- arXiv hep-ph
-- arXiv stat.ME
-- arXiv cond-mat.quant-gas
-- arXiv math.AP
-- arXiv cs.SI
-- PoS(ICRC2025)383 (2025)
+- arXiv cs.CV
+- arXiv cs.CL
+- arXiv stat.ML
+- arXiv cs.RO
+- arXiv cs.CE
+- arXiv cs.NE
 - arXiv cs.AR
-- arXiv quant-ph
-- arXiv math.DS
-- arXiv physics.ins-det
-- Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025
+- arXiv eess.SP
 - arXiv eess.SY
-- Optics and Photonics Journal, 2018, 8, 66-74
-- arXiv eess.IV
-- arXiv physics.med-ph
-- Proceedings of the 28th International Conference on Artificial Intelligence and Statistics (AISTATS) 2025, Mai Khao, Thailand. PMLR: Volume 258
-- Res. synth. methods 17 (2026) 567-588
-- Records of Natural Products
-- Biochemical Journal
-- De Gruyter eBooks
+- Journal of Pedagogical Sociology and Psychology
+- Terra Alimentaria
+- International Journal of Engineering
+- Neuropsychology
+- Journal of Gynecologic Oncology
+- Cyberspace Studies
+- Energy Engineering
+- RSC Sustainability
+- GeoJournal of Tourism and Geosites
 - Zenodo (CERN European Organization for Nuclear Research)
-- Progress in Physics of Metals
+- Journal of Construction Engineering Management & Innovation
+- ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice
+- International Journal of Computing and Digital Systems
+- Brain
+- Emerging Microbes & Infections
+- Angewandte Chemie International Edition
+- Research Square
+- IEEE Transactions on Visualization and Computer Graphics
+- Thermal Science and Engineering Progress
+- Pharmacy
+- International Journal of Molecular Sciences
+- Land
+- Biomolecules
+- Journal of CO2 Utilization
+- eJHaem
+- People and Nature

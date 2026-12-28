@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 62,
- "updated_at": "2026-12-28T07:24:23+00:00",
+ "step": 63,
+ "updated_at": "2026-12-28T22:58:53+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,40 +17,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 458,
+   "support": 466,
    "sources": [
     {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "PoS(ICRC2025)383 (2025)",
-     "doi": "10.22323/1.501.0383",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
     },
     {
-     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
-     "doi": "10.1109/BigData66926.2025.11401828",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "doi": "10.1186/s12938-025-01462-w",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.24550986",
+     "journal": "International Journal of Molecular Sciences",
+     "doi": "10.3390/ijms0004773509",
      "source": "openalex",
-     "year": 2027
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Information Systems and Informatics",
+     "doi": "10.63158/journalisi.v8i6.1922",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Forests",
+     "doi": "10.3390/f0004763550",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Evidence-Based Medicine",
+     "doi": "10.1111/jebm.70224",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -112,7 +112,7 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 93,
+   "support": 95,
    "sources": [
     {
      "journal": "arXiv cs.LG",
@@ -143,7 +143,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 60,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -161,36 +161,38 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 424,
+   "support": 429,
    "sources": [
     {
-     "journal": "arXiv cs.CR",
+     "journal": "arXiv math.OC",
      "source": "arxiv",
-     "year": 2024
+     "year": 2026
     },
     {
-     "journal": "arXiv cs.DC",
+     "journal": "arXiv cs.CV",
      "source": "arxiv",
-     "year": 2020
+     "year": 2026
     },
     {
-     "journal": "arXiv eess.IV",
+     "journal": "arXiv cs.RO",
      "source": "arxiv",
-     "year": 2023
+     "year": 2026
     },
     {
-     "journal": "arXiv cs.SD",
-     "source": "arxiv",
-     "year": 2022
+     "journal": "Journal of Information Systems and Informatics",
+     "doi": "10.63158/journalisi.v8i6.1922",
+     "source": "crossref",
+     "year": 2026
     },
     {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Frontiers in Agronomy",
+     "doi": "10.3389/fagro.2026.2001640",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -256,37 +258,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 761,
+   "support": 769,
    "sources": [
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
+     "journal": "ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice",
+     "doi": "10.47836/ac.19.s2.paper06",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.DC",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "arXiv eess.SY",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
-     "doi": "10.15847/cct.42683",
+     "journal": "International Journal of Computing and Digital Systems",
+     "doi": "10.12785/ijcds/1571349533",
      "source": "openalex",
-     "year": 2027
+     "year": 2026
+    },
+    {
+     "journal": "Brain",
+     "doi": "10.1093/brain/awag444",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Thermal Science and Engineering Progress",
+     "doi": "10.1016/j.tsep.2026.105085",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Biomolecules",
+     "doi": "10.3390/biom0004703222",
+     "source": "openalex",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "mined"
   },
   {
@@ -306,14 +312,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 219,
+   "support": 221,
    "sources": [
-    {
-     "journal": "AAAI Conference on Artificial Intelligence",
-     "doi": "10.48550/arXiv.2407.02482",
-     "source": "semanticscholar",
-     "year": 2024
-    },
     {
      "journal": "Proceedings of the \\@conferenceordinal\\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300",
      "source": "arxiv",
@@ -334,10 +334,15 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "mined"
   },
   {
@@ -353,7 +358,7 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 40,
+   "support": 41,
    "sources": [
     {
      "journal": "IEEE Transactions on Visualization and Computer Graphics",
@@ -384,7 +389,7 @@
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 61,
+   "last_seen_step": 63,
    "origin": "mined"
   },
   {

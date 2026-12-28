@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 62,
- "updated_at": "2026-12-28T07:24:23+00:00",
+ "step": 63,
+ "updated_at": "2026-12-28T22:58:53+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,37 +19,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 717,
+   "support": 741,
    "sources": [
     {
-     "journal": "arXiv cs.AI",
-     "source": "arxiv",
+     "journal": "Research Square",
+     "doi": "10.21203/rs.3.rs-11317018/v1",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv physics.chem-ph",
-     "source": "arxiv",
-     "year": 2024
-    },
-    {
-     "journal": "arXiv cond-mat.quant-gas",
-     "source": "arxiv",
+     "journal": "Thermal Science and Engineering Progress",
+     "doi": "10.1016/j.tsep.2026.105085",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv cs.AR",
-     "doi": "10.1109/JETCAS.2026.3707339",
-     "source": "arxiv",
+     "journal": "International Journal of Electrochemical Science",
+     "doi": "10.1016/j.ijoes.2026.101599",
+     "source": "openalex",
      "year": 2026
     },
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2025
+     "journal": "Studies in Theory of Literary Plot and Narratology",
+     "doi": "10.25205/2713-3133-2026-4-127-134",
+     "source": "crossref",
+     "year": 2026
+    },
+    {
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -65,7 +69,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.63,
-   "support": 60,
+   "support": 61,
    "sources": [
     {
      "journal": "arXiv eess.IV",
@@ -97,7 +101,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 61,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -115,26 +119,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 110,
+   "support": 113,
    "sources": [
-    {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p81-92",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Montenegrin Journal of Economics",
-     "doi": "10.14254/1800-5845/2027.23-1.12",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2089",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
      "doi": "10.1016/j.patcog.2025.112507",
@@ -146,10 +132,26 @@
      "doi": "10.1016/j.eswa.2023.120280",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "arXiv cond-mat.mtrl-sci",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Information Systems and Informatics",
+     "doi": "10.63158/journalisi.v8i6.1922",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 61,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -167,14 +169,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 85,
+   "support": 86,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.12",
@@ -198,10 +194,16 @@
      "doi": "10.67449/jodesma.v1i3.14",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Neuropsychology",
+     "doi": "10.1037/neu0001105",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "seed"
   },
   {
@@ -220,41 +222,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 155,
+   "support": 160,
    "sources": [
     {
-     "journal": "World Journal of Gastroenterology",
-     "doi": "10.3748/wjg.124236",
+     "journal": "Research Square",
+     "doi": "10.21203/rs.3.rs-11317018/v1",
      "source": "openalex",
-     "year": 2027
+     "year": 2026
     },
     {
-     "journal": "Revista Contabilidade &amp; Finanças",
-     "doi": "10.1590/1808-057x20262570",
+     "journal": "International Journal of Molecular Sciences",
+     "doi": "10.3390/ijms0004773509",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Frontiers in Psychology",
+     "doi": "10.3389/fpsyg.2026.2000515",
      "source": "crossref",
-     "year": 2027
+     "year": 2026
     },
     {
-     "journal": "Briefings Bioinform.",
-     "doi": "10.1093/bib/bbac619",
-     "source": "semanticscholar",
-     "year": 2023
+     "journal": "Plants",
+     "doi": "10.3390/plants15244048",
+     "source": "crossref",
+     "year": 2026
     },
     {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.47354",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Progress in Agricultural Engineering Sciences",
+     "doi": "10.1556/446.2026.00361",
+     "source": "crossref",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "mined"
   },
   {
@@ -270,14 +272,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 108,
+   "support": 110,
    "sources": [
-    {
-     "journal": "Rock Mechanics Letters",
-     "doi": "10.70425/rml.202701.56",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2051",
@@ -300,10 +296,15 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.RO",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 62,
+   "last_seen_step": 63,
    "origin": "mined"
   },
   {
@@ -322,7 +323,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 7,
+   "support": 8,
    "sources": [
     {
      "journal": "Communications Medicine",
@@ -350,7 +351,7 @@
     }
    ],
    "first_seen_step": 39,
-   "last_seen_step": 58,
+   "last_seen_step": 63,
    "origin": "mined"
   }
  ]
