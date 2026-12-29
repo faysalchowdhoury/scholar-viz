@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 63 (2026-12-28T22:58:53+00:00)._
+_Auto-generated at step 64 (2026-12-29T07:40:20+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 63 | 67 | 50 | 10 | 7 | 828 | 6818 | 100.0 |
+| 64 | 67 | 50 | 10 | 7 | 856 | 6938 | 100.0 |
 
 ## Newest recipes
 
@@ -36,7 +36,7 @@ _Auto-generated at step 63 (2026-12-28T22:58:53+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Water and Environmental Sustainability ([doi](https://doi.org/10.52293/wes.1206.1118)) |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Journal of Water Resources Planning and Management ([doi](https://doi.org/10.1061/jwrmd5.wreng-7719)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
 | diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300 |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p11-23)) |
@@ -45,49 +45,49 @@ _Auto-generated at step 63 (2026-12-28T22:58:53+00:00)._
 
 ## Last run
 
-- `arxiv` query “Pareto front”: 40 papers
-- `openalex` query “Sankey diagram”: 40 papers
-- `crossref` query “violin plot”: 40 papers
+- `openalex` query “phase portrait”: 40 papers
+- `crossref` query “small multiples”: 40 papers
+- `semanticscholar` query “chord diagram”: 40 papers
 
 ### Journals sampled in the last run
 
-- arXiv cond-mat.mtrl-sci
-- arXiv cs.AI
-- arXiv cs.LG
-- arXiv math-ph
-- arXiv math.OC
-- arXiv cs.CV
-- arXiv cs.CL
-- arXiv stat.ML
-- arXiv cs.RO
-- arXiv cs.CE
-- arXiv cs.NE
-- arXiv cs.AR
-- arXiv eess.SP
-- arXiv eess.SY
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Neuropsychology
-- Journal of Gynecologic Oncology
-- Cyberspace Studies
+- Journal of Water and Climate Change
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Iranian Journal of Numerical Analysis and Optimization
+- SZTE Repository of Dissertations (University of Szeged)
+- Jurnal Ilmiah Multidisiplin
+- Proceeding of International Conference on Islam and Humanities in the Modern Era
+- BIROn (Birkbeck, University of London)
 - Energy Engineering
-- RSC Sustainability
+- Computers, Materials & Continua
+- HAL
+- Schwabe Verlag eBooks
+- Archaeopress Archaeology eBooks
+- Hollins Digital Commons (Hollins University)
+- Depósito Académico Digital Universidad de Navarra (University of Navarra)
+- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
+- Revista de modelamiento matemático de sistemas biológicos
 - GeoJournal of Tourism and Geosites
+- Journal of Accounting and Finance in Emerging Economies
+- Vedic Science
+- Journal of Social and Political Sciences
+- Qlantic Journal of Social Sciences
+- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
 - Zenodo (CERN European Organization for Nuclear Research)
-- Journal of Construction Engineering Management & Innovation
-- ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice
-- International Journal of Computing and Digital Systems
-- Brain
-- Emerging Microbes & Infections
-- Angewandte Chemie International Edition
-- Research Square
-- IEEE Transactions on Visualization and Computer Graphics
-- Thermal Science and Engineering Progress
-- Pharmacy
-- International Journal of Molecular Sciences
-- Land
-- Biomolecules
-- Journal of CO2 Utilization
-- eJHaem
-- People and Nature
+- Regenerative Biomaterials
+- Journal of Biological Dynamics
+- Journal of Materials in Civil Engineering
+- Computer Science and Information Technologies
+- World Journal of Gastroenterology
+- Journal of Irrigation and Drainage Engineering
+- Journal of Applied Crystallography
+- Journal of Construction Engineering and Management
+- Journal of Pipeline Systems Engineering and Practice
+- International Journal of Intelligent Engineering and Systems
+- INSPIREE: Indonesian Sport Innovation Review
+- Tribologie und Schmierungstechnik
+- American Impact Review
+- Scientific Experiences in Applied Technology
+- Analytical Methods
+- Journal of Technology in Entrepreneurship and Strategic Management
+- Journal of Synchrotron Radiation

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 63,
- "updated_at": "2026-12-28T22:58:53+00:00",
+ "step": 64,
+ "updated_at": "2026-12-29T07:40:20+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,40 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 466,
+   "support": 473,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "International Journal of Molecular Sciences",
-     "doi": "10.3390/ijms0004773509",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Information Systems and Informatics",
-     "doi": "10.63158/journalisi.v8i6.1922",
+     "journal": "Journal of Pipeline Systems Engineering and Practice",
+     "doi": "10.1061/jpsea2.pseng-2308",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Forests",
-     "doi": "10.3390/f0004763550",
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
      "source": "crossref",
-     "year": 2026
+     "year": 2027
     },
     {
-     "journal": "Journal of Evidence-Based Medicine",
-     "doi": "10.1111/jebm.70224",
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.03",
      "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.52",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv.org",
+     "doi": "10.48550/arXiv.2603.27162",
+     "source": "semanticscholar",
      "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 63,
+   "last_seen_step": 64,
    "origin": "seed"
   },
   {
@@ -66,14 +67,8 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 316,
+   "support": 317,
    "sources": [
-    {
-     "journal": "Expert Systems with Applications, 120280 (2023)",
-     "doi": "10.1016/j.eswa.2023.120280",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "arXiv eess.IV",
      "source": "arxiv",
@@ -93,10 +88,16 @@
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2021
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 61,
+   "last_seen_step": 64,
    "origin": "seed"
   },
   {
@@ -112,7 +113,7 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 95,
+   "support": 96,
    "sources": [
     {
      "journal": "arXiv cs.LG",
@@ -143,7 +144,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 63,
+   "last_seen_step": 64,
    "origin": "seed"
   },
   {
@@ -161,23 +162,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 429,
+   "support": 432,
    "sources": [
-    {
-     "journal": "arXiv math.OC",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Journal of Information Systems and Informatics",
      "doi": "10.63158/journalisi.v8i6.1922",
@@ -189,10 +175,28 @@
      "doi": "10.3389/fagro.2026.2001640",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Irrigation and Drainage Engineering",
+     "doi": "10.1061/jidedh.ireng-10904",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "arXiv.org",
+     "doi": "10.48550/arXiv.2603.27162",
+     "source": "semanticscholar",
+     "year": 2026
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 63,
+   "last_seen_step": 64,
    "origin": "seed"
   },
   {
@@ -258,41 +262,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 769,
+   "support": 773,
    "sources": [
-    {
-     "journal": "ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice",
-     "doi": "10.47836/ac.19.s2.paper06",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "International Journal of Computing and Digital Systems",
-     "doi": "10.12785/ijcds/1571349533",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Brain",
-     "doi": "10.1093/brain/awag444",
-     "source": "openalex",
-     "year": 2026
-    },
-    {
-     "journal": "Thermal Science and Engineering Progress",
-     "doi": "10.1016/j.tsep.2026.105085",
-     "source": "openalex",
-     "year": 2026
-    },
     {
      "journal": "Biomolecules",
      "doi": "10.3390/biom0004703222",
      "source": "openalex",
      "year": 2026
+    },
+    {
+     "journal": "Computers, Materials & Continua",
+     "doi": "10.32604/cmc.2026.085860",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.25642767",
+     "source": "openalex",
+     "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 63,
+   "last_seen_step": 64,
    "origin": "mined"
   },
   {
@@ -455,7 +459,7 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.131,
-   "support": 7,
+   "support": 8,
    "sources": [
     {
      "journal": "Global Trade and Customs Journal",
@@ -481,7 +485,7 @@
     }
    ],
    "first_seen_step": 51,
-   "last_seen_step": 61,
+   "last_seen_step": 64,
    "origin": "mined"
   }
  ]
