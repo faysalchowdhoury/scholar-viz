@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 64 (2026-12-29T07:40:20+00:00)._
+_Auto-generated at step 65 (2026-12-29T20:28:44+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 64 | 67 | 50 | 10 | 7 | 856 | 6938 | 100.0 |
+| 65 | 67 | 50 | 10 | 7 | 858 | 7058 | 100.0 |
 
 ## Newest recipes
 
@@ -26,7 +26,7 @@ _Auto-generated at step 64 (2026-12-29T07:40:20+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | Briefings Bioinform. ([doi](https://doi.org/10.1093/bib/bbac619)) |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
 | plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.23406422)) |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
@@ -38,56 +38,53 @@ _Auto-generated at step 64 (2026-12-29T07:40:20+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Journal of Water Resources Planning and Management ([doi](https://doi.org/10.1061/jwrmd5.wreng-7719)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | Proceedings of the \@conferenceordinal\,International Conference on Artificial Intelligence and Statistics (AISTATS) 2026, PMLR: Volume 300 |
-| plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p11-23)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
+| plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p187-206)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
 
 ## Last run
 
-- `openalex` query “phase portrait”: 40 papers
-- `crossref` query “small multiples”: 40 papers
-- `semanticscholar` query “chord diagram”: 40 papers
+- `crossref` query “uncertainty visualization”: 40 papers
+- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
+- `arxiv` query “embedding visualization”: 40 papers
+- `arxiv` query “benchmark comparison table”: 0 papers
+- `openalex` query “benchmark comparison table”: 40 papers
 
 ### Journals sampled in the last run
 
-- Journal of Water and Climate Change
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
-- Iranian Journal of Numerical Analysis and Optimization
-- SZTE Repository of Dissertations (University of Szeged)
-- Jurnal Ilmiah Multidisiplin
-- Proceeding of International Conference on Islam and Humanities in the Modern Era
-- BIROn (Birkbeck, University of London)
-- Energy Engineering
-- Computers, Materials & Continua
-- HAL
-- Schwabe Verlag eBooks
-- Archaeopress Archaeology eBooks
-- Hollins Digital Commons (Hollins University)
-- Depósito Académico Digital Universidad de Navarra (University of Navarra)
-- Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)
-- Revista de modelamiento matemático de sistemas biológicos
-- GeoJournal of Tourism and Geosites
-- Journal of Accounting and Finance in Emerging Economies
-- Vedic Science
-- Journal of Social and Political Sciences
-- Qlantic Journal of Social Sciences
-- ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)
-- Zenodo (CERN European Organization for Nuclear Research)
-- Regenerative Biomaterials
-- Journal of Biological Dynamics
-- Journal of Materials in Civil Engineering
-- Computer Science and Information Technologies
-- World Journal of Gastroenterology
-- Journal of Irrigation and Drainage Engineering
-- Journal of Applied Crystallography
-- Journal of Construction Engineering and Management
+- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
+- Journal of Structural Engineering
+- Journal of Infrastructure Systems
+- Journal of Urban Planning and Development
+- Journal of Water Resources Planning and Management
+- The Mathematics Enthusiast
 - Journal of Pipeline Systems Engineering and Practice
-- International Journal of Intelligent Engineering and Systems
-- INSPIREE: Indonesian Sport Innovation Review
-- Tribologie und Schmierungstechnik
-- American Impact Review
-- Scientific Experiences in Applied Technology
-- Analytical Methods
-- Journal of Technology in Entrepreneurship and Strategic Management
-- Journal of Synchrotron Radiation
+- Computer Journal
+- Revista Contabilidade &amp; Finanças
+- arXiv cs.CV
+- arXiv cs.LG
+- arXiv eess.IV
+- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
+- arXiv cs.HC
+- arXiv cs.RO
+- arXiv cs.CL
+- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
+- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
+- arXiv q-fin.GN
+- arXiv cs.IR
+- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
+- Journée Visu 2022, Jun 2022, Bordeaux, France
+- Murdoch University Research Portal
+- Working paper - Bank of Greece
+- Water and Environmental Sustainability
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- Nusantara: Journal of Law Studies
+- Zenodo (CERN European Organization for Nuclear Research)
+- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- Journal of Soft Computing in Civil Engineering
+- International Journal of Responsible Artificial Intelligence Research
+- Integration of Industry and Education Journal
+- Brazilian Journal of Nephrology
+- Brazilian Journal of Science
