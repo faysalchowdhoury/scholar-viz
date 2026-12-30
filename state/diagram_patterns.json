@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 65,
- "updated_at": "2026-12-29T20:28:44+00:00",
+ "step": 66,
+ "updated_at": "2026-12-30T07:17:43+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,41 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 490,
+   "support": 504,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1125",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850072",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850039",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850028",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Soft Computing in Civil Engineering",
      "doi": "10.22115/scce.2026.2310",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
+     "doi": "10.56053/11.1.37",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Analytical Methods",
+     "doi": "10.1039/d6ay01903j",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Chemical Science",
+     "doi": "10.1039/d6sc05551f",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
+     "doi": "10.63447/jimik.v8i1.2342",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 65,
+   "last_seen_step": 66,
    "origin": "seed"
   },
   {
@@ -113,25 +113,8 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 99,
+   "support": 102,
    "sources": [
-    {
-     "journal": "arXiv cond-mat.mtrl-sci",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Energy Engineering",
-     "doi": "10.32604/ee.2026.080534",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2024",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
@@ -142,10 +125,28 @@
      "doi": "10.1145/3845814.3850089",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv.org",
+     "doi": "10.48550/arXiv.2610.34717",
+     "source": "semanticscholar",
+     "year": 2026
+    },
+    {
+     "journal": "Brazilian Journal of Science",
+     "doi": "10.14295/bjs.v6i2.937",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "World Journal of Gastroenterology",
+     "doi": "10.3748/wjg.126681",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 65,
+   "last_seen_step": 66,
    "origin": "seed"
   },
   {
@@ -163,8 +164,26 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 450,
+   "support": 495,
    "sources": [
+    {
+     "journal": "Power, Control and Data Processing Systems",
+     "doi": "10.30511/pcdp.2026.2096254.1104",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+     "doi": "10.58346/jowua.2027.i1.004",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Healthcare Engineering",
+     "doi": "10.5267/j.ijdns.2026.25",
+     "source": "openalex",
+     "year": 2027
+    },
     {
      "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
      "doi": "10.1145/3845814.3850057",
@@ -172,32 +191,14 @@
      "year": 2027
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850079",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850072",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850089",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850033",
+     "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+     "doi": "10.58346/jowua.2027.i1.002",
      "source": "openalex",
      "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 65,
+   "last_seen_step": 66,
    "origin": "seed"
   },
   {
@@ -263,17 +264,17 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 787,
+   "support": 804,
    "sources": [
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850066",
+     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
+     "doi": "10.56053/11.1.37",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850037",
+     "journal": "Analytical Methods",
+     "doi": "10.1039/d6ay01903j",
      "source": "openalex",
      "year": 2027
     },
@@ -290,14 +291,14 @@
      "year": 2027
     },
     {
-     "journal": "Brazilian Journal of Science",
-     "doi": "10.14295/bjs.v6i3.954",
+     "journal": "SBS Journal of Applied Business Research",
+     "doi": "10.70301/jour/sbs-jabr/2027/15/1/2",
      "source": "openalex",
      "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 65,
+   "last_seen_step": 66,
    "origin": "mined"
   },
   {
@@ -317,18 +318,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 224,
+   "support": 226,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-1958",
@@ -345,10 +336,22 @@
      "doi": "10.1145/3845814.3850039",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "International Journal of Computer Vision",
+     "doi": "10.1007/s11263-025-02480-w",
+     "source": "semanticscholar",
+     "year": 2025
+    },
+    {
+     "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+     "doi": "10.58346/jowua.2027.i1.002",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 65,
+   "last_seen_step": 66,
    "origin": "mined"
   },
   {
@@ -364,7 +367,7 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.582,
-   "support": 41,
+   "support": 42,
    "sources": [
     {
      "journal": "IEEE Transactions on Visualization and Computer Graphics",
@@ -395,7 +398,7 @@
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 63,
+   "last_seen_step": 66,
    "origin": "mined"
   },
   {

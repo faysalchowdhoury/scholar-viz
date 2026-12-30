@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 65 (2026-12-29T20:28:44+00:00)._
+_Auto-generated at step 66 (2026-12-30T07:17:43+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 65 | 67 | 50 | 10 | 7 | 858 | 7058 | 100.0 |
+| 66 | 67 | 50 | 10 | 7 | 894 | 7178 | 100.0 |
 
 ## Newest recipes
 
@@ -36,55 +36,59 @@ _Auto-generated at step 65 (2026-12-29T20:28:44+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Journal of Water Resources Planning and Management ([doi](https://doi.org/10.1061/jwrmd5.wreng-7719)) |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Tree Genetics &amp; Genomes ([doi](https://doi.org/10.1007/s11295-026-01771-8)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.CV |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p187-206)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
 
 ## Last run
 
-- `crossref` query “uncertainty visualization”: 40 papers
-- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “embedding visualization”: 40 papers
-- `arxiv` query “benchmark comparison table”: 0 papers
-- `openalex` query “benchmark comparison table”: 40 papers
+- `semanticscholar` query “latency breakdown”: 40 papers
+- `arxiv` query “dual-stream network”: 0 papers — error: GET failed for https://export.arxiv.org/api/query: HTTP Error 429: Unknown Error
+- `openalex` query “dual-stream network”: 40 papers
+- `openalex` query “feedback control loop”: 40 papers
 
 ### Journals sampled in the last run
 
-- ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
-- Journal of Structural Engineering
-- Journal of Infrastructure Systems
-- Journal of Urban Planning and Development
-- Journal of Water Resources Planning and Management
-- The Mathematics Enthusiast
-- Journal of Pipeline Systems Engineering and Practice
-- Computer Journal
-- Revista Contabilidade &amp; Finanças
-- arXiv cs.CV
-- arXiv cs.LG
-- arXiv eess.IV
-- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
-- arXiv cs.HC
-- arXiv cs.RO
-- arXiv cs.CL
-- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
-- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
-- arXiv q-fin.GN
-- arXiv cs.IR
-- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
-- Journée Visu 2022, Jun 2022, Bordeaux, France
-- Murdoch University Research Portal
-- Working paper - Bank of Greece
+- Frontiers in Cellular and Infection Microbiology
+- arXiv.org
+- International Journal of Computer Vision
+- Memory & Cognition
+- Proceedings on Privacy Enhancing Technologies
+- International Conference on High Performance Computing in Asia-Pacific Region
+- 5G-MeMZ@CoNEXT
+- Iranian Journal of Basic Medical Sciences
+- Design, Automation and Test in Europe
+- Italian National Conference on Sensors
+- Symposium on Computer Architecture and High Performance Computing
+- Journal of Oral Biosciences
+- Proceedings of 16th Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- International Conference on Parallel Processing
+- IEEE Transactions on Very Large Scale Integration (vlsi) Systems
+- Environmental Toxicology and Pharmacology
+- IEEE International Conference on Acoustics, Speech, and Signal Processing
+- Clinical Neurophysiology
+- CCRV
+- ACM SIGEnergy Energy Informatics Review
+- IEEE Transactions on Parallel and Distributed Systems
+- International Electron Devices Meeting
+- SN Computer Science
+- 2026 IEEE 5th International Multidisciplinary Conference on Engineering Technology (IMCET)
+- Microbiology spectrum
+- RSC Advances
+- IEEE transactions on computers
+- 2026 International Conference on Electronics and Renewable Systems (ICEARS)
+- International Journal For Multidisciplinary Research
+- 2024 IEEE 4th International Conference on ICT in Business Industry & Government (ICTBIG)
+- European Conference on Computer Vision
+- International Symposium on Wireless Personal Multimedia Communications
+- The International Journal of Aging & Human Development
+- Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- IEEE Electron Device Letters
+- Biochemical Journal
+- De Gruyter eBooks
+- Journal of Pedagogical Sociology and Psychology
 - Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
 - Nusantara: Journal of Law Studies
-- Zenodo (CERN European Organization for Nuclear Research)
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
-- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
-- Journal of Soft Computing in Civil Engineering
-- International Journal of Responsible Artificial Intelligence Research
-- Integration of Industry and Education Journal
-- Brazilian Journal of Nephrology
-- Brazilian Journal of Science
