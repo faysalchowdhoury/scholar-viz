@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 66 (2026-12-30T07:17:43+00:00)._
+_Auto-generated at step 67 (2026-12-30T19:54:50+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 66 | 67 | 50 | 10 | 7 | 894 | 7178 | 100.0 |
+| 67 | 67 | 50 | 10 | 7 | 897 | 7298 | 100.0 |
 
 ## Newest recipes
 
@@ -26,7 +26,7 @@ _Auto-generated at step 66 (2026-12-30T07:17:43+00:00)._
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
-| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.LG ([doi](https://doi.org/10.1145/3711896.3737163)) |
+| plot | 2-D embedding scatter | — | single-panel | 100.0 | 0.53 | arXiv cs.HC ([doi](https://doi.org/10.1109/VIS60296.2025.00044)) |
 | plot | annotated heatmap | annotation, distribution, spatial, temporal | single-panel | 100.0 | 0.474 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.23406422)) |
 | plot | flow diagram | — | single-panel | 100.0 | 0.384 | Scientific Bulletin of Naval Academy ([doi](https://doi.org/10.21279/1454-864x-26-i1-006)) |
 | plot | attention heatmap | significance-marker, spatial | single-panel | 100.0 | 0.355 | arXiv cs.CV |
@@ -38,57 +38,56 @@ _Auto-generated at step 66 (2026-12-30T07:17:43+00:00)._
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
 | plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | Tree Genetics &amp; Genomes ([doi](https://doi.org/10.1007/s11295-026-01771-8)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-1958)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv cs.LG |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p187-206)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
 | plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | arXiv cs.CV |
 
 ## Last run
 
-- `semanticscholar` query “latency breakdown”: 40 papers
-- `arxiv` query “dual-stream network”: 0 papers — error: GET failed for https://export.arxiv.org/api/query: HTTP Error 429: Unknown Error
-- `openalex` query “dual-stream network”: 40 papers
-- `openalex` query “feedback control loop”: 40 papers
+- `arxiv` query “calibration curve”: 40 papers
+- `openalex` query “visualization”: 40 papers
+- `crossref` query “ablation study”: 40 papers
 
 ### Journals sampled in the last run
 
-- Frontiers in Cellular and Infection Microbiology
-- arXiv.org
-- International Journal of Computer Vision
-- Memory & Cognition
-- Proceedings on Privacy Enhancing Technologies
-- International Conference on High Performance Computing in Asia-Pacific Region
-- 5G-MeMZ@CoNEXT
-- Iranian Journal of Basic Medical Sciences
-- Design, Automation and Test in Europe
-- Italian National Conference on Sensors
-- Symposium on Computer Architecture and High Performance Computing
-- Journal of Oral Biosciences
-- Proceedings of 16th Annual International Conference of the IEEE Engineering in Medicine and Biology Society
-- International Conference on Parallel Processing
-- IEEE Transactions on Very Large Scale Integration (vlsi) Systems
-- Environmental Toxicology and Pharmacology
-- IEEE International Conference on Acoustics, Speech, and Signal Processing
-- Clinical Neurophysiology
-- CCRV
-- ACM SIGEnergy Energy Informatics Review
-- IEEE Transactions on Parallel and Distributed Systems
-- International Electron Devices Meeting
-- SN Computer Science
-- 2026 IEEE 5th International Multidisciplinary Conference on Engineering Technology (IMCET)
-- Microbiology spectrum
-- RSC Advances
-- IEEE transactions on computers
-- 2026 International Conference on Electronics and Renewable Systems (ICEARS)
-- International Journal For Multidisciplinary Research
-- 2024 IEEE 4th International Conference on ICT in Business Industry & Government (ICTBIG)
-- European Conference on Computer Vision
-- International Symposium on Wireless Personal Multimedia Communications
-- The International Journal of Aging & Human Development
-- Proceedings of the ACM on Measurement and Analysis of Computing Systems
-- IEEE Electron Device Letters
+- arXiv cond-mat.soft
+- arXiv cs.LG
+- arXiv hep-ph
+- arXiv cs.CV
+- arXiv stat.ME
+- arXiv cond-mat.quant-gas
+- arXiv math.AP
+- arXiv cs.SI
+- PoS(ICRC2025)383 (2025)
+- arXiv cs.AR
+- arXiv quant-ph
+- arXiv stat.AP
+- arXiv math.DS
+- arXiv cs.AI
+- arXiv physics.ins-det
+- Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025
+- arXiv eess.SY
+- arXiv astro-ph.SR
+- Optics and Photonics Journal, 2018, 8, 66-74
+- arXiv eess.IV
+- arXiv physics.med-ph
+- Proceedings of the 28th International Conference on Artificial Intelligence and Statistics (AISTATS) 2025, Mai Khao, Thailand. PMLR: Volume 258
+- Res. synth. methods 17 (2026) 567-588
+- Records of Natural Products
 - Biochemical Journal
 - De Gruyter eBooks
+- Zenodo (CERN European Organization for Nuclear Research)
+- Progress in Physics of Metals
 - Journal of Pedagogical Sociology and Psychology
-- Water and Environmental Sustainability
+- Revista Fluminense de Odontologia
+- Journal of Decision Support Systems and Multi-Criteria Decision Making
+- World Wide Journal of Multidisciplinary Research and Development
+- International Journal of Sustainable Law
+- International Symposium on Occupational Safety and Hygiene (SHO)
+- At-Ta'lim: Media Informasi Pendidikan Islam
 - Nusantara: Journal of Law Studies
+- Rendiconti online della Società Geologica Italiana
+- Cidades, comunidades e território/Cidades comunidades e territórios
+- Water and Environmental Sustainability
+- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi

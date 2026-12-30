@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 66,
- "updated_at": "2026-12-30T07:17:43+00:00",
+ "step": 67,
+ "updated_at": "2026-12-30T19:54:50+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,41 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 504,
+   "support": 512,
    "sources": [
     {
-     "journal": "Journal of Soft Computing in Civil Engineering",
-     "doi": "10.22115/scce.2026.2310",
+     "journal": "PoS(ICRC2025)383 (2025)",
+     "doi": "10.22323/1.501.0383",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "Proceedings of the 2025 IEEE International Conference on Big Data, BigData 2025, Macau, China, 2025",
+     "doi": "10.1109/BigData66926.2025.11401828",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "doi": "10.1186/s12938-025-01462-w",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "doi": "10.5281/zenodo.24550986",
      "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
-     "doi": "10.56053/11.1.37",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Analytical Methods",
-     "doi": "10.1039/d6ay01903j",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Chemical Science",
-     "doi": "10.1039/d6sc05551f",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Jurnal Indonesia: Manajemen Informatika dan Komunikasi",
-     "doi": "10.63447/jimik.v8i1.2342",
-     "source": "openalex",
-     "year": 2027
+     "journal": "Indonesian Community Empowerment Journal",
+     "doi": "10.37275/icejournal.v6i2.66",
+     "source": "crossref",
+     "year": 2029
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 66,
+   "last_seen_step": 67,
    "origin": "seed"
   },
   {
@@ -164,14 +164,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 495,
+   "support": 496,
    "sources": [
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
      "doi": "10.58346/jowua.2027.i1.004",
@@ -195,10 +189,15 @@
      "doi": "10.58346/jowua.2027.i1.002",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 66,
+   "last_seen_step": 67,
    "origin": "seed"
   },
   {
@@ -264,26 +263,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 804,
+   "support": 807,
    "sources": [
-    {
-     "journal": "Experimental and Theoretical NANOTECHNOLOGY",
-     "doi": "10.56053/11.1.37",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Analytical Methods",
-     "doi": "10.1039/d6ay01903j",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Journal of Soft Computing in Civil Engineering",
-     "doi": "10.22115/scce.2026.2310",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Brazilian Journal of Science",
      "doi": "10.14295/bjs.v6i3.962",
@@ -295,10 +276,27 @@
      "doi": "10.70301/jour/sbs-jabr/2027/15/1/2",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv eess.SY",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
+     "doi": "10.15847/cct.42683",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Knowledge Web Multidisciplinary International Journal",
+     "doi": "10.64488/kwmij.v2i2.45",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 66,
+   "last_seen_step": 67,
    "origin": "mined"
   },
   {
@@ -318,14 +316,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 226,
+   "support": 227,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-1958",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "arXiv cs.LG",
      "source": "arxiv",
@@ -348,10 +340,15 @@
      "doi": "10.58346/jowua.2027.i1.002",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cs.CV",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 66,
+   "last_seen_step": 67,
    "origin": "mined"
   },
   {
@@ -418,7 +415,7 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 15,
+   "support": 16,
    "sources": [
     {
      "journal": "International Journal on Information Technologies and Security",
@@ -442,10 +439,16 @@
      "journal": "arXiv cs.HC",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "Journal of Structural Design and Construction Practice",
+     "doi": "10.1061/jsdccc.sceng-2385",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 10,
-   "last_seen_step": 65,
+   "last_seen_step": 67,
    "origin": "mined"
   },
   {

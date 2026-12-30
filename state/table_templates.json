@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 66,
- "updated_at": "2026-12-30T07:17:43+00:00",
+ "step": 67,
+ "updated_at": "2026-12-30T19:54:50+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,26 +19,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 775,
+   "support": 778,
    "sources": [
-    {
-     "journal": "arXiv.org",
-     "doi": "10.48550/arXiv.2405.17438",
-     "source": "semanticscholar",
-     "year": 2024
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2096254.1104",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Power, Control and Data Processing Systems",
-     "doi": "10.30511/pcdp.2026.2093054.1091",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Applied Mathematics & Information Sciences",
      "doi": "10.18576/amis/210205",
@@ -50,10 +32,26 @@
      "doi": "10.1145/3845814.3850041",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "arXiv cond-mat.quant-gas",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv cs.AR",
+     "doi": "10.1109/JETCAS.2026.3707339",
+     "source": "arxiv",
+     "year": 2026
+    },
+    {
+     "journal": "arXiv eess.IV",
+     "source": "arxiv",
+     "year": 2025
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 66,
+   "last_seen_step": 67,
    "origin": "seed"
   },
   {
@@ -170,20 +168,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 89,
+   "support": 92,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.14",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Neuropsychology",
-     "doi": "10.1037/neu0001105",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Materials in Civil Engineering",
      "doi": "10.1061/jmcee7.mteng-24019",
@@ -201,10 +187,22 @@
      "doi": "10.67449/jodesma.v1i3.15",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.12",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
+     "doi": "10.67449/jodesma.v1i3.14",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 65,
+   "last_seen_step": 67,
    "origin": "seed"
   },
   {
@@ -223,25 +221,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 166,
+   "support": 170,
    "sources": [
-    {
-     "journal": "Revista Contabilidade &amp; Finanças",
-     "doi": "10.1590/1808-057x20262570",
-     "source": "crossref",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
-     "doi": "10.18860/cauchy.v12i1.46422",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
      "doi": "10.18860/cauchy.v12i1.46703",
@@ -253,10 +234,28 @@
      "doi": "10.5281/zenodo.23679561",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Revista Fluminense de Odontologia",
+     "doi": "10.22409/7dh4mn36",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Urban Planning and Development",
+     "doi": "10.1061/jupddm.upeng-6749",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "المجلة المصرية للثقافة الرقمية وأبحاث الذكاء الاصطناعي",
+     "doi": "10.21608/ejcai.2027.549468",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 66,
+   "last_seen_step": 67,
    "origin": "mined"
   },
   {
@@ -272,13 +271,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 114,
+   "support": 115,
    "sources": [
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "International Journal of Intelligent Engineering and Systems",
      "doi": "10.22266/ijies2027.0131.44",
@@ -301,10 +295,15 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2025
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2026
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 65,
+   "last_seen_step": 67,
    "origin": "mined"
   },
   {
