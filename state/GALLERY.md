@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 68 (2026-12-31T07:21:24+00:00)._
+_Auto-generated at step 69 (2026-12-31T20:13:36+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 68 | 67 | 50 | 10 | 7 | 917 | 7418 | 100.0 |
+| 69 | 67 | 50 | 10 | 7 | 918 | 7499 | 100.0 |
 
 ## Newest recipes
 
@@ -45,50 +45,49 @@ _Auto-generated at step 68 (2026-12-31T07:21:24+00:00)._
 
 ## Last run
 
-- `openalex` query “Sankey diagram”: 40 papers
-- `crossref` query “violin plot”: 40 papers
-- `semanticscholar` query “confusion matrix”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “confusion matrix”: 40 papers
+- `crossref` query “small multiples”: 40 papers
+- `semanticscholar` query “chord diagram”: 40 papers
+- `arxiv` query “raincloud plot”: 1 papers
 
 ### Journals sampled in the last run
 
-- Journal of Pedagogical Sociology and Psychology
-- Terra Alimentaria
-- International Journal of Engineering
-- Neuropsychology
-- Journal of Gynecologic Oncology
-- Cyberspace Studies
-- Energy Engineering
-- RSC Sustainability
-- GeoJournal of Tourism and Geosites
-- Zenodo (CERN European Organization for Nuclear Research)
-- Journal of Construction Engineering Management & Innovation
-- ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice
-- Scientific Data
-- npj Science of Food
-- Humanities and Social Sciences Communications
-- npj Heritage Science
-- Advanced Quantum Technologies
-- Jurnal Pendidikan Progresif
-- Pulmonary Circulation
-- Healthcare
-- AgriEngineering
-- Canadian Journal of Neurological Sciences / Journal Canadien des Sciences Neurologiques
-- Frontiers in Cell and Developmental Biology
-- Metabolism and Target Organ Damage
-- Genomics, Proteomics & Bioinformatics
-- Ecological Indicators
-- iScience
-- Sustainability
-- British Journal of Urology
-- Clinical and Translational Medicine
-- Ecology and Evolution
+- Journal of Materials in Civil Engineering
+- Computer Science and Information Technologies
+- World Journal of Gastroenterology
 - Journal of Irrigation and Drainage Engineering
-- Journal of Islamic Economics and Finance Studies
-- INMATEH Agricultural Engineering
-- Kyiv Musicology
-- Semiotic studies
-- Vegetation Classification and Survey
-- Journal of Systems and Educational Management
-- Journal of Information System, Technology and Engineering
-- Digital and Media Perspectives
+- Journal of Applied Crystallography
+- Journal of Construction Engineering and Management
+- Journal of Pipeline Systems Engineering and Practice
+- International Journal of Intelligent Engineering and Systems
+- INSPIREE: Indonesian Sport Innovation Review
+- Tribologie und Schmierungstechnik
+- American Impact Review
+- Scientific Experiences in Applied Technology
+- American Journal of Veterinary Research
+- Analytical Methods
+- Journal of Technology in Entrepreneurship and Strategic Management
+- Journal of Synchrotron Radiation
+- Aerospace Testing International
+- Reaction Chemistry &amp; Engineering
+- Journal of Materials Chemistry A
+- RSC Chemical Biology
+- RSC Medicinal Chemistry
+- Food &amp; Function
+- Journal of Science and Technology (Ghana)
+- Mundo FESC
+- Journal of Advanced Biotechnology and Experimental Therapeutics
+- Dalton Transactions
+- Journal of Analytical Atomic Spectrometry
+- The Innovation Medicine
+- Molecular Systems Design &amp; Engineering
+- Tuberculosis and Respiratory Diseases
+- JP Journal of Algebra, Number Theory and Applications
+- Flavour and Fragrance Journal
+- Research Notes of the AAS
+- arXiv.org
+- Marine and Petroleum Geology
+- ICERI proceedings
+- Eurographics Conference on Visualization
+- Russian Mathematics
+- Russian Mathematics (Izvestiya VUZ. Matematika)
+- Global Health: Science and Practice Journal

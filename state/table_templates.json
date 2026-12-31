@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 68,
- "updated_at": "2026-12-31T07:21:24+00:00",
+ "step": 69,
+ "updated_at": "2026-12-31T20:13:36+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,36 +19,40 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 788,
+   "support": 792,
    "sources": [
-    {
-     "journal": "arXiv quant-ph",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CL",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CR",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv q-bio.QM",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Computer Science and Information Technologies",
+     "doi": "10.11591/csit.v8i1.p213-218",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Applied Crystallography",
+     "doi": "10.1107/s1600576726010782",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "International Journal of Intelligent Engineering and Systems",
+     "doi": "10.22266/ijies2027.0131.44",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 68,
+   "last_seen_step": 69,
    "origin": "seed"
   },
   {
@@ -165,14 +169,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 93,
+   "support": 94,
    "sources": [
-    {
-     "journal": "Journal of Structural Engineering",
-     "doi": "10.1061/jsendh.steng-16999",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.15",
@@ -196,10 +194,16 @@
      "doi": "10.1037/neu0001105",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Journal of Materials in Civil Engineering",
+     "doi": "10.1061/jmcee7.mteng-24019",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 68,
+   "last_seen_step": 69,
    "origin": "seed"
   },
   {
@@ -218,14 +222,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 173,
+   "support": 174,
    "sources": [
-    {
-     "journal": "Journal of Urban Planning and Development",
-     "doi": "10.1061/jupddm.upeng-6749",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "المجلة المصرية للثقافة الرقمية وأبحاث الذكاء الاصطناعي",
      "doi": "10.21608/ejcai.2027.549468",
@@ -249,10 +247,16 @@
      "doi": "10.3390/plants15244048",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "INSPIREE: Indonesian Sport Innovation Review",
+     "doi": "10.53905/inspiree.81-245",
+     "source": "crossref",
+     "year": 2027
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 68,
+   "last_seen_step": 69,
    "origin": "mined"
   },
   {
@@ -268,7 +272,7 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 116,
+   "support": 117,
    "sources": [
     {
      "journal": "International Journal of Intelligent Engineering and Systems",
@@ -300,7 +304,7 @@
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 68,
+   "last_seen_step": 69,
    "origin": "mined"
   },
   {
