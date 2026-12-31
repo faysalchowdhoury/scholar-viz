@@ -90,6 +90,14 @@ Optional repository secrets `OPENALEX_API_KEY` and `SEMANTIC_SCHOLAR_API_KEY` re
 on shared runner IPs. Without them, Semantic Scholar often returns 429 and the miner moves on to
 the next source.
 
+## Methodology diagrams
+
+`methodology-diagram/` holds the Figure 1 workflow, adapted from
+[PaperVizAgent](https://github.com/google-research/papervizagent) (Apache 2.0, see its NOTICE).
+A daily GitHub Action takes new open-access papers from Europe PMC and the NCBI PMC Open Access
+dataset, and updates `state/methodology_patterns.json` with layout counts (from captions), style
+counts (shape, fills, colours, measured from the figures) and DOIs. No caption text or images are stored.
+
 ## For AI coding agents
 
 See [`skill/SKILL.md`](skill/SKILL.md). Agents fetch the skill and the live cookbook from

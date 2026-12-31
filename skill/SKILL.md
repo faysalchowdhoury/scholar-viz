@@ -1,6 +1,6 @@
 ---
 name: scholar-viz
-description: Produce Q1-journal figures (Matplotlib, 300+ DPI PDF/PNG), TikZ architecture/pipeline diagrams and booktabs LaTeX tables from the user's real experimental data, using a cookbook that is retrained from the literature every 6 hours. Use when a user asks for a paper figure, plot, schematic, results table, or a figure/table review.
+description: Produce Q1-journal figures (Matplotlib, 300+ DPI PDF/PNG), TikZ architecture/pipeline diagrams and booktabs LaTeX tables from the user's real experimental data, using a cookbook that is retrained from the literature every 6 hours. Use when a user asks for a paper figure, plot, schematic, results table, methodology or framework diagram, or a figure/table review.
 ---
 
 # scholar-viz skill
@@ -32,6 +32,13 @@ booktabs), `aesthetic`, `novelty`, `support` (how many mined papers mention it) 
 | flows between categories | `sankey`, `chord` |
 | effect sizes with CIs | `forest_plot` |
 | model / system overview | `diagram_engine` pipeline, dual-stream or feedback loop |
+
+## Methodology diagrams (Figure 1)
+
+For a pipeline, framework or method overview figure, read and follow
+[methodology-diagram/METHODOLOGY.md](../methodology-diagram/METHODOLOGY.md): plan, style, draw with
+code, then critique the rendered image. Layout and style counts are refreshed daily in
+`state/methodology_patterns.json`. Its style guide comes from PaperVizAgent (Apache 2.0).
 
 ## 2. Install
 

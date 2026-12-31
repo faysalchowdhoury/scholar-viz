@@ -1,0 +1,8 @@
+style_guide.md is copied unchanged from PaperVizAgent (formerly PaperBanana),
+https://github.com/google-research/papervizagent, commit e088a8f, file
+style_guides/neurips2025_diagram_style_guide.md, under the Apache License 2.0
+(see LICENSE-APACHE-2.0).
+
+METHODOLOGY.md is an adaptation of that project's agent workflow, rewritten for
+code-drawn figures. No upstream code is included.
+Paper: Zhu et al., "PaperBanana", https://arxiv.org/abs/2601.23265

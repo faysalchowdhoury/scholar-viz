@@ -15,7 +15,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Scientific/Engineering :: Visualization",
 ]
-dependencies = ["numpy>=1.26", "matplotlib>=3.8", "scipy>=1.11"]
+dependencies = ["numpy>=1.26", "matplotlib>=3.8", "pillow>=10", "scipy>=1.11"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
