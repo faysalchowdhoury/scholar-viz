@@ -1,12 +1,12 @@
 # scholar-viz gallery
 
-_Auto-generated at step 70 (2027-01-01T07:39:02+00:00)._
+_Auto-generated at step 71 (2027-01-01T20:29:44+00:00)._
 
 ![showcase](showcase_grid.png)
 
 | step | curated recipes | plots | diagrams | tables | journals sampled | papers seen | mean aesthetic |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 70 | 67 | 50 | 10 | 7 | 921 | 7619 | 100.0 |
+| 71 | 67 | 50 | 10 | 7 | 931 | 7739 | 100.0 |
 
 ## Newest recipes
 
@@ -21,8 +21,8 @@ _Auto-generated at step 70 (2027-01-01T07:39:02+00:00)._
 | plot | sorted lollipop (bar replacement) | — | single-panel | 100.0 | 0.521 | Zenodo (CERN European Organization for Nuclear Research) ([doi](https://doi.org/10.5281/zenodo.24787386)) |
 | plot | feature-importance lollipop | clustering, distribution, shape, spatial, temporal | multi-panel grid | 100.0 | 0.128 | Frontiers in Conservation Science ([doi](https://doi.org/10.3389/fcosc.2026.2038946)) |
 | plot | interval plot | distribution, significance-marker, uncertainty-band | paired panels | 100.0 | 0.122 | Frontiers in Microbiology ([doi](https://doi.org/10.3389/fmicb.2026.1986188)) |
-| diagram | latency budget timeline | distribution, shape, significance-marker | paired panels | 100.0 | 0.123 | International Journal on Information Technologies and Security ([doi](https://doi.org/10.59035/qklu3734)) |
-| plot | reliability diagram | ranking, shape, spatial | single-panel | 100.0 | 0.137 | arXiv cs.LG |
+| diagram | latency budget timeline | distribution, shape, significance-marker | paired panels | 100.0 | 0.123 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering ([doi](https://doi.org/10.1061/ajrua6.rueng-2074)) |
+| plot | reliability diagram | ranking, shape, spatial | single-panel | 100.0 | 0.137 | arXiv eess.SY |
 | plot | histogram | annotation, color, significance-marker | single-panel | 100.0 | 0.132 | arXiv cs.GR |
 | plot | direct-labelled learning curves | significance-marker, size | single-panel | 100.0 | 0.612 | arXiv q-bio.GN |
 | plot | ROC / PR curves | distribution, shape, spatial | single-panel | 100.0 | 0.79 | arXiv cs.CV |
@@ -36,60 +36,58 @@ _Auto-generated at step 70 (2027-01-01T07:39:02+00:00)._
 | plot | annotated heatmap | annotation, significance-marker, spatial | paired panels | 100.0 | 0.133 | arXiv cs.CV |
 | plot | annotated heatmap | interactive, spatial | multi-panel grid | 100.0 | 0.123 | arXiv cs.LG |
 | plot | annotated scatter | significance-marker | single-panel | 100.0 | 0.589 | Comput. Math. Methods Medicine ([doi](https://doi.org/10.1155/2018/8019232)) |
-| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | arXiv eess.IV |
+| plot | feature-importance lollipop | shape, temporal, uncertainty-band | paired panels | 100.0 | 0.135 | People and Nature ([doi](https://doi.org/10.1002/pan3.70522)) |
 | plot | ablation waterfall | spatial | paired panels | 100.0 | 0.132 | Agriculture ([doi](https://doi.org/10.3390/agriculture16232606)) |
-| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv astro-ph.IM ([doi](https://doi.org/10.1016/j.ascom.2026.101198}{10.1016/j.ascom.2026.101198)) |
+| diagram | encoder-decoder schematic | clustering, spatial, temporal | single-panel | 100.0 | 0.778 | arXiv eess.SP |
 | plot | saliency map | — | single-panel | 100.0 | 0.767 | Computer Science and Information Technologies ([doi](https://doi.org/10.11591/csit.v8i1.p187-206)) |
 | diagram | multi-head network | — | single-panel | 100.0 | 0.582 | IEEE Transactions on Visualization and Computer Graphics ([doi](https://doi.org/10.1109/TVCG.2024.3383089)) |
-| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Healthcare ([doi](https://doi.org/10.3390/healthcare0004707700)) |
+| plot | co-occurrence chord | clustering | single-panel | 100.0 | 0.48 | Journal of Pedagogical Sociology and Psychology ([doi](https://doi.org/10.33902/jpsp.202646584)) |
 
 ## Last run
 
-- `semanticscholar` query “embedding visualization”: 0 papers — error: GET failed for https://api.semanticscholar.org/graph/v1/paper/search: HTTP Error 429: 
-- `arxiv` query “embedding visualization”: 40 papers
-- `arxiv` query “benchmark comparison table”: 0 papers
-- `openalex` query “benchmark comparison table”: 40 papers
-- `openalex` query “attention map”: 40 papers
+- `arxiv` query “dual-stream network”: 40 papers
+- `openalex` query “feedback control loop”: 40 papers
+- `crossref` query “ridgeline plot”: 40 papers
 
 ### Journals sampled in the last run
 
 - arXiv cs.CV
 - arXiv cs.LG
+- arXiv cs.AI
 - arXiv eess.IV
-- UIST 2025 (The 38th Annual ACM Symposium on User Interface Software and Technology)
-- arXiv cs.HC
 - arXiv cs.RO
-- arXiv cs.CL
-- IEEE Sensors Journal ( Volume: 26, Issue: 3, 01 February 2026)
-- Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. 2026
-- arXiv q-fin.GN
-- arXiv cs.IR
-- IEEE Transactions on Network Science and Engineering 13, 424-437, 2026
-- Journée Visu 2022, Jun 2022, Bordeaux, France
-- Murdoch University Research Portal
-- Working paper - Bank of Greece
-- Water and Environmental Sustainability
-- Journal of Decision Support Systems and Multi-Criteria Decision Making
-- Nusantara: Journal of Law Studies
+- Pattern Recognition, Volume 172, Part B, April 2026
+- Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988
+- arXiv q-bio.NC
+- arXiv cs.SD
+- 2022-The 10th International Conference on Information Systems and Computing Technology
+- Machine Intelligence Research 2022
+- Expert Systems with Applications, 120280 (2023)
+- Open Research Online (The Open University)
+- Research Space
+- Campus Verlag eBooks
+- Knowledge Web Multidisciplinary International Journal
+- Progress in Physics of Metals
 - Zenodo (CERN European Organization for Nuclear Research)
-- CAUCHY: Jurnal Matematika Murni dan Aplikasi
+- Management of Biological Invasions
 - International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
 - Journal of Soft Computing in Civil Engineering
 - International Journal of Responsible Artificial Intelligence Research
-- International Journal of Research and Innovation in Social Science
-- Educational Inquiry and Prospects
-- De Gruyter eBooks
-- Campus Verlag eBooks
-- Progress in Physics of Metals
-- Journal of Pedagogical Sociology and Psychology
-- Natura Croatica
-- World Wide Journal of Multidisciplinary Research and Development
-- Rendiconti online della Società Geologica Italiana
-- Cidades, comunidades e território/Cidades comunidades e territórios
-- Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi
-- Journal of Law and Bibliometrics Studies
-- Burleigh Dodds series in agricultural science
-- Medicus
-- Boletin Latinoamericano y del Caribe de plantas Medicinales y Aromaticas
-- Complex Systems
+- World Journal of Translational Medicine
 - Brazilian Journal of Science
+- Power, Control and Data Processing Systems
+- Brazilian Journal of Nephrology
+- University of Chicago
+- Applied Mathematics & Information Sciences
+- Indian Journal of Pharmacy Practice
+- Leiden University Press eBooks
+- World Journal of Gastroenterology
+- SBS Journal of Applied Business Research
+- Journal of Applied Fluid Mechanics
+- Journal of Education and Learning (EduLearn)
+- Asia and South Pacific Design Automation Conference (ASP-DAC)
+- Journal of Irrigation and Drainage Engineering
+- INMATEH Agricultural Engineering
+- HealthManagement.org – The Journal
+- Semiotic studies
+- Scientific Data
