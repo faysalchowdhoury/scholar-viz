@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 69,
- "updated_at": "2026-12-31T20:13:36+00:00",
+ "step": 70,
+ "updated_at": "2027-01-01T07:39:02+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,41 +17,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 530,
+   "support": 548,
    "sources": [
     {
-     "journal": "Journal of Pipeline Systems Engineering and Practice",
-     "doi": "10.1061/jpsea2.pseng-2308",
-     "source": "crossref",
+     "journal": "Water and Environmental Sustainability",
+     "doi": "10.52293/wes.1206.1125",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "International Journal of Intelligent Engineering and Systems",
-     "doi": "10.22266/ijies2027.0131.44",
-     "source": "crossref",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "International Journal of Intelligent Engineering and Systems",
-     "doi": "10.22266/ijies2027.0131.03",
-     "source": "crossref",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "International Journal of Intelligent Engineering and Systems",
-     "doi": "10.22266/ijies2027.0131.52",
-     "source": "crossref",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850028",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "arXiv.org",
-     "doi": "10.48550/arXiv.2603.27162",
-     "source": "semanticscholar",
-     "year": 2026
+     "journal": "Journal of Soft Computing in Civil Engineering",
+     "doi": "10.22115/scce.2026.2310",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 69,
+   "last_seen_step": 70,
    "origin": "seed"
   },
   {
@@ -67,7 +67,7 @@
    "python": "de.tikz_dual_stream(stream_a, stream_b, fusion, heads)  # Stage lists",
    "aesthetic": 100.0,
    "novelty": 0.94,
-   "support": 321,
+   "support": 324,
    "sources": [
     {
      "journal": "arXiv cs.CV",
@@ -97,7 +97,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 69,
+   "last_seen_step": 70,
    "origin": "seed"
   },
   {
@@ -113,7 +113,7 @@
    "python": "de.tikz_feedback_loop(controller=..., plant=..., sensor=...)",
    "aesthetic": 100.0,
    "novelty": 0.677,
-   "support": 102,
+   "support": 105,
    "sources": [
     {
      "journal": "arXiv cs.CV",
@@ -146,7 +146,7 @@
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 66,
+   "last_seen_step": 70,
    "origin": "seed"
   },
   {
@@ -164,40 +164,41 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 501,
+   "support": 521,
    "sources": [
     {
-     "journal": "Journal of Information Systems and Informatics",
-     "doi": "10.63158/journalisi.v8i6.1922",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "Frontiers in Agronomy",
-     "doi": "10.3389/fagro.2026.2001640",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CY",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Irrigation and Drainage Engineering",
-     "doi": "10.1061/jidedh.ireng-10904",
-     "source": "crossref",
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850057",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "arXiv.org",
-     "doi": "10.48550/arXiv.2603.27162",
-     "source": "semanticscholar",
-     "year": 2026
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850079",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850089",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850033",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 69,
+   "last_seen_step": 70,
    "origin": "seed"
   },
   {
@@ -262,38 +263,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 818,
+   "support": 832,
    "sources": [
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv quant-ph",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.SE",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "Journal of Materials in Civil Engineering",
-     "doi": "10.1061/jmcee7.mteng-24019",
-     "source": "crossref",
+     "journal": "Journal of Soft Computing in Civil Engineering",
+     "doi": "10.22115/scce.2026.2310",
+     "source": "openalex",
      "year": 2027
     },
     {
-     "journal": "Computer Science and Information Technologies",
-     "doi": "10.11591/csit.v8i1.p213-218",
-     "source": "crossref",
+     "journal": "Cidades, comunidades e território/Cidades comunidades e territórios",
+     "doi": "10.15847/cct.42683",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850072",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850089",
+     "source": "openalex",
+     "year": 2027
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
      "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 69,
+   "last_seen_step": 70,
    "origin": "mined"
   },
   {
@@ -313,18 +317,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 232,
+   "support": 235,
    "sources": [
-    {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.CY",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "arXiv astro-ph.IM",
      "doi": "10.1016/j.ascom.2026.101198}{10.1016/j.ascom.2026.101198",
@@ -340,10 +334,21 @@
      "journal": "arXiv eess.SP",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "arXiv cs.LG",
+     "source": "arxiv",
+     "year": 2025
+    },
+    {
+     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+     "doi": "10.1145/3845814.3850039",
+     "source": "openalex",
+     "year": 2027
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 68,
+   "last_seen_step": 70,
    "origin": "mined"
   },
   {
@@ -410,7 +415,7 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 16,
+   "support": 17,
    "sources": [
     {
      "journal": "International Journal on Information Technologies and Security",
@@ -443,7 +448,7 @@
     }
    ],
    "first_seen_step": 10,
-   "last_seen_step": 67,
+   "last_seen_step": 70,
    "origin": "mined"
   },
   {
