@@ -1,13 +1,22 @@
 {
  "schema": 2,
- "figures": 183,
+ "figures": 244,
  "seen": [
   "PMC13082351",
+  "PMC13712534",
+  "PMC13712709",
+  "PMC13716181",
+  "PMC13722187",
+  "PMC13722376",
   "PMC13724125",
+  "PMC13752005",
   "PMC13759096",
   "PMC13759116",
+  "PMC13759786",
   "PMC13765182",
+  "PMC13765829",
   "PMC13766404",
+  "PMC13766431",
   "PMC13770273",
   "PMC13773466",
   "PMC13787954",
@@ -148,13 +157,27 @@
   "PMC13925777",
   "PMC13925818",
   "PMC13925846",
+  "PMC13925862",
   "PMC13925895",
   "PMC13925911",
   "PMC13925921",
   "PMC13925976",
   "PMC13926197",
+  "PMC13926205",
   "PMC13926277",
+  "PMC13926364",
   "PMC13926481",
+  "PMC13926668",
+  "PMC13926720",
+  "PMC13927005",
+  "PMC13927074",
+  "PMC13927091",
+  "PMC13927096",
+  "PMC13927168",
+  "PMC13928081",
+  "PMC13928096",
+  "PMC13928116",
+  "PMC13928150",
   "PMC13928266",
   "PMC13928280",
   "PMC13928331",
@@ -181,42 +204,100 @@
   "PMC13931003",
   "PMC13931034",
   "PMC13931045",
-  "PMC13931108"
+  "PMC13931108",
+  "PMC13931388",
+  "PMC13931622",
+  "PMC13931742",
+  "PMC13931814",
+  "PMC13931947",
+  "PMC13932065",
+  "PMC13932253",
+  "PMC13932264",
+  "PMC13932269",
+  "PMC13932286",
+  "PMC13932404",
+  "PMC13932412",
+  "PMC13932425",
+  "PMC13932430",
+  "PMC13932458",
+  "PMC13932463",
+  "PMC13932518",
+  "PMC13932533",
+  "PMC13932537",
+  "PMC13932576",
+  "PMC13932583",
+  "PMC13932680",
+  "PMC13932739",
+  "PMC13932755",
+  "PMC13932758",
+  "PMC13932922",
+  "PMC13932938",
+  "PMC13932974",
+  "PMC13932996",
+  "PMC13933076",
+  "PMC13933077",
+  "PMC13933094",
+  "PMC13933108",
+  "PMC13933112",
+  "PMC13933272",
+  "PMC13933294",
+  "PMC7619771"
  ],
  "features": {
-  "staged": 21,
-  "fusion-or-merge": 34,
-  "lettered-panels": 40,
+  "staged": 26,
+  "fusion-or-merge": 46,
+  "lettered-panels": 64,
   "feedback-loop": 11,
-  "data-flow-arrows": 19,
+  "data-flow-arrows": 21,
   "inputs-outputs": 2,
-  "zoomed-module": 2
+  "zoomed-module": 3
  },
  "combinations": {
-  "staged + fusion-or-merge": 2,
-  "plain": 87,
-  "lettered-panels": 24,
+  "staged + fusion-or-merge": 3,
+  "plain": 113,
+  "lettered-panels": 42,
   "feedback-loop + lettered-panels": 2,
   "feedback-loop": 3,
   "lettered-panels + fusion-or-merge + data-flow-arrows": 2,
-  "fusion-or-merge": 21,
+  "fusion-or-merge": 28,
   "data-flow-arrows": 8,
-  "lettered-panels + fusion-or-merge": 8,
-  "staged + lettered-panels": 1,
+  "lettered-panels + fusion-or-merge": 11,
+  "staged + lettered-panels": 2,
   "inputs-outputs": 1,
   "zoomed-module": 1,
-  "lettered-panels + data-flow-arrows": 1,
+  "lettered-panels + data-flow-arrows": 2,
   "zoomed-module + lettered-panels + data-flow-arrows": 1,
-  "staged": 11,
+  "staged": 13,
   "staged + feedback-loop": 2,
   "feedback-loop + fusion-or-merge": 1,
-  "staged + data-flow-arrows": 3,
+  "staged + data-flow-arrows": 4,
   "staged + feedback-loop + data-flow-arrows": 1,
   "feedback-loop + data-flow-arrows": 2,
-  "staged + lettered-panels + inputs-outputs + data-flow-arrows": 1
+  "staged + lettered-panels + inputs-outputs + data-flow-arrows": 1,
+  "zoomed-module + lettered-panels + fusion-or-merge": 1
  },
  "examples": {
   "staged": [
+   {
+    "pmcid": "PMC13926668",
+    "doi": "10.1371/journal.pdig.0001894"
+   },
+   {
+    "pmcid": "PMC13932583",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13928116",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13931742",
+    "doi": "10.1155/humu/4300292"
+   },
+   {
+    "pmcid": "PMC13933108",
+    "doi": ""
+   },
    {
     "pmcid": "PMC13917814",
     "doi": ""
@@ -256,29 +337,53 @@
    {
     "pmcid": "PMC13930849",
     "doi": ""
-   },
-   {
-    "pmcid": "PMC13830222",
-    "doi": "10.3389/ijph.2026.1609207"
-   },
-   {
-    "pmcid": "PMC13920008",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13917513",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13921665",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13795309",
-    "doi": "10.1002/pri.70380"
    }
   ],
   "fusion-or-merge": [
+   {
+    "pmcid": "PMC13931622",
+    "doi": "10.1002/epi4.70385"
+   },
+   {
+    "pmcid": "PMC13928116",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13752005",
+    "doi": "10.3389/frai.2026.1931751"
+   },
+   {
+    "pmcid": "PMC13932458",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932264",
+    "doi": "10.1371/journal.pone.0361541"
+   },
+   {
+    "pmcid": "PMC13932537",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13766431",
+    "doi": "10.3390/s26216910"
+   },
+   {
+    "pmcid": "PMC13932739",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932758",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13933076",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932463",
+    "doi": ""
+   },
    {
     "pmcid": "PMC13928454",
     "doi": ""
@@ -294,111 +399,67 @@
    {
     "pmcid": "PMC13919514",
     "doi": "10.1371/journal.pone.0353444"
-   },
-   {
-    "pmcid": "PMC13930566",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13807776",
-    "doi": "10.3390/s26227258"
-   },
-   {
-    "pmcid": "PMC13918312",
-    "doi": "10.1002/hsr2.73723"
-   },
-   {
-    "pmcid": "PMC13919525",
-    "doi": "10.1371/journal.pdig.0001475"
-   },
-   {
-    "pmcid": "PMC13926277",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920310",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13917513",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13917668",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920010",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920352",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920060",
-    "doi": ""
    }
   ],
   "lettered-panels": [
    {
+    "pmcid": "PMC13926668",
+    "doi": "10.1371/journal.pdig.0001894"
+   },
+   {
+    "pmcid": "PMC13932269",
+    "doi": "10.1371/journal.pone.0365137"
+   },
+   {
+    "pmcid": "PMC13927168",
+    "doi": "10.1111/acel.70829"
+   },
+   {
+    "pmcid": "PMC13931622",
+    "doi": "10.1002/epi4.70385"
+   },
+   {
+    "pmcid": "PMC13932458",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13765829",
+    "doi": "10.3390/s26216845"
+   },
+   {
+    "pmcid": "PMC13928081",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932264",
+    "doi": "10.1371/journal.pone.0361541"
+   },
+   {
+    "pmcid": "PMC13928096",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932739",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13933294",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932758",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932404",
+    "doi": ""
+   },
+   {
+    "pmcid": "PMC13932463",
+    "doi": ""
+   },
+   {
     "pmcid": "PMC13928280",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13801063",
-    "doi": "10.3390/biomimetics11110797"
-   },
-   {
-    "pmcid": "PMC13925976",
-    "doi": "10.1136/jitc-2026-016254"
-   },
-   {
-    "pmcid": "PMC13921236",
-    "doi": "10.1111/jdi.70518"
-   },
-   {
-    "pmcid": "PMC13930772",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13930566",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13928335",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13923295",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13926277",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920310",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13917513",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920299",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13920221",
-    "doi": ""
-   },
-   {
-    "pmcid": "PMC13793855",
-    "doi": "10.1002/nbm.70441"
-   },
-   {
-    "pmcid": "PMC13919912",
     "doi": ""
    }
   ],
@@ -450,6 +511,14 @@
   ],
   "data-flow-arrows": [
    {
+    "pmcid": "PMC13927168",
+    "doi": "10.1111/acel.70829"
+   },
+   {
+    "pmcid": "PMC13933108",
+    "doi": ""
+   },
+   {
     "pmcid": "PMC13917814",
     "doi": ""
    },
@@ -500,14 +569,6 @@
    {
     "pmcid": "PMC13888101",
     "doi": "10.1002/acm2.70945"
-   },
-   {
-    "pmcid": "PMC13842263",
-    "doi": "10.1002/pro.70896"
-   },
-   {
-    "pmcid": "PMC13862947",
-    "doi": "10.1111/1541-4337.70722"
    }
   ],
   "inputs-outputs": [
@@ -522,6 +583,10 @@
   ],
   "zoomed-module": [
    {
+    "pmcid": "PMC13932739",
+    "doi": ""
+   },
+   {
     "pmcid": "PMC13842263",
     "doi": "10.1002/pro.70896"
    },
@@ -532,83 +597,83 @@
   ]
  },
  "styles": {
-  "measured": 142,
+  "measured": 197,
   "shape": {
-   "landscape": 35,
-   "square": 24,
-   "wide": 64,
-   "tall": 19
+   "landscape": 52,
+   "square": 32,
+   "wide": 86,
+   "tall": 27
   },
   "fills": {
-   "saturated": 82,
-   "none": 10,
-   "pale": 50
+   "saturated": 111,
+   "none": 11,
+   "pale": 75
   },
   "hues_per_figure": {
-   "4": 25,
-   "1": 29,
-   "0": 14,
-   "6": 5,
-   "5": 16,
-   "2": 28,
-   "3": 25
+   "4": 39,
+   "1": 39,
+   "0": 17,
+   "6": 8,
+   "5": 21,
+   "2": 40,
+   "3": 33
   },
   "hues": {
-   "yellow": 27,
-   "green": 50,
-   "teal": 35,
-   "pink": 14,
-   "orange": 61,
-   "blue": 115,
-   "red": 49,
-   "purple": 19
+   "yellow": 43,
+   "green": 68,
+   "teal": 55,
+   "pink": 16,
+   "orange": 89,
+   "blue": 157,
+   "red": 71,
+   "purple": 28
   },
   "colors": {
    "#90f090": 1,
    "#70f090": 1,
    "#303090": 1,
-   "#f0f0f0": 21,
-   "#f0d0d0": 13,
+   "#f0f0f0": 26,
+   "#f0d0d0": 19,
    "#107090": 1,
    "#703090": 2,
    "#107070": 2,
    "#d03030": 3,
    "#f09050": 1,
-   "#307090": 1,
+   "#307090": 2,
    "#b07070": 1,
-   "#f0b0b0": 3,
+   "#f0b0b0": 5,
    "#90b090": 1,
    "#9090b0": 2,
-   "#b0b0d0": 5,
+   "#b0b0d0": 6,
    "#5070d0": 1,
-   "#90b0d0": 8,
-   "#b0d0d0": 9,
-   "#f0f0d0": 24,
-   "#d0d0f0": 15,
-   "#b0d0f0": 12,
-   "#d0f0f0": 25,
+   "#90b0d0": 11,
+   "#b0d0d0": 12,
+   "#f0f0d0": 36,
+   "#d0d0f0": 19,
+   "#b0d0f0": 15,
+   "#d0f0f0": 35,
    "#d05050": 1,
    "#b03030": 1,
    "#3070b0": 5,
    "#1070b0": 1,
    "#909090": 2,
-   "#b0d090": 2,
+   "#b0d090": 4,
    "#f03030": 1,
-   "#103090": 1,
-   "#b0f0f0": 3,
+   "#103090": 2,
+   "#b0f0f0": 6,
    "#3090d0": 3,
    "#50d0f0": 1,
-   "#90b0b0": 3,
+   "#90b0b0": 5,
    "#7090d0": 1,
-   "#7090b0": 3,
-   "#70b0d0": 1,
-   "#d0f0d0": 7,
-   "#d0b0b0": 4,
+   "#7090b0": 4,
+   "#70b0d0": 2,
+   "#d0f0d0": 10,
+   "#d0b0b0": 6,
    "#d0d0d0": 2,
    "#309050": 1,
    "#f0b030": 1,
    "#107050": 1,
-   "#f0d0b0": 5,
+   "#f0d0b0": 8,
    "#f05030": 3,
    "#90d0f0": 3,
    "#f0d010": 1,
@@ -619,55 +684,74 @@
    "#f0d090": 1,
    "#f0b0d0": 1,
    "#10b0f0": 1,
-   "#f0d070": 1,
+   "#f0d070": 3,
    "#f01010": 1,
    "#d0d0b0": 3,
    "#701010": 1,
    "#b01030": 1,
    "#f0b010": 1,
    "#3070d0": 1,
-   "#f0f0b0": 1,
+   "#f0f0b0": 4,
    "#105090": 3,
-   "#b0b0b0": 1,
+   "#b0b0b0": 2,
    "#705090": 1,
    "#9070b0": 1,
    "#d07030": 1,
    "#70b050": 1,
-   "#5070b0": 3,
+   "#5070b0": 5,
    "#d05010": 1,
-   "#103070": 4,
+   "#103070": 5,
    "#305030": 1,
    "#d0f090": 1,
    "#f0f070": 2,
    "#d090f0": 1,
    "#1010f0": 1,
    "#d0b0f0": 1,
-   "#d0f0b0": 2,
+   "#d0f0b0": 5,
    "#f09010": 2,
    "#1090d0": 1,
    "#f09070": 1,
-   "#707070": 2,
+   "#707070": 3,
    "#707090": 3,
    "#109070": 1,
    "#f0b070": 1,
    "#103050": 2,
-   "#903090": 1,
+   "#903090": 2,
    "#703070": 1,
    "#905090": 1,
    "#b070b0": 1,
    "#70d0f0": 2,
    "#5090b0": 1,
    "#3050b0": 1,
-   "#305090": 1,
+   "#305090": 4,
    "#b09010": 1,
    "#d0b010": 1,
    "#303070": 1,
    "#f05050": 1,
-   "#d0b090": 1,
+   "#d0b090": 2,
    "#70b0b0": 1,
    "#90f0d0": 1,
-   "#d0b0d0": 1
+   "#d0b0d0": 1,
+   "#903050": 1,
+   "#b07030": 1,
+   "#509090": 1,
+   "#507090": 1,
+   "#501070": 2,
+   "#301070": 2,
+   "#705070": 2,
+   "#503070": 2,
+   "#701090": 1,
+   "#f0b090": 2,
+   "#f01030": 1,
+   "#f07030": 1,
+   "#305070": 1,
+   "#d0d090": 1,
+   "#705030": 1,
+   "#b0f0d0": 1,
+   "#f0f050": 1,
+   "#b0d0b0": 1,
+   "#90b070": 1
   }
  },
- "updated_on": "2027-01-01"
+ "updated_on": "2027-01-02"
 }
