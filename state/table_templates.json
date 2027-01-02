@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 71,
- "updated_at": "2027-01-01T20:29:44+00:00",
+ "step": 72,
+ "updated_at": "2027-01-02T07:07:56+00:00",
  "total": 7,
  "templates": [
   {
@@ -19,39 +19,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.925,
-   "support": 826,
+   "support": 836,
    "sources": [
     {
-     "journal": "Proceedings of the AAAI Conference on Artificial Intelligence, 38(15), 16979-16988",
-     "doi": "10.1609/aaai.v38i15.29641",
-     "source": "arxiv",
+     "journal": "IEEE Robotics and Automation Letters",
+     "doi": "10.1109/LRA.2024.3426376",
+     "source": "semanticscholar",
      "year": 2024
     },
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
+     "journal": "IEEE Access",
+     "doi": "10.1109/ACCESS.2024.3504399",
+     "source": "semanticscholar",
      "year": 2024
     },
     {
-     "journal": "arXiv cs.CV",
-     "source": "arxiv",
-     "year": 2023
+     "journal": "IEEE International Conference on Computer Vision",
+     "doi": "10.1109/ICCV.2019.00707",
+     "source": "semanticscholar",
+     "year": 2019
     },
     {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850041",
-     "source": "openalex",
-     "year": 2027
+     "journal": "International Conference on Intelligent Transportation Systems",
+     "doi": "10.48550/arXiv.2105.10968",
+     "source": "semanticscholar",
+     "year": 2021
     },
     {
-     "journal": "Studies in Theory of Literary Plot and Narratology",
-     "doi": "10.25205/2713-3133-2026-4-127-134",
-     "source": "crossref",
-     "year": 2026
+     "journal": "Computer Vision and Pattern Recognition",
+     "doi": "10.1109/CVPR52688.2022.01151",
+     "source": "semanticscholar",
+     "year": 2022
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "seed"
   },
   {
@@ -117,19 +119,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...], sparkbar_metric='m1')",
    "aesthetic": 100.0,
    "novelty": 0.595,
-   "support": 125,
+   "support": 127,
    "sources": [
-    {
-     "journal": "Journal of Information Systems and Informatics",
-     "doi": "10.63158/journalisi.v8i6.1922",
-     "source": "crossref",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2026
-    },
     {
      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
      "doi": "10.5281/zenodo.25124790",
@@ -147,10 +138,22 @@
      "doi": "10.1016/j.eswa.2023.120280",
      "source": "arxiv",
      "year": 2022
+    },
+    {
+     "journal": "Neural Information Processing Systems",
+     "doi": "10.52202/079017-3238",
+     "source": "semanticscholar",
+     "year": 2024
+    },
+    {
+     "journal": "Computer Vision and Pattern Recognition",
+     "doi": "10.1109/CVPR52729.2023.00215",
+     "source": "semanticscholar",
+     "year": 2023
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "seed"
   },
   {
@@ -168,14 +171,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.73,
-   "support": 96,
+   "support": 97,
    "sources": [
-    {
-     "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
-     "doi": "10.67449/jodesma.v1i3.12",
-     "source": "openalex",
-     "year": 2027
-    },
     {
      "journal": "Journal of Decision Support Systems and Multi-Criteria Decision Making",
      "doi": "10.67449/jodesma.v1i3.14",
@@ -199,10 +196,16 @@
      "doi": "10.5528/wjtm.128016",
      "source": "openalex",
      "year": 2027
+    },
+    {
+     "journal": "Computer Vision and Pattern Recognition",
+     "doi": "10.1109/CVPR46437.2021.01306",
+     "source": "semanticscholar",
+     "year": 2020
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "seed"
   },
   {
@@ -221,41 +224,41 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.608,
-   "support": 183,
+   "support": 188,
    "sources": [
-    {
-     "journal": "Water and Environmental Sustainability",
-     "doi": "10.52293/wes.1206.1115",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
-     "doi": "10.23863/kalem.2026.357",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-     "doi": "10.5281/zenodo.23679561",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Plants",
-     "doi": "10.3390/plants15244048",
-     "source": "crossref",
-     "year": 2026
-    },
     {
      "journal": "Jurnal Ilmu-Ilmu Pertanian Indonesia",
      "doi": "10.31186/jipi.28.2.140-151",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Revista Fluminense de Odontologia",
+     "doi": "10.22409/7dh4mn36",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Journal of Urban Planning and Development",
+     "doi": "10.1061/jupddm.upeng-6749",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "المجلة المصرية للثقافة الرقمية وأبحاث الذكاء الاصطناعي",
+     "doi": "10.21608/ejcai.2027.549468",
+     "source": "crossref",
+     "year": 2027
+    },
+    {
+     "journal": "Annals of Translational Medicine",
+     "doi": "10.21037/atm-24-73",
+     "source": "semanticscholar",
+     "year": 2024
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "mined"
   },
   {
@@ -271,14 +274,8 @@
    "python": "rows = te.load_results('results.csv')  # your measured results\ntex = te.to_booktabs(rows, [te.MetricSpec('acc', 'Acc.', 'up', '%'), ...])",
    "aesthetic": 100.0,
    "novelty": 0.662,
-   "support": 118,
+   "support": 119,
    "sources": [
-    {
-     "journal": "International Journal of Intelligent Engineering and Systems",
-     "doi": "10.22266/ijies2027.0131.44",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
      "doi": "10.1061/ajrua6.rueng-2051",
@@ -300,10 +297,15 @@
      "journal": "arXiv cs.LG",
      "source": "arxiv",
      "year": 2026
+    },
+    {
+     "journal": "International Conference on Learning Representations",
+     "source": "semanticscholar",
+     "year": 2024
     }
    ],
    "first_seen_step": 2,
-   "last_seen_step": 70,
+   "last_seen_step": 72,
    "origin": "mined"
   },
   {

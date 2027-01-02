@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "step": 71,
- "updated_at": "2027-01-01T20:29:44+00:00",
+ "step": 72,
+ "updated_at": "2027-01-02T07:07:56+00:00",
  "total": 10,
  "patterns": [
   {
@@ -17,19 +17,8 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.95,
-   "support": 554,
+   "support": 556,
    "sources": [
-    {
-     "journal": "arXiv cs.RO",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "Research Space",
-     "doi": "10.17870/bathspa.00017805",
-     "source": "openalex",
-     "year": 2028
-    },
     {
      "journal": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
      "doi": "10.1145/3840404.3848178",
@@ -47,10 +36,21 @@
      "doi": "10.1111/jebm.70224",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Indonesian Community Empowerment Journal",
+     "doi": "10.37275/icejournal.v6i2.66",
+     "source": "crossref",
+     "year": 2029
+    },
+    {
+     "journal": "International Conference on Learning Representations",
+     "source": "semanticscholar",
+     "year": 2024
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "seed"
   },
   {
@@ -164,24 +164,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.901,
-   "support": 526,
+   "support": 529,
    "sources": [
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850033",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "arXiv cs.SD",
-     "source": "arxiv",
-     "year": 2022
-    },
     {
      "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
      "doi": "10.1145/3845814.3850057",
@@ -193,10 +177,28 @@
      "doi": "10.3389/fagro.2026.2001640",
      "source": "crossref",
      "year": 2026
+    },
+    {
+     "journal": "Electronics",
+     "doi": "10.3390/electronics13234730",
+     "source": "semanticscholar",
+     "year": 2024
+    },
+    {
+     "journal": "IEEE Robotics and Automation Letters",
+     "doi": "10.1109/LRA.2023.3290513",
+     "source": "semanticscholar",
+     "year": 2023
+    },
+    {
+     "journal": "Computer Vision and Pattern Recognition",
+     "doi": "10.1109/CVPR52688.2022.01151",
+     "source": "semanticscholar",
+     "year": 2022
     }
    ],
    "first_seen_step": 0,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "seed"
   },
   {
@@ -261,40 +263,41 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.459,
-   "support": 850,
+   "support": 855,
    "sources": [
     {
-     "journal": "arXiv eess.IV",
-     "source": "arxiv",
-     "year": 2023
-    },
-    {
-     "journal": "Research Space",
-     "doi": "10.17870/bathspa.00017805",
-     "source": "openalex",
-     "year": 2028
-    },
-    {
-     "journal": "Journal of Soft Computing in Civil Engineering",
-     "doi": "10.22115/scce.2026.2310",
-     "source": "openalex",
+     "journal": "Knowledge Web Multidisciplinary International Journal",
+     "doi": "10.64488/kwmij.v2i2.45",
+     "source": "crossref",
      "year": 2027
     },
     {
-     "journal": "Brazilian Journal of Science",
-     "doi": "10.14295/bjs.v6i3.962",
-     "source": "openalex",
-     "year": 2027
+     "journal": "International Conference on Learning Representations",
+     "doi": "10.48550/arXiv.2110.06607",
+     "source": "semanticscholar",
+     "year": 2021
     },
     {
-     "journal": "SBS Journal of Applied Business Research",
-     "doi": "10.70301/jour/sbs-jabr/2027/15/1/2",
-     "source": "openalex",
-     "year": 2027
+     "journal": "IEEE Access",
+     "doi": "10.1109/ACCESS.2024.3504399",
+     "source": "semanticscholar",
+     "year": 2024
+    },
+    {
+     "journal": "International Conference on Intelligent Transportation Systems",
+     "doi": "10.48550/arXiv.2105.10968",
+     "source": "semanticscholar",
+     "year": 2021
+    },
+    {
+     "journal": "Medical Image Anal.",
+     "doi": "10.1016/j.media.2019.03.007",
+     "source": "semanticscholar",
+     "year": 2019
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "mined"
   },
   {
@@ -314,38 +317,40 @@
    "python": "de.tikz_pipeline(de.PRESETS['ml_pipeline'])",
    "aesthetic": 100.0,
    "novelty": 0.778,
-   "support": 237,
+   "support": 241,
    "sources": [
-    {
-     "journal": "arXiv eess.SP",
-     "source": "arxiv",
-     "year": 2026
-    },
-    {
-     "journal": "arXiv cs.LG",
-     "source": "arxiv",
-     "year": 2025
-    },
-    {
-     "journal": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
-     "doi": "10.1145/3845814.3850039",
-     "source": "openalex",
-     "year": 2027
-    },
-    {
-     "journal": "Pattern Recognition, Volume 172, Part B, April 2026",
-     "doi": "10.1016/j.patcog.2025.112507",
-     "source": "arxiv",
-     "year": 2025
-    },
     {
      "journal": "arXiv cs.CV",
      "source": "arxiv",
      "year": 2024
+    },
+    {
+     "journal": "arXiv.org",
+     "doi": "10.48550/arXiv.2504.13469",
+     "source": "semanticscholar",
+     "year": 2025
+    },
+    {
+     "journal": "IEEE Transactions on Image Processing",
+     "doi": "10.1109/TIP.2023.3261749",
+     "source": "semanticscholar",
+     "year": 2023
+    },
+    {
+     "journal": "IEEE Robotics and Automation Letters",
+     "doi": "10.1109/LRA.2024.3426376",
+     "source": "semanticscholar",
+     "year": 2024
+    },
+    {
+     "journal": "Computer Vision and Pattern Recognition",
+     "doi": "10.1109/CVPR52688.2022.01151",
+     "source": "semanticscholar",
+     "year": 2022
     }
    ],
    "first_seen_step": 3,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "mined"
   },
   {
@@ -412,14 +417,8 @@
    "python": "events = [(name, start, duration) for name, start, duration in csv.reader(open('latency_events.csv'))]  # measured, not assumed\ntikz = de.tikz_latency_timeline(events, unit='ms', deadline=<budget>)",
    "aesthetic": 100.0,
    "novelty": 0.123,
-   "support": 18,
+   "support": 20,
    "sources": [
-    {
-     "journal": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
-     "doi": "10.1061/ajrua6.rueng-2074",
-     "source": "crossref",
-     "year": 2027
-    },
     {
      "journal": "Discover Informatics",
      "doi": "10.1007/s44564-026-00052-9",
@@ -442,10 +441,16 @@
      "doi": "10.17870/bathspa.00017805",
      "source": "openalex",
      "year": 2028
+    },
+    {
+     "journal": "Frontiers in Medical Technology",
+     "doi": "10.3389/fmedt.2025.1674343",
+     "source": "semanticscholar",
+     "year": 2025
     }
    ],
    "first_seen_step": 10,
-   "last_seen_step": 71,
+   "last_seen_step": 72,
    "origin": "mined"
   },
   {
